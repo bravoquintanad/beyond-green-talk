@@ -1,0 +1,13 @@
+channel,specification,null_hypothesis,n_topic_restrictions,wald_statistic,wald_p_value,wald_df_num,wald_df_denom,wald_distribution
+CEO,R0_primary_winsorized,all non-reference topic coefficients equal zero,6,0.74787516367239,0.611972661957708,6,156,cluster-robust F
+CEO,R1_primary_raw_controls,all non-reference topic coefficients equal zero,6,0.729290703420139,0.626676150622156,6,156,cluster-robust F
+CEO,R2_reduced_no_size,all non-reference topic coefficients equal zero,6,0.724547429579543,0.630442242412095,6,156,cluster-robust F
+CEO,R3_alternative_log_mcap,all non-reference topic coefficients equal zero,6,0.762926991943157,0.600141093246504,6,155,cluster-robust F
+Facebook,R0_primary_winsorized,all non-reference topic coefficients equal zero,4,0.926391469740115,0.453704291833007,4,70,cluster-robust F
+Facebook,R1_primary_raw_controls,all non-reference topic coefficients equal zero,4,0.886196401294625,0.476845213736913,4,70,cluster-robust F
+Facebook,R2_reduced_no_size,all non-reference topic coefficients equal zero,4,1.08887608391072,0.368806415480063,4,70,cluster-robust F
+Facebook,R3_alternative_log_mcap,all non-reference topic coefficients equal zero,4,1.48220272386123,0.217069756255902,4,69,cluster-robust F
+Instagram,R0_primary_winsorized,all non-reference topic coefficients equal zero,4,1.80981548156256,0.137204375794189,4,67,cluster-robust F
+Instagram,R1_primary_raw_controls,all non-reference topic coefficients equal zero,4,1.78079359087288,0.142984576517456,4,67,cluster-robust F
+Instagram,R2_reduced_no_size,all non-reference topic coefficients equal zero,4,1.61275138986065,0.181268260797129,4,67,cluster-robust F
+Instagram,R3_alternative_log_mcap,all non-reference topic coefficients equal zero,4,1.49159973442333,0.214812666197354,4,66,cluster-robust F

@@ -1,0 +1,4 @@
+channel,firm_years,firms,first_year,last_year,topics_including_reference,reference_topic
+CEO,852,194,2011,2023,7,CEO_T0_general_environmental_sustainability_discourse
+Facebook,435,76,2011,2023,5,FB_T1_general_environmental_sustainability_discourse
+Instagram,329,79,2012,2023,5,IG_T1_general_environmental_sustainability_discourse

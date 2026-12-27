@@ -1,0 +1,13 @@
+channel,specification,null_hypothesis,n_topic_restrictions,wald_statistic,wald_p_value,wald_df_num,wald_df_denom,wald_distribution
+CEO,M0_pooled_topics_only,all non-reference topic coefficients equal zero,6,1.60929473959199,0.146429287284552,6,193,cluster-robust F
+CEO,M1_pooled_primary_controls,all non-reference topic coefficients equal zero,6,1.67572809699007,0.128839231213726,6,193,cluster-robust F
+CEO,M2_historical_year_industry_fe,all non-reference topic coefficients equal zero,6,1.75481095236138,0.110396742107855,6,193,cluster-robust F
+CEO,M3_firm_year_fe_primary,all non-reference topic coefficients equal zero,6,0.74787516367239,0.611972661957708,6,156,cluster-robust F
+Facebook,M0_pooled_topics_only,all non-reference topic coefficients equal zero,4,2.12761925813632,0.0856449140831427,4,75,cluster-robust F
+Facebook,M1_pooled_primary_controls,all non-reference topic coefficients equal zero,4,1.48408064255884,0.215527077326365,4,75,cluster-robust F
+Facebook,M2_historical_year_industry_fe,all non-reference topic coefficients equal zero,4,1.23469141043245,0.303469694428156,4,75,cluster-robust F
+Facebook,M3_firm_year_fe_primary,all non-reference topic coefficients equal zero,4,0.926391469740115,0.453704291833007,4,70,cluster-robust F
+Instagram,M0_pooled_topics_only,all non-reference topic coefficients equal zero,4,7.48292267185952,3.72676181361166e-05,4,78,cluster-robust F
+Instagram,M1_pooled_primary_controls,all non-reference topic coefficients equal zero,4,4.0776676604478,0.00470796141245255,4,78,cluster-robust F
+Instagram,M2_historical_year_industry_fe,all non-reference topic coefficients equal zero,4,1.80745373783186,0.13580682696587,4,78,cluster-robust F
+Instagram,M3_firm_year_fe_primary,all non-reference topic coefficients equal zero,4,1.80981548156256,0.137204375794189,4,67,cluster-robust F

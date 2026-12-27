@@ -1,0 +1,7 @@
+Modelo pedido: gpt-4o-mini-2024-07-18
+Modelo que respondió: gpt-4o-mini-2024-07-18 = 15236
+Primera llamada: 2026-12-23 13:29:13 Hora verano Sudamérica Pacífico
+Última llamada: 2026-12-23 14:10:53 Hora verano Sudamérica Pacífico
+Bloques distintos puntuados: 15236
+Temperatura 0, esquema JSON estricto, mismo prompt que la corrida original.
+Bloques de hasta 10000 caracteres, promedio ponderado por largo.

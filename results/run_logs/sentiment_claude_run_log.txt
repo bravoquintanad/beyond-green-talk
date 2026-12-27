@@ -1,0 +1,21 @@
+Modelo pedido: claude-haiku-5-5
+Modelo que respondió: claude-haiku-5-5 = 17253
+Primera llamada: 2026-12-23 20:58:14 Hora verano Sudamérica Pacífico
+Última llamada: 2026-12-23 22:32:30 Hora verano Sudamérica Pacífico
+Bloques distintos: 17266 | con puntaje válido: 17253 | sin puntaje válido (fuera del promedio): 13
+Mismo mensaje de sistema y mismo esquema que GPT-4o mini, vía herramienta de la API de Anthropic. Temperatura por defecto (el modelo no permite fijarla).
+Modo de herramienta: forzada = 17253
+Bloques de hasta 10000 caracteres, promedio ponderado por largo.
+Sin puntaje: 63c106f9076fbefdbfe766326f196f030ca8014b | respuesta no válida (stop_reason=refusal, contenido=[{'type': 'tool_use', 'id': 'toolu_01GbBYktFJvfDjGqkknsWZTJ', 'name': 'sentiment_emotions', 'input': {}, 'caller': {'type': 'direct'}}])
+Sin puntaje: 64aa026f35c62f4af6ba15524855f6881ecc9146 | respuesta no válida (stop_reason=refusal, contenido=[{'type': 'tool_use', 'id': 'toolu_017Ui89K2ifxPeTk9vUmQ5Cd', 'name': 'sentiment_emotions', 'input': {}, 'caller': {'type': 'direct'}}])
+Sin puntaje: 59b1853576e428cd22ec42d6a45c9427d8c17208 | respuesta no válida (stop_reason=refusal, contenido=[{'type': 'tool_use', 'id': 'toolu_01XcFgSV7vogDAw6w9q4nVfy', 'name': 'sentiment_emotions', 'input': {}, 'caller': {'type': 'direct'}}])
+Sin puntaje: aef64af1842ca56ee8cd193b0728b7adc94bef8d | respuesta no válida (stop_reason=refusal, contenido=[{'type': 'tool_use', 'id': 'toolu_014EYSfx5me1cH38uJJqPAJP', 'name': 'sentiment_emotions', 'input': {}, 'caller': {'type': 'direct'}}])
+Sin puntaje: 0f47667d0cbc8c59385b8012319e8c4d41efe551 | respuesta no válida (stop_reason=refusal, contenido=[{'type': 'tool_use', 'id': 'toolu_0184HTpSP43B7XMbKRrSsKtu', 'name': 'sentiment_emotions', 'input': {}, 'caller': {'type': 'direct'}}])
+Sin puntaje: 62677d67082a3d121027c2ddc5f222b4ad33de05 | respuesta no válida (stop_reason=refusal, contenido=[{'type': 'tool_use', 'id': 'toolu_01B66GbGmkMCicLGKuT2acXF', 'name': 'sentiment_emotions', 'input': {}, 'caller': {'type': 'direct'}}])
+Sin puntaje: 62cb0b9fd2bccfacd155d8c631e585c45cebffc4 | respuesta no válida (stop_reason=refusal, contenido=[{'type': 'tool_use', 'id': 'toolu_01826fq8YM7LJnSexzetZ4iS', 'name': 'sentiment_emotions', 'input': {}, 'caller': {'type': 'direct'}}])
+Sin puntaje: 3595735082d3933514daa84ade2a8810fb53e0aa | respuesta no válida (stop_reason=refusal, contenido=[{'type': 'tool_use', 'id': 'toolu_01N5T5s7p4aHx21yAaVKzaPZ', 'name': 'sentiment_emotions', 'input': {}, 'caller': {'type': 'direct'}}])
+Sin puntaje: b0783bad307866f1997159100566beafd46e2354 | respuesta no válida (stop_reason=refusal, contenido=[{'type': 'tool_use', 'id': 'toolu_015ctAFV6CnGJqAm6CYDrsVJ', 'name': 'sentiment_emotions', 'input': {}, 'caller': {'type': 'direct'}}])
+Sin puntaje: 432ce3a162c0a976ac00ba9e09a8e7581d53aa91 | respuesta no válida (stop_reason=refusal, contenido=[{'type': 'tool_use', 'id': 'toolu_01AWSDKx1AuvxnABXDKbpp16', 'name': 'sentiment_emotions', 'input': {}, 'caller': {'type': 'direct'}}])
+Sin puntaje: ce6da01d1f5cf164a85bf461426a65d33736a497 | respuesta no válida (stop_reason=refusal, contenido=[{'type': 'tool_use', 'id': 'toolu_011mjryCbbmHLiNUMZb3Tmsf', 'name': 'sentiment_emotions', 'input': {}, 'caller': {'type': 'direct'}}])
+Sin puntaje: 79ceb9aefab20721ef16bebb0e18ede70ffc0deb | respuesta no válida (stop_reason=refusal, contenido=[{'type': 'tool_use', 'id': 'toolu_01D3gcRUsKSGrJ9dTa3SZMrG', 'name': 'sentiment_emotions', 'input': {}, 'caller': {'type': 'direct'}}])
+Sin puntaje: a112f33871360f7148a630ef7d020267d9eec5b1 | respuesta no válida (stop_reason=refusal, contenido=[{'type': 'tool_use', 'id': 'toolu_01FwGS2sGgvtxRY7rfZnY9tm', 'name': 'sentiment_emotions', 'input': {}, 'caller': {'type': 'direct'}}])

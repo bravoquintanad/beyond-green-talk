@@ -1,0 +1,902 @@
+﻿doc_id,RIC,Year,Industry_Group,CompanyName,n_classified_environmental_sentences,n_core_segments,T0_general_environmental_sustainability_discourse,T1_emissions_targets_decarbonization,T2_sustainable_food_systems_production,T3_waste_recycling_packaging,T4_renewable_energy_power,T5_sustainable_palm_oil_deforestation,T6_climate_change_risks_challenges,topic_share_sum
+0027.HK_2012,0027.HK,2012,Food Services,Galaxy Entertainment Group Ltd,1,1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+0027.HK_2013,0027.HK,2013,Food Services,Galaxy Entertainment Group Ltd,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+0069.HK_2020,0069.HK,2020,Food Services,Shangri-La Asia Ltd,4,4,0.25,0.25,0.0,0.25,0.0,0.0,0.25,1.0
+0069.HK_2021,0069.HK,2021,Food Services,Shangri-La Asia Ltd,3,3,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0
+0069.HK_2022,0069.HK,2022,Food Services,Shangri-La Asia Ltd,1,1,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0
+0069.HK_2023,0069.HK,2023,Food Services,Shangri-La Asia Ltd,1,1,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+0073.HK_2022,0073.HK,2022,Food Services,Asian Citrus Holdings Ltd,1,1,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+0073.HK_2023,0073.HK,2023,Food Services,Asian Citrus Holdings Ltd,1,1,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+0200.HK_2021,0200.HK,2021,Food Services,Melco International Development Ltd,3,3,0.0,0.3333333333333333,0.3333333333333333,0.3333333333333333,0.0,0.0,0.0,1.0
+0330.HK_2013,0330.HK,2013,Retail,Esprit Holdings Ltd,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+0330.HK_2016,0330.HK,2016,Retail,Esprit Holdings Ltd,2,2,0.5,0.0,0.0,0.5,0.0,0.0,0.0,1.0
+0330.HK_2017,0330.HK,2017,Retail,Esprit Holdings Ltd,2,2,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+0330.HK_2018,0330.HK,2018,Retail,Esprit Holdings Ltd,1,1,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0
+0330.HK_2019,0330.HK,2019,Retail,Esprit Holdings Ltd,3,3,0.0,0.0,0.0,0.6666666666666666,0.0,0.0,0.3333333333333333,1.0
+0330.HK_2020,0330.HK,2020,Retail,Esprit Holdings Ltd,5,5,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0
+0341.HK_2017,0341.HK,2017,Food Services,Cafe De Coral Holdings Ltd,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+0493.HK_2016,0493.HK,2016,Retail,GOME Retail Holdings Ltd,2,2,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+0493.HK_2018,0493.HK,2018,Retail,GOME Retail Holdings Ltd,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+0493.HK_2020,0493.HK,2020,Retail,GOME Retail Holdings Ltd,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+0493.HK_2021,0493.HK,2021,Retail,GOME Retail Holdings Ltd,2,2,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+0682.HK_2012,0682.HK,2012,Food Services,Chaoda Modern Agriculture (Holdings) Ltd,1,1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+0682.HK_2014,0682.HK,2014,Food Services,Chaoda Modern Agriculture (Holdings) Ltd,2,2,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+0682.HK_2017,0682.HK,2017,Food Services,Chaoda Modern Agriculture (Holdings) Ltd,2,2,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+0682.HK_2021,0682.HK,2021,Food Services,Chaoda Modern Agriculture (Holdings) Ltd,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+0682.HK_2022,0682.HK,2022,Food Services,Chaoda Modern Agriculture (Holdings) Ltd,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+0682.HK_2023,0682.HK,2023,Food Services,Chaoda Modern Agriculture (Holdings) Ltd,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+0709.HK_2016,0709.HK,2016,Retail,Giordano International Ltd,1,1,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+0880.HK_2021,0880.HK,2021,Food Services,SJM Holdings Ltd,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+0881.HK_2019,0881.HK,2019,Retail,Zhongsheng Group Holdings Ltd,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+0881.HK_2020,0881.HK,2020,Retail,Zhongsheng Group Holdings Ltd,1,1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+097950.KS_2013,097950.KS,2013,Food Services,CJ CheilJedang Corp,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+097950.KS_2015,097950.KS,2015,Food Services,CJ CheilJedang Corp,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+097950.KS_2017,097950.KS,2017,Food Services,CJ CheilJedang Corp,1,1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+097950.KS_2018,097950.KS,2018,Food Services,CJ CheilJedang Corp,2,2,0.5,0.0,0.5,0.0,0.0,0.0,0.0,1.0
+097950.KS_2019,097950.KS,2019,Food Services,CJ CheilJedang Corp,2,2,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+097950.KS_2020,097950.KS,2020,Food Services,CJ CheilJedang Corp,4,4,0.75,0.0,0.0,0.0,0.0,0.0,0.25,1.0
+097950.KS_2021,097950.KS,2021,Food Services,CJ CheilJedang Corp,4,4,0.0,0.0,0.0,0.75,0.0,0.0,0.25,1.0
+097950.KS_2022,097950.KS,2022,Food Services,CJ CheilJedang Corp,5,5,0.2,0.0,0.0,0.6,0.2,0.0,0.0,1.0
+1068.HK_2014,1068.HK,2014,Food Services,China Yurun Food Group Ltd,1,1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+1216.TW_2016,1216.TW,2016,Food Services,Uni-President Enterprises Corp,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+1928.HK_2012,1928.HK,2012,Food Services,Sands China Ltd,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+2002.T_2011,2002.T,2011,Food Services,Nisshin Seifun Group Inc,1,1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+2002.T_2017,2002.T,2017,Food Services,Nisshin Seifun Group Inc,1,1,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+2002.T_2021,2002.T,2021,Food Services,Nisshin Seifun Group Inc,2,2,0.0,0.5,0.0,0.0,0.0,0.0,0.5,1.0
+2002.T_2022,2002.T,2022,Food Services,Nisshin Seifun Group Inc,3,3,0.0,0.6666666666666666,0.0,0.0,0.3333333333333333,0.0,0.0,1.0
+2002.T_2023,2002.T,2023,Food Services,Nisshin Seifun Group Inc,5,5,0.0,0.6,0.0,0.0,0.2,0.0,0.2,1.0
+2267.T_2021,2267.T,2021,Food Services,Yakult Honsha Co Ltd,1,1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+2269.T_2018,2269.T,2018,Food Services,Meiji Holdings Co Ltd,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+2269.T_2020,2269.T,2020,Food Services,Meiji Holdings Co Ltd,4,4,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+2269.T_2023,2269.T,2023,Food Services,Meiji Holdings Co Ltd,2,2,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+2282.T_2011,2282.T,2011,Food Services,NH Foods Ltd,1,1,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+2282.T_2017,2282.T,2017,Food Services,NH Foods Ltd,1,1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+2282.T_2018,2282.T,2018,Food Services,NH Foods Ltd,1,1,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+2282.T_2019,2282.T,2019,Food Services,NH Foods Ltd,3,3,0.3333333333333333,0.0,0.3333333333333333,0.0,0.0,0.0,0.3333333333333333,1.0
+2282.T_2020,2282.T,2020,Food Services,NH Foods Ltd,4,4,0.0,0.0,0.5,0.0,0.0,0.0,0.5,1.0
+2282.T_2021,2282.T,2021,Food Services,NH Foods Ltd,7,7,0.0,0.0,0.7142857142857143,0.0,0.0,0.14285714285714285,0.14285714285714285,1.0
+2282.T_2022,2282.T,2022,Food Services,NH Foods Ltd,6,6,0.0,0.0,0.6666666666666666,0.16666666666666666,0.0,0.0,0.16666666666666666,0.9999999999999999
+2282.T_2023,2282.T,2023,Food Services,NH Foods Ltd,6,6,0.3333333333333333,0.0,0.6666666666666666,0.0,0.0,0.0,0.0,1.0
+2319.HK_2011,2319.HK,2011,Food Services,China Mengniu Dairy Co Ltd,2,2,0.0,0.0,0.5,0.5,0.0,0.0,0.0,1.0
+2319.HK_2014,2319.HK,2014,Food Services,China Mengniu Dairy Co Ltd,1,1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+2319.HK_2015,2319.HK,2015,Food Services,China Mengniu Dairy Co Ltd,3,3,0.3333333333333333,0.0,0.6666666666666666,0.0,0.0,0.0,0.0,1.0
+2319.HK_2021,2319.HK,2021,Food Services,China Mengniu Dairy Co Ltd,2,2,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+2319.HK_2022,2319.HK,2022,Food Services,China Mengniu Dairy Co Ltd,1,1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+2319.HK_2023,2319.HK,2023,Food Services,China Mengniu Dairy Co Ltd,2,2,0.0,0.0,0.5,0.0,0.0,0.5,0.0,1.0
+2801.T_2020,2801.T,2020,Food Services,Kikkoman Corp,1,1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+2801.T_2021,2801.T,2021,Food Services,Kikkoman Corp,1,1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+2801.T_2022,2801.T,2022,Food Services,Kikkoman Corp,1,1,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+2801.T_2023,2801.T,2023,Food Services,Kikkoman Corp,8,8,0.125,0.125,0.625,0.0,0.0,0.0,0.125,1.0
+2802.T_2014,2802.T,2014,Food Services,Ajinomoto Co Inc,1,1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+2802.T_2017,2802.T,2017,Food Services,Ajinomoto Co Inc,1,1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+2802.T_2020,2802.T,2020,Food Services,Ajinomoto Co Inc,4,4,0.5,0.25,0.25,0.0,0.0,0.0,0.0,1.0
+2802.T_2022,2802.T,2022,Food Services,Ajinomoto Co Inc,2,2,0.0,0.5,0.0,0.5,0.0,0.0,0.0,1.0
+2802.T_2023,2802.T,2023,Food Services,Ajinomoto Co Inc,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+2810.T_2018,2810.T,2018,Food Services,House Foods Group Inc,2,2,0.5,0.0,0.5,0.0,0.0,0.0,0.0,1.0
+2810.T_2020,2810.T,2020,Food Services,House Foods Group Inc,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+2810.T_2021,2810.T,2021,Food Services,House Foods Group Inc,2,2,0.0,0.0,0.0,0.0,0.0,0.5,0.5,1.0
+2810.T_2023,2810.T,2023,Food Services,House Foods Group Inc,1,1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+2871.T_2015,2871.T,2015,Food Services,Nichirei Corp,1,1,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+2871.T_2017,2871.T,2017,Food Services,Nichirei Corp,1,1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+2871.T_2018,2871.T,2018,Food Services,Nichirei Corp,4,4,0.5,0.0,0.25,0.0,0.0,0.0,0.25,1.0
+2871.T_2019,2871.T,2019,Food Services,Nichirei Corp,2,2,0.0,0.0,0.0,0.5,0.0,0.0,0.5,1.0
+2871.T_2020,2871.T,2020,Food Services,Nichirei Corp,9,9,0.3333333333333333,0.0,0.4444444444444444,0.0,0.0,0.0,0.2222222222222222,0.9999999999999999
+2871.T_2021,2871.T,2021,Food Services,Nichirei Corp,5,5,0.4,0.2,0.0,0.0,0.0,0.0,0.4,1.0
+2871.T_2022,2871.T,2022,Food Services,Nichirei Corp,4,4,0.0,0.0,0.25,0.0,0.0,0.0,0.75,1.0
+2871.T_2023,2871.T,2023,Food Services,Nichirei Corp,3,3,0.3333333333333333,0.0,0.0,0.0,0.3333333333333333,0.0,0.3333333333333333,1.0
+2897.T_2020,2897.T,2020,Food Services,Nissin Foods Holdings Co Ltd,1,1,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0
+2897.T_2021,2897.T,2021,Food Services,Nissin Foods Holdings Co Ltd,1,1,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0
+2897.T_2022,2897.T,2022,Food Services,Nissin Foods Holdings Co Ltd,4,4,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0
+2912.TW_2012,2912.TW,2012,Retail,President Chain Store Corp,1,1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+2912.TW_2015,2912.TW,2015,Retail,President Chain Store Corp,1,1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+2912.TW_2018,2912.TW,2018,Retail,President Chain Store Corp,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+2912.TW_2019,2912.TW,2019,Retail,President Chain Store Corp,1,1,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0
+2912.TW_2020,2912.TW,2020,Retail,President Chain Store Corp,1,1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+2912.TW_2021,2912.TW,2021,Retail,President Chain Store Corp,2,2,0.5,0.0,0.5,0.0,0.0,0.0,0.0,1.0
+2912.TW_2022,2912.TW,2022,Retail,President Chain Store Corp,2,2,0.5,0.0,0.5,0.0,0.0,0.0,0.0,1.0
+2912.TW_2023,2912.TW,2023,Retail,President Chain Store Corp,3,3,0.3333333333333333,0.0,0.3333333333333333,0.0,0.0,0.0,0.3333333333333333,1.0
+3382.T_2013,3382.T,2013,Retail,Seven & i Holdings Co Ltd,1,1,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+3382.T_2014,3382.T,2014,Retail,Seven & i Holdings Co Ltd,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+3382.T_2016,3382.T,2016,Retail,Seven & i Holdings Co Ltd,1,1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+4661.T_2023,4661.T,2023,Food Services,Oriental Land Co Ltd,1,1,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0
+4755.T_2012,4755.T,2012,Retail,Rakuten Group Inc,3,3,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0
+4755.T_2019,4755.T,2019,Retail,Rakuten Group Inc,4,4,0.0,0.0,0.0,0.0,0.75,0.0,0.25,1.0
+4755.T_2020,4755.T,2020,Retail,Rakuten Group Inc,5,5,0.2,0.0,0.0,0.0,0.6,0.0,0.2,1.0
+4755.T_2021,4755.T,2021,Retail,Rakuten Group Inc,5,5,0.0,0.2,0.0,0.0,0.6,0.0,0.2,1.0
+4755.T_2022,4755.T,2022,Retail,Rakuten Group Inc,5,5,0.2,0.0,0.0,0.0,0.8,0.0,0.0,1.0
+6808.HK_2012,6808.HK,2012,Retail,Sun Art Retail Group Ltd,2,2,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+6808.HK_2014,6808.HK,2014,Retail,Sun Art Retail Group Ltd,1,1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+7453.T_2021,7453.T,2021,Retail,Ryohin Keikaku Co Ltd,5,5,0.6,0.0,0.2,0.2,0.0,0.0,0.0,1.0
+7453.T_2022,7453.T,2022,Retail,Ryohin Keikaku Co Ltd,5,5,0.6,0.0,0.0,0.2,0.0,0.0,0.2,1.0
+7453.T_2023,7453.T,2023,Retail,Ryohin Keikaku Co Ltd,5,5,0.8,0.0,0.0,0.2,0.0,0.0,0.0,1.0
+9832.T_2014,9832.T,2014,Retail,Autobacs Seven Co Ltd,2,2,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+9832.T_2021,9832.T,2021,Retail,Autobacs Seven Co Ltd,2,2,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+9832.T_2022,9832.T,2022,Retail,Autobacs Seven Co Ltd,3,3,0.3333333333333333,0.3333333333333333,0.0,0.0,0.0,0.0,0.3333333333333333,1.0
+9832.T_2023,9832.T,2023,Retail,Autobacs Seven Co Ltd,1,1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+9843.T_2017,9843.T,2017,Retail,Nitori Holdings Co Ltd,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+9843.T_2019,9843.T,2019,Retail,Nitori Holdings Co Ltd,1,1,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0
+9843.T_2023,9843.T,2023,Retail,Nitori Holdings Co Ltd,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+9983.T_2015,9983.T,2015,Retail,Fast Retailing Co Ltd,1,1,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0
+9983.T_2016,9983.T,2016,Retail,Fast Retailing Co Ltd,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+9983.T_2017,9983.T,2017,Retail,Fast Retailing Co Ltd,1,1,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0
+9983.T_2020,9983.T,2020,Retail,Fast Retailing Co Ltd,2,2,0.5,0.0,0.0,0.5,0.0,0.0,0.0,1.0
+9983.T_2021,9983.T,2021,Retail,Fast Retailing Co Ltd,1,1,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0
+AAC.AX_2011,AAC.AX,2011,Food Services,Australian Agricultural Company Ltd,2,2,0.0,0.5,0.5,0.0,0.0,0.0,0.0,1.0
+AAC.AX_2018,AAC.AX,2018,Food Services,Australian Agricultural Company Ltd,4,4,0.0,0.0,0.75,0.0,0.0,0.0,0.25,1.0
+AAC.AX_2021,AAC.AX,2021,Food Services,Australian Agricultural Company Ltd,2,2,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+AAC.AX_2022,AAC.AX,2022,Food Services,Australian Agricultural Company Ltd,2,2,0.5,0.0,0.5,0.0,0.0,0.0,0.0,1.0
+AAC.AX_2023,AAC.AX,2023,Food Services,Australian Agricultural Company Ltd,4,4,0.5,0.0,0.5,0.0,0.0,0.0,0.0,1.0
+AAP.N_2016,AAP.N,2016,Retail,Advance Auto Parts Inc,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+AAP.N_2017,AAP.N,2017,Retail,Advance Auto Parts Inc,2,2,0.0,0.5,0.0,0.5,0.0,0.0,0.0,1.0
+AAP.N_2018,AAP.N,2018,Retail,Advance Auto Parts Inc,3,3,0.0,0.6666666666666666,0.0,0.3333333333333333,0.0,0.0,0.0,1.0
+AAP.N_2020,AAP.N,2020,Retail,Advance Auto Parts Inc,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+ABF.L_2012,ABF.L,2012,Food Services,Associated British Foods PLC,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+ABF.L_2013,ABF.L,2013,Food Services,Associated British Foods PLC,1,1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+ABF.L_2014,ABF.L,2014,Food Services,Associated British Foods PLC,1,1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+ABF.L_2016,ABF.L,2016,Food Services,Associated British Foods PLC,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+ABF.L_2021,ABF.L,2021,Food Services,Associated British Foods PLC,1,1,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0
+ABF.L_2022,ABF.L,2022,Food Services,Associated British Foods PLC,2,2,0.0,0.5,0.5,0.0,0.0,0.0,0.0,1.0
+ACCP.PA_2018,ACCP.PA,2018,Food Services,Accor SA,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+ACCP.PA_2021,ACCP.PA,2021,Food Services,Accor SA,1,1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+AD.AS_2011,AD.AS,2011,Retail,Koninklijke Ahold Delhaize NV,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+AD.AS_2013,AD.AS,2013,Retail,Koninklijke Ahold Delhaize NV,1,1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+AD.AS_2015,AD.AS,2015,Retail,Koninklijke Ahold Delhaize NV,1,1,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0
+AD.AS_2016,AD.AS,2016,Retail,Koninklijke Ahold Delhaize NV,1,1,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0
+AD.AS_2017,AD.AS,2017,Retail,Koninklijke Ahold Delhaize NV,2,2,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+AD.AS_2018,AD.AS,2018,Retail,Koninklijke Ahold Delhaize NV,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+AD.AS_2019,AD.AS,2019,Retail,Koninklijke Ahold Delhaize NV,3,3,0.0,0.3333333333333333,0.3333333333333333,0.3333333333333333,0.0,0.0,0.0,1.0
+AD.AS_2020,AD.AS,2020,Retail,Koninklijke Ahold Delhaize NV,2,2,0.0,0.5,0.5,0.0,0.0,0.0,0.0,1.0
+AD.AS_2021,AD.AS,2021,Retail,Koninklijke Ahold Delhaize NV,13,13,0.0,0.3076923076923077,0.3076923076923077,0.23076923076923078,0.0,0.0,0.15384615384615385,1.0
+AD.AS_2022,AD.AS,2022,Retail,Koninklijke Ahold Delhaize NV,6,6,0.16666666666666666,0.6666666666666666,0.16666666666666666,0.0,0.0,0.0,0.0,0.9999999999999999
+AD.AS_2023,AD.AS,2023,Retail,Koninklijke Ahold Delhaize NV,5,5,0.4,0.2,0.2,0.0,0.0,0.0,0.2,1.0
+ADM.N_2011,ADM.N,2011,Food Services,Archer-Daniels-Midland Co,1,1,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0
+ADM.N_2012,ADM.N,2012,Food Services,Archer-Daniels-Midland Co,1,1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+ADM.N_2014,ADM.N,2014,Food Services,Archer-Daniels-Midland Co,2,2,0.0,0.5,0.5,0.0,0.0,0.0,0.0,1.0
+ADM.N_2015,ADM.N,2015,Food Services,Archer-Daniels-Midland Co,6,6,0.16666666666666666,0.16666666666666666,0.3333333333333333,0.16666666666666666,0.0,0.16666666666666666,0.0,0.9999999999999999
+ADM.N_2016,ADM.N,2016,Food Services,Archer-Daniels-Midland Co,1,1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+ADM.N_2017,ADM.N,2017,Food Services,Archer-Daniels-Midland Co,3,3,0.0,0.3333333333333333,0.3333333333333333,0.0,0.0,0.3333333333333333,0.0,1.0
+ADM.N_2018,ADM.N,2018,Food Services,Archer-Daniels-Midland Co,1,1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+ADM.N_2019,ADM.N,2019,Food Services,Archer-Daniels-Midland Co,1,1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+ADM.N_2020,ADM.N,2020,Food Services,Archer-Daniels-Midland Co,5,5,0.2,0.0,0.2,0.0,0.0,0.6,0.0,1.0
+ADM.N_2022,ADM.N,2022,Food Services,Archer-Daniels-Midland Co,2,2,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+AEO.N_2018,AEO.N,2018,Retail,American Eagle Outfitters Inc,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+AEO.N_2019,AEO.N,2019,Retail,American Eagle Outfitters Inc,1,1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+AEO.N_2021,AEO.N,2021,Retail,American Eagle Outfitters Inc,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+ALFAA.MX_2014,ALFAA.MX,2014,Food Services,Alfa SAB de CV,1,1,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0
+ALFAA.MX_2015,ALFAA.MX,2015,Food Services,Alfa SAB de CV,2,2,0.0,0.5,0.0,0.0,0.5,0.0,0.0,1.0
+ALFAA.MX_2016,ALFAA.MX,2016,Food Services,Alfa SAB de CV,1,1,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0
+ALFAA.MX_2017,ALFAA.MX,2017,Food Services,Alfa SAB de CV,1,1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+ALFAA.MX_2019,ALFAA.MX,2019,Food Services,Alfa SAB de CV,4,4,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0
+ALFAA.MX_2021,ALFAA.MX,2021,Food Services,Alfa SAB de CV,6,6,0.16666666666666666,0.3333333333333333,0.0,0.3333333333333333,0.16666666666666666,0.0,0.0,0.9999999999999999
+ALFAA.MX_2022,ALFAA.MX,2022,Food Services,Alfa SAB de CV,6,6,0.0,0.5,0.0,0.16666666666666666,0.3333333333333333,0.0,0.0,1.0
+ALFAA.MX_2023,ALFAA.MX,2023,Food Services,Alfa SAB de CV,2,2,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+ALL.AX_2021,ALL.AX,2021,Food Services,Aristocrat Leisure Ltd,1,1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+ALL.AX_2022,ALL.AX,2022,Food Services,Aristocrat Leisure Ltd,1,1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+ALL.AX_2023,ALL.AX,2023,Food Services,Aristocrat Leisure Ltd,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+AMA.MC_2023,AMA.MC,2023,Food Services,Amadeus IT Group SA,2,2,0.5,0.5,0.0,0.0,0.0,0.0,0.0,1.0
+AMZN.OQ_2013,AMZN.OQ,2013,Retail,Amazon.com Inc,5,5,0.2,0.2,0.0,0.6,0.0,0.0,0.0,1.0
+AMZN.OQ_2015,AMZN.OQ,2015,Retail,Amazon.com Inc,6,6,0.16666666666666666,0.0,0.0,0.0,0.8333333333333334,0.0,0.0,1.0
+AMZN.OQ_2017,AMZN.OQ,2017,Retail,Amazon.com Inc,8,8,0.125,0.125,0.0,0.25,0.5,0.0,0.0,1.0
+AMZN.OQ_2019,AMZN.OQ,2019,Retail,Amazon.com Inc,16,16,0.0,0.5,0.0,0.0625,0.3125,0.0,0.125,1.0
+AMZN.OQ_2020,AMZN.OQ,2020,Retail,Amazon.com Inc,22,22,0.0,0.3181818181818182,0.0,0.0,0.22727272727272727,0.0,0.45454545454545453,1.0
+AMZN.OQ_2021,AMZN.OQ,2021,Retail,Amazon.com Inc,2,2,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+ARYN.S_2023,ARYN.S,2023,Food Services,Aryzta AG,1,1,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0
+ATD.TO_2011,ATD.TO,2011,Retail,Alimentation Couche-Tard Inc,3,3,0.0,0.6666666666666666,0.0,0.3333333333333333,0.0,0.0,0.0,1.0
+ATD.TO_2012,ATD.TO,2012,Retail,Alimentation Couche-Tard Inc,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+ATD.TO_2013,ATD.TO,2013,Retail,Alimentation Couche-Tard Inc,2,2,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+ATD.TO_2015,ATD.TO,2015,Retail,Alimentation Couche-Tard Inc,3,3,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+ATD.TO_2016,ATD.TO,2016,Retail,Alimentation Couche-Tard Inc,4,4,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+ATD.TO_2017,ATD.TO,2017,Retail,Alimentation Couche-Tard Inc,5,5,0.4,0.6,0.0,0.0,0.0,0.0,0.0,1.0
+ATD.TO_2023,ATD.TO,2023,Retail,Alimentation Couche-Tard Inc,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+AVOL.S_2016,AVOL.S,2016,Retail,Avolta AG,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+AVOL.S_2020,AVOL.S,2020,Retail,Avolta AG,1,1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+AVOL.S_2021,AVOL.S,2021,Retail,Avolta AG,6,6,0.3333333333333333,0.5,0.0,0.16666666666666666,0.0,0.0,0.0,0.9999999999999999
+AVOL.S_2022,AVOL.S,2022,Retail,Avolta AG,5,5,0.0,0.4,0.0,0.0,0.6,0.0,0.0,1.0
+AXFO.ST_2012,AXFO.ST,2012,Retail,Axfood AB,2,2,0.5,0.0,0.0,0.5,0.0,0.0,0.0,1.0
+AXFO.ST_2013,AXFO.ST,2013,Retail,Axfood AB,1,1,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0
+AXFO.ST_2014,AXFO.ST,2014,Retail,Axfood AB,1,1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+AXFO.ST_2015,AXFO.ST,2015,Retail,Axfood AB,4,4,0.0,0.5,0.5,0.0,0.0,0.0,0.0,1.0
+AXFO.ST_2016,AXFO.ST,2016,Retail,Axfood AB,3,3,0.3333333333333333,0.6666666666666666,0.0,0.0,0.0,0.0,0.0,1.0
+AXFO.ST_2017,AXFO.ST,2017,Retail,Axfood AB,2,2,0.5,0.0,0.5,0.0,0.0,0.0,0.0,1.0
+AXFO.ST_2018,AXFO.ST,2018,Retail,Axfood AB,3,3,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+AXFO.ST_2019,AXFO.ST,2019,Retail,Axfood AB,2,2,0.5,0.0,0.0,0.5,0.0,0.0,0.0,1.0
+AXFO.ST_2021,AXFO.ST,2021,Retail,Axfood AB,4,4,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+AXFO.ST_2022,AXFO.ST,2022,Retail,Axfood AB,2,2,0.0,0.0,0.5,0.0,0.5,0.0,0.0,1.0
+AXFO.ST_2023,AXFO.ST,2023,Retail,Axfood AB,6,6,0.0,0.16666666666666666,0.5,0.0,0.3333333333333333,0.0,0.0,1.0
+AZO.N_2023,AZO.N,2023,Retail,Autozone Inc,2,2,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+BBWI.N_2023,BBWI.N,2023,Retail,Bath & Body Works Inc,1,1,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0
+BBY.N_2014,BBY.N,2014,Retail,Best Buy Co Inc,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+BBY.N_2015,BBY.N,2015,Retail,Best Buy Co Inc,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+BBY.N_2016,BBY.N,2016,Retail,Best Buy Co Inc,1,1,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0
+BBY.N_2018,BBY.N,2018,Retail,Best Buy Co Inc,3,3,0.0,0.6666666666666666,0.0,0.3333333333333333,0.0,0.0,0.0,1.0
+BBY.N_2019,BBY.N,2019,Retail,Best Buy Co Inc,2,2,0.0,0.5,0.0,0.5,0.0,0.0,0.0,1.0
+BBY.N_2020,BBY.N,2020,Retail,Best Buy Co Inc,2,2,0.0,0.5,0.0,0.5,0.0,0.0,0.0,1.0
+BBY.N_2023,BBY.N,2023,Retail,Best Buy Co Inc,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+BG.N_2011,BG.N,2011,Food Services,Bunge Global SA,2,2,0.0,0.0,0.0,0.0,0.0,0.5,0.5,1.0
+BG.N_2012,BG.N,2012,Food Services,Bunge Global SA,2,2,0.0,0.5,0.0,0.0,0.0,0.0,0.5,1.0
+BG.N_2013,BG.N,2013,Food Services,Bunge Global SA,1,1,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0
+BG.N_2014,BG.N,2014,Food Services,Bunge Global SA,3,3,0.3333333333333333,0.0,0.0,0.0,0.0,0.6666666666666666,0.0,1.0
+BG.N_2015,BG.N,2015,Food Services,Bunge Global SA,2,2,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0
+BG.N_2016,BG.N,2016,Food Services,Bunge Global SA,3,3,0.3333333333333333,0.0,0.0,0.0,0.0,0.6666666666666666,0.0,1.0
+BG.N_2017,BG.N,2017,Food Services,Bunge Global SA,2,2,0.5,0.0,0.5,0.0,0.0,0.0,0.0,1.0
+BG.N_2019,BG.N,2019,Food Services,Bunge Global SA,2,2,0.0,0.0,0.5,0.0,0.0,0.5,0.0,1.0
+BG.N_2020,BG.N,2020,Food Services,Bunge Global SA,3,3,0.0,0.0,0.3333333333333333,0.0,0.0,0.6666666666666666,0.0,1.0
+BG.N_2021,BG.N,2021,Food Services,Bunge Global SA,5,5,0.0,0.2,0.4,0.0,0.0,0.2,0.2,1.0
+BIMAS.IS_2020,BIMAS.IS,2020,Retail,BIM Birlesik Magazalar AS,3,3,0.3333333333333333,0.0,0.0,0.3333333333333333,0.3333333333333333,0.0,0.0,1.0
+BIMAS.IS_2021,BIMAS.IS,2021,Retail,BIM Birlesik Magazalar AS,3,3,0.3333333333333333,0.0,0.3333333333333333,0.0,0.3333333333333333,0.0,0.0,1.0
+BIMAS.IS_2022,BIMAS.IS,2022,Retail,BIM Birlesik Magazalar AS,3,3,0.3333333333333333,0.0,0.0,0.0,0.6666666666666666,0.0,0.0,1.0
+BIMAS.IS_2023,BIMAS.IS,2023,Retail,BIM Birlesik Magazalar AS,15,15,0.2,0.06666666666666667,0.0,0.2,0.13333333333333333,0.0,0.4,1.0
+BIMBOA.MX_2019,BIMBOA.MX,2019,Food Services,Grupo Bimbo SAB de CV,1,1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+BIMBOA.MX_2021,BIMBOA.MX,2021,Food Services,Grupo Bimbo SAB de CV,1,1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+BIMBOA.MX_2022,BIMBOA.MX,2022,Food Services,Grupo Bimbo SAB de CV,1,1,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+BIMBOA.MX_2023,BIMBOA.MX,2023,Food Services,Grupo Bimbo SAB de CV,7,7,0.0,0.14285714285714285,0.2857142857142857,0.2857142857142857,0.2857142857142857,0.0,0.0,0.9999999999999999
+BRFS3.SA_2015,BRFS3.SA,2015,Food Services,BRF SA,2,2,0.5,0.0,0.0,0.0,0.0,0.0,0.5,1.0
+BRFS3.SA_2017,BRFS3.SA,2017,Food Services,BRF SA,2,2,0.5,0.5,0.0,0.0,0.0,0.0,0.0,1.0
+BRFS3.SA_2021,BRFS3.SA,2021,Food Services,BRF SA,8,8,0.0,0.125,0.25,0.0,0.5,0.125,0.0,1.0
+BRFS3.SA_2022,BRFS3.SA,2022,Food Services,BRF SA,2,2,0.0,0.5,0.0,0.0,0.0,0.5,0.0,1.0
+BRFS3.SA_2023,BRFS3.SA,2023,Food Services,BRF SA,4,4,0.0,0.25,0.25,0.0,0.25,0.25,0.0,1.0
+CAG.N_2011,CAG.N,2011,Food Services,Conagra Brands Inc,1,1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+CAG.N_2012,CAG.N,2012,Food Services,Conagra Brands Inc,2,2,0.0,0.0,0.5,0.5,0.0,0.0,0.0,1.0
+CAG.N_2013,CAG.N,2013,Food Services,Conagra Brands Inc,1,1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+CAG.N_2014,CAG.N,2014,Food Services,Conagra Brands Inc,2,2,0.0,0.0,0.0,0.5,0.0,0.5,0.0,1.0
+CAG.N_2015,CAG.N,2015,Food Services,Conagra Brands Inc,2,2,0.0,0.0,0.0,0.5,0.0,0.5,0.0,1.0
+CAG.N_2016,CAG.N,2016,Food Services,Conagra Brands Inc,1,1,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0
+CAG.N_2017,CAG.N,2017,Food Services,Conagra Brands Inc,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+CAG.N_2022,CAG.N,2022,Food Services,Conagra Brands Inc,2,2,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0
+CAKE.OQ_2014,CAKE.OQ,2014,Food Services,Cheesecake Factory Inc,1,1,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0
+CAKE.OQ_2015,CAKE.OQ,2015,Food Services,Cheesecake Factory Inc,3,3,0.3333333333333333,0.3333333333333333,0.0,0.0,0.3333333333333333,0.0,0.0,1.0
+CAKE.OQ_2016,CAKE.OQ,2016,Food Services,Cheesecake Factory Inc,1,1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+CAKE.OQ_2018,CAKE.OQ,2018,Food Services,Cheesecake Factory Inc,2,2,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0
+CARR.PA_2012,CARR.PA,2012,Retail,Carrefour SA,3,3,0.6666666666666666,0.0,0.0,0.0,0.0,0.3333333333333333,0.0,1.0
+CARR.PA_2015,CARR.PA,2015,Retail,Carrefour SA,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+CARR.PA_2017,CARR.PA,2017,Retail,Carrefour SA,8,8,0.0,0.0,0.75,0.125,0.0,0.125,0.0,1.0
+CARR.PA_2018,CARR.PA,2018,Retail,Carrefour SA,3,3,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+CARR.PA_2020,CARR.PA,2020,Retail,Carrefour SA,1,1,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0
+CCL.L_2011,CCL.L,2011,Food Services,Carnival PLC,1,1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+CCL.L_2013,CCL.L,2013,Food Services,Carnival PLC,1,1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+CCL.L_2014,CCL.L,2014,Food Services,Carnival PLC,3,3,0.3333333333333333,0.6666666666666666,0.0,0.0,0.0,0.0,0.0,1.0
+CCL.L_2015,CCL.L,2015,Food Services,Carnival PLC,2,2,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+CCL.L_2016,CCL.L,2016,Food Services,Carnival PLC,2,2,0.5,0.0,0.0,0.0,0.5,0.0,0.0,1.0
+CCL.L_2017,CCL.L,2017,Food Services,Carnival PLC,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+CCL.N_2011,CCL.N,2011,Food Services,Carnival Corp,1,1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+CCL.N_2013,CCL.N,2013,Food Services,Carnival Corp,1,1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+CCL.N_2014,CCL.N,2014,Food Services,Carnival Corp,3,3,0.3333333333333333,0.6666666666666666,0.0,0.0,0.0,0.0,0.0,1.0
+CCL.N_2015,CCL.N,2015,Food Services,Carnival Corp,2,2,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+CCL.N_2016,CCL.N,2016,Food Services,Carnival Corp,2,2,0.5,0.0,0.0,0.0,0.5,0.0,0.0,1.0
+CCL.N_2017,CCL.N,2017,Food Services,Carnival Corp,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+CEH.AX_2011,CEH.AX,2011,Food Services,Coast Entertainment Holdings Ltd,1,1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+CENCOSUD.SN_2018,CENCOSUD.SN,2018,Retail,Cencosud SA,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+CENCOSUD.SN_2020,CENCOSUD.SN,2020,Retail,Cencosud SA,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+CENCOSUD.SN_2021,CENCOSUD.SN,2021,Retail,Cencosud SA,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+CENCOSUD.SN_2022,CENCOSUD.SN,2022,Retail,Cencosud SA,2,2,0.5,0.0,0.0,0.0,0.5,0.0,0.0,1.0
+CMG.N_2011,CMG.N,2011,Food Services,Chipotle Mexican Grill Inc,1,1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+CMG.N_2012,CMG.N,2012,Food Services,Chipotle Mexican Grill Inc,1,1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+CMG.N_2013,CMG.N,2013,Food Services,Chipotle Mexican Grill Inc,1,1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+COLR.BR_2012,COLR.BR,2012,Retail,Colruyt Group NV,1,1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+COLR.BR_2013,COLR.BR,2013,Retail,Colruyt Group NV,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+COLR.BR_2015,COLR.BR,2015,Retail,Colruyt Group NV,2,2,0.5,0.0,0.0,0.0,0.5,0.0,0.0,1.0
+COLR.BR_2016,COLR.BR,2016,Retail,Colruyt Group NV,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+COLR.BR_2018,COLR.BR,2018,Retail,Colruyt Group NV,2,2,0.0,0.0,0.5,0.0,0.5,0.0,0.0,1.0
+COLR.BR_2019,COLR.BR,2019,Retail,Colruyt Group NV,8,8,0.25,0.0,0.125,0.25,0.375,0.0,0.0,1.0
+COLR.BR_2020,COLR.BR,2020,Retail,Colruyt Group NV,2,2,0.0,0.0,0.5,0.0,0.5,0.0,0.0,1.0
+COLR.BR_2021,COLR.BR,2021,Retail,Colruyt Group NV,5,5,0.2,0.0,0.0,0.0,0.4,0.2,0.2,1.0
+COLR.BR_2022,COLR.BR,2022,Retail,Colruyt Group NV,7,7,0.14285714285714285,0.42857142857142855,0.14285714285714285,0.0,0.2857142857142857,0.0,0.0,0.9999999999999999
+COLR.BR_2023,COLR.BR,2023,Retail,Colruyt Group NV,7,7,0.0,0.2857142857142857,0.2857142857142857,0.14285714285714285,0.0,0.0,0.2857142857142857,0.9999999999999999
+COPEC.SN_2011,COPEC.SN,2011,Retail,Empresas Copec SA,5,5,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0
+COPEC.SN_2012,COPEC.SN,2012,Retail,Empresas Copec SA,7,7,0.14285714285714285,0.14285714285714285,0.0,0.0,0.5714285714285714,0.14285714285714285,0.0,1.0
+COPEC.SN_2013,COPEC.SN,2013,Retail,Empresas Copec SA,9,9,0.1111111111111111,0.0,0.0,0.0,0.7777777777777778,0.1111111111111111,0.0,1.0
+COPEC.SN_2014,COPEC.SN,2014,Retail,Empresas Copec SA,5,5,0.2,0.0,0.0,0.2,0.6,0.0,0.0,1.0
+COPEC.SN_2015,COPEC.SN,2015,Retail,Empresas Copec SA,2,2,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0
+COPEC.SN_2016,COPEC.SN,2016,Retail,Empresas Copec SA,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+COPEC.SN_2017,COPEC.SN,2017,Retail,Empresas Copec SA,3,3,0.6666666666666666,0.0,0.0,0.0,0.0,0.3333333333333333,0.0,1.0
+COPEC.SN_2018,COPEC.SN,2018,Retail,Empresas Copec SA,6,6,0.3333333333333333,0.0,0.0,0.0,0.6666666666666666,0.0,0.0,1.0
+COPEC.SN_2019,COPEC.SN,2019,Retail,Empresas Copec SA,4,4,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0
+COPEC.SN_2020,COPEC.SN,2020,Retail,Empresas Copec SA,6,6,0.16666666666666666,0.0,0.0,0.0,0.5,0.0,0.3333333333333333,1.0
+COPEC.SN_2021,COPEC.SN,2021,Retail,Empresas Copec SA,10,10,0.2,0.1,0.0,0.0,0.3,0.1,0.3,1.0
+COPEC.SN_2022,COPEC.SN,2022,Retail,Empresas Copec SA,7,7,0.14285714285714285,0.0,0.0,0.0,0.5714285714285714,0.14285714285714285,0.14285714285714285,0.9999999999999998
+COPEC.SN_2023,COPEC.SN,2023,Retail,Empresas Copec SA,8,8,0.375,0.0,0.0,0.0,0.25,0.0,0.375,1.0
+COST.OQ_2011,COST.OQ,2011,Retail,Costco Wholesale Corp,3,3,0.0,0.0,0.0,0.6666666666666666,0.3333333333333333,0.0,0.0,1.0
+COST.OQ_2012,COST.OQ,2012,Retail,Costco Wholesale Corp,3,3,0.6666666666666666,0.0,0.3333333333333333,0.0,0.0,0.0,0.0,1.0
+COST.OQ_2013,COST.OQ,2013,Retail,Costco Wholesale Corp,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+COST.OQ_2014,COST.OQ,2014,Retail,Costco Wholesale Corp,2,2,0.5,0.0,0.5,0.0,0.0,0.0,0.0,1.0
+COST.OQ_2015,COST.OQ,2015,Retail,Costco Wholesale Corp,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+COST.OQ_2017,COST.OQ,2017,Retail,Costco Wholesale Corp,2,2,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+COST.OQ_2018,COST.OQ,2018,Retail,Costco Wholesale Corp,3,3,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+COST.OQ_2019,COST.OQ,2019,Retail,Costco Wholesale Corp,1,1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+COST.OQ_2020,COST.OQ,2020,Retail,Costco Wholesale Corp,2,2,0.5,0.0,0.5,0.0,0.0,0.0,0.0,1.0
+COST.OQ_2021,COST.OQ,2021,Retail,Costco Wholesale Corp,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+COST.OQ_2023,COST.OQ,2023,Retail,Costco Wholesale Corp,2,2,0.5,0.0,0.0,0.5,0.0,0.0,0.0,1.0
+CPB.OQ_2015,CPB.OQ,2015,Food Services,Campbell's Co,4,4,0.0,0.0,0.0,0.0,0.5,0.5,0.0,1.0
+CPB.OQ_2016,CPB.OQ,2016,Food Services,Campbell's Co,3,3,0.0,0.0,0.3333333333333333,0.0,0.3333333333333333,0.3333333333333333,0.0,1.0
+CPB.OQ_2019,CPB.OQ,2019,Food Services,Campbell's Co,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+CPB.OQ_2023,CPB.OQ,2023,Food Services,Campbell's Co,2,2,0.0,0.0,0.0,0.5,0.0,0.5,0.0,1.0
+CPF.BK_2014,CPF.BK,2014,Food Services,Charoen Pokphand Foods PCL,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+CPF.BK_2015,CPF.BK,2015,Food Services,Charoen Pokphand Foods PCL,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+CPF.BK_2017,CPF.BK,2017,Food Services,Charoen Pokphand Foods PCL,2,2,0.5,0.0,0.0,0.0,0.0,0.0,0.5,1.0
+CPF.BK_2018,CPF.BK,2018,Food Services,Charoen Pokphand Foods PCL,1,1,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0
+CPF.BK_2020,CPF.BK,2020,Food Services,Charoen Pokphand Foods PCL,3,3,0.3333333333333333,0.0,0.0,0.0,0.0,0.0,0.6666666666666666,1.0
+CPF.BK_2022,CPF.BK,2022,Food Services,Charoen Pokphand Foods PCL,2,2,0.0,0.5,0.5,0.0,0.0,0.0,0.0,1.0
+CPF.BK_2023,CPF.BK,2023,Food Services,Charoen Pokphand Foods PCL,3,3,0.3333333333333333,0.6666666666666666,0.0,0.0,0.0,0.0,0.0,1.0
+CPG.L_2019,CPG.L,2019,Food Services,Compass Group PLC,1,1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+CPG.L_2021,CPG.L,2021,Food Services,Compass Group PLC,3,3,0.3333333333333333,0.3333333333333333,0.3333333333333333,0.0,0.0,0.0,0.0,1.0
+CPG.L_2022,CPG.L,2022,Food Services,Compass Group PLC,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+CPIN.JK_2017,CPIN.JK,2017,Food Services,Charoen Pokphand Indonesia Tbk PT,1,1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+CPIN.JK_2019,CPIN.JK,2019,Food Services,Charoen Pokphand Indonesia Tbk PT,1,1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+CPIN.JK_2021,CPIN.JK,2021,Food Services,Charoen Pokphand Indonesia Tbk PT,1,1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+CURY.L_2015,CURY.L,2015,Retail,Currys PLC,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+CURY.L_2016,CURY.L,2016,Retail,Currys PLC,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+CURY.L_2019,CURY.L,2019,Retail,Currys PLC,7,7,0.0,0.0,0.0,0.8571428571428571,0.14285714285714285,0.0,0.0,1.0
+CURY.L_2020,CURY.L,2020,Retail,Currys PLC,2,2,0.5,0.5,0.0,0.0,0.0,0.0,0.0,1.0
+CURY.L_2021,CURY.L,2021,Retail,Currys PLC,2,2,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+CURY.L_2022,CURY.L,2022,Retail,Currys PLC,7,7,0.42857142857142855,0.14285714285714285,0.0,0.42857142857142855,0.0,0.0,0.0,1.0
+CURY.L_2023,CURY.L,2023,Retail,Currys PLC,6,6,0.16666666666666666,0.5,0.0,0.3333333333333333,0.0,0.0,0.0,1.0
+CWK.L_2020,CWK.L,2020,Food Services,Cranswick PLC,1,1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+CWK.L_2021,CWK.L,2021,Food Services,Cranswick PLC,1,1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+CWK.L_2022,CWK.L,2022,Food Services,Cranswick PLC,2,2,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+CWK.L_2023,CWK.L,2023,Food Services,Cranswick PLC,3,3,0.0,0.3333333333333333,0.3333333333333333,0.0,0.3333333333333333,0.0,0.0,1.0
+DANO.PA_2017,DANO.PA,2017,Food Services,Danone SA,1,1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+DANO.PA_2018,DANO.PA,2018,Food Services,Danone SA,2,2,0.5,0.0,0.5,0.0,0.0,0.0,0.0,1.0
+DANO.PA_2019,DANO.PA,2019,Food Services,Danone SA,4,4,0.0,0.0,0.25,0.25,0.0,0.0,0.5,1.0
+DANO.PA_2021,DANO.PA,2021,Food Services,Danone SA,1,1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+DANO.PA_2022,DANO.PA,2022,Food Services,Danone SA,3,3,0.3333333333333333,0.0,0.6666666666666666,0.0,0.0,0.0,0.0,1.0
+DANO.PA_2023,DANO.PA,2023,Food Services,Danone SA,2,2,0.0,0.5,0.5,0.0,0.0,0.0,0.0,1.0
+DELF.SI_2015,DELF.SI,2015,Food Services,Delfi Ltd,1,1,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+DELF.SI_2018,DELF.SI,2018,Food Services,Delfi Ltd,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+DELF.SI_2019,DELF.SI,2019,Food Services,Delfi Ltd,4,4,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+DELF.SI_2022,DELF.SI,2022,Food Services,Delfi Ltd,4,4,0.0,0.0,0.0,0.5,0.0,0.0,0.5,1.0
+DELF.SI_2023,DELF.SI,2023,Food Services,Delfi Ltd,2,2,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+DFIR.SI_2022,DFIR.SI,2022,Retail,DFI Retail Group Holdings Ltd,2,2,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+DKS.N_2020,DKS.N,2020,Retail,DICK'S Sporting Goods Inc,2,2,0.5,0.0,0.0,0.5,0.0,0.0,0.0,1.0
+DKS.N_2021,DKS.N,2021,Retail,DICK'S Sporting Goods Inc,1,1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+DKS.N_2022,DKS.N,2022,Retail,DICK'S Sporting Goods Inc,1,1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+DLTR.OQ_2020,DLTR.OQ,2020,Retail,Dollar Tree Inc,1,1,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+DLTR.OQ_2022,DLTR.OQ,2022,Retail,Dollar Tree Inc,2,2,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+DNLM.L_2020,DNLM.L,2020,Retail,Dunelm Group PLC,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+DNLM.L_2023,DNLM.L,2023,Retail,Dunelm Group PLC,3,3,0.3333333333333333,0.3333333333333333,0.0,0.3333333333333333,0.0,0.0,0.0,1.0
+DOM.L_2019,DOM.L,2019,Food Services,Domino's Pizza Group PLC,1,1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+DOM.L_2021,DOM.L,2021,Food Services,Domino's Pizza Group PLC,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+DOM.L_2022,DOM.L,2022,Food Services,Domino's Pizza Group PLC,1,1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+DRI.N_2018,DRI.N,2018,Food Services,Darden Restaurants Inc,1,1,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0
+DRI.N_2019,DRI.N,2019,Food Services,Darden Restaurants Inc,8,8,0.0,0.5,0.125,0.25,0.0,0.0,0.125,1.0
+DRI.N_2020,DRI.N,2020,Food Services,Darden Restaurants Inc,5,5,0.0,0.4,0.4,0.2,0.0,0.0,0.0,1.0
+DRI.N_2021,DRI.N,2021,Food Services,Darden Restaurants Inc,14,14,0.0,0.35714285714285715,0.2857142857142857,0.21428571428571427,0.0,0.0,0.14285714285714285,1.0
+DRI.N_2022,DRI.N,2022,Food Services,Darden Restaurants Inc,7,7,0.0,0.42857142857142855,0.2857142857142857,0.0,0.0,0.0,0.2857142857142857,0.9999999999999999
+DRI.N_2023,DRI.N,2023,Food Services,Darden Restaurants Inc,1,1,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0
+EBRO.MC_2016,EBRO.MC,2016,Food Services,Ebro Foods SA,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+EBRO.MC_2019,EBRO.MC,2019,Food Services,Ebro Foods SA,2,2,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+ELD.AX_2013,ELD.AX,2013,Food Services,Elders Ltd,1,1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+ELD.AX_2017,ELD.AX,2017,Food Services,Elders Ltd,1,1,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+ELD.AX_2020,ELD.AX,2020,Food Services,Elders Ltd,3,3,0.3333333333333333,0.0,0.6666666666666666,0.0,0.0,0.0,0.0,1.0
+ELD.AX_2021,ELD.AX,2021,Food Services,Elders Ltd,9,9,0.0,0.2222222222222222,0.6666666666666666,0.0,0.0,0.0,0.1111111111111111,1.0
+ELD.AX_2022,ELD.AX,2022,Food Services,Elders Ltd,2,2,0.5,0.0,0.0,0.5,0.0,0.0,0.0,1.0
+ELD.AX_2023,ELD.AX,2023,Food Services,Elders Ltd,2,2,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+EMMN.S_2019,EMMN.S,2019,Food Services,Emmi AG,3,3,0.3333333333333333,0.3333333333333333,0.0,0.0,0.0,0.0,0.3333333333333333,1.0
+EMMN.S_2021,EMMN.S,2021,Food Services,Emmi AG,3,3,0.3333333333333333,0.0,0.3333333333333333,0.0,0.0,0.0,0.3333333333333333,1.0
+EMMN.S_2022,EMMN.S,2022,Food Services,Emmi AG,4,4,0.25,0.0,0.5,0.0,0.0,0.0,0.25,1.0
+EMMN.S_2023,EMMN.S,2023,Food Services,Emmi AG,3,3,0.0,0.0,0.3333333333333333,0.3333333333333333,0.3333333333333333,0.0,0.0,1.0
+EMPa.TO_2020,EMPa.TO,2020,Retail,Empire Company Ltd,2,2,0.5,0.0,0.0,0.5,0.0,0.0,0.0,1.0
+EMPa.TO_2022,EMPa.TO,2022,Retail,Empire Company Ltd,2,2,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+EMPa.TO_2023,EMPa.TO,2023,Retail,Empire Company Ltd,1,1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+EXHO.PA_2014,EXHO.PA,2014,Food Services,Sodexo SA,1,1,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+EXHO.PA_2015,EXHO.PA,2015,Food Services,Sodexo SA,3,3,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+EXHO.PA_2016,EXHO.PA,2016,Food Services,Sodexo SA,2,2,0.0,0.5,0.5,0.0,0.0,0.0,0.0,1.0
+EXHO.PA_2017,EXHO.PA,2017,Food Services,Sodexo SA,1,1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+EXHO.PA_2019,EXHO.PA,2019,Food Services,Sodexo SA,5,5,0.0,0.0,0.8,0.2,0.0,0.0,0.0,1.0
+EXHO.PA_2021,EXHO.PA,2021,Food Services,Sodexo SA,2,2,0.5,0.0,0.5,0.0,0.0,0.0,0.0,1.0
+EXHO.PA_2022,EXHO.PA,2022,Food Services,Sodexo SA,2,2,0.0,0.5,0.5,0.0,0.0,0.0,0.0,1.0
+FALABELLA.SN_2015,FALABELLA.SN,2015,Retail,Falabella SA,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+FALABELLA.SN_2019,FALABELLA.SN,2019,Retail,Falabella SA,1,1,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+FALABELLA.SN_2020,FALABELLA.SN,2020,Retail,Falabella SA,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+FALABELLA.SN_2021,FALABELLA.SN,2021,Retail,Falabella SA,4,4,0.5,0.25,0.0,0.0,0.25,0.0,0.0,1.0
+FALABELLA.SN_2022,FALABELLA.SN,2022,Retail,Falabella SA,2,2,0.5,0.5,0.0,0.0,0.0,0.0,0.0,1.0
+FIEG.DE_2022,FIEG.DE,2022,Retail,Fielmann Group AG,2,2,0.5,0.0,0.0,0.0,0.0,0.5,0.0,1.0
+FIVEDR.MM_2019,FIVEDR.MM,2019,Retail,X5 Retail Group NV,4,4,0.0,0.25,0.25,0.25,0.25,0.0,0.0,1.0
+FIVEDR.MM_2020,FIVEDR.MM,2020,Retail,X5 Retail Group NV,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+FIVEDR.MM_2021,FIVEDR.MM,2021,Retail,X5 Retail Group NV,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+FL.N_2018,FL.N,2018,Retail,Foot Locker Inc,4,4,0.5,0.0,0.0,0.5,0.0,0.0,0.0,1.0
+FL.N_2021,FL.N,2021,Retail,Foot Locker Inc,1,1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+FL.N_2022,FL.N,2022,Retail,Foot Locker Inc,1,1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+FL.N_2023,FL.N,2023,Retail,Foot Locker Inc,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+FLO.N_2012,FLO.N,2012,Food Services,Flowers Foods Inc,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+FLO.N_2017,FLO.N,2017,Food Services,Flowers Foods Inc,1,1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+FLT.AX_2019,FLT.AX,2019,Food Services,Flight Centre Travel Group Ltd,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+FLT.AX_2022,FLT.AX,2022,Food Services,Flight Centre Travel Group Ltd,3,3,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+FLT.AX_2023,FLT.AX,2023,Food Services,Flight Centre Travel Group Ltd,1,1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+FLUT.N_2020,FLUT.N,2020,Food Services,Flutter Entertainment PLC,1,1,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+FRNM.SI_2014,FRNM.SI,2014,Food Services,Fraser and Neave Ltd,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+FRNM.SI_2018,FRNM.SI,2018,Food Services,Fraser and Neave Ltd,1,1,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0
+FRNM.SI_2019,FRNM.SI,2019,Food Services,Fraser and Neave Ltd,1,1,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0
+FRNM.SI_2020,FRNM.SI,2020,Food Services,Fraser and Neave Ltd,5,5,0.0,0.0,0.0,0.6,0.4,0.0,0.0,1.0
+FRNM.SI_2021,FRNM.SI,2021,Food Services,Fraser and Neave Ltd,17,17,0.11764705882352941,0.0,0.17647058823529413,0.47058823529411764,0.17647058823529413,0.058823529411764705,0.0,1.0
+FRNM.SI_2022,FRNM.SI,2022,Food Services,Fraser and Neave Ltd,15,15,0.13333333333333333,0.0,0.2,0.2,0.3333333333333333,0.0,0.13333333333333333,1.0
+FRNM.SI_2023,FRNM.SI,2023,Food Services,Fraser and Neave Ltd,12,12,0.3333333333333333,0.08333333333333333,0.0,0.3333333333333333,0.16666666666666666,0.0,0.08333333333333333,1.0
+GAGR.SI_2011,GAGR.SI,2011,Food Services,Golden Agri-Resources Ltd,6,6,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0
+GAGR.SI_2012,GAGR.SI,2012,Food Services,Golden Agri-Resources Ltd,7,7,0.0,0.0,0.14285714285714285,0.0,0.0,0.8571428571428571,0.0,1.0
+GAGR.SI_2013,GAGR.SI,2013,Food Services,Golden Agri-Resources Ltd,8,8,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0
+GAGR.SI_2014,GAGR.SI,2014,Food Services,Golden Agri-Resources Ltd,6,6,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0
+GAGR.SI_2015,GAGR.SI,2015,Food Services,Golden Agri-Resources Ltd,4,4,0.0,0.0,0.25,0.0,0.0,0.75,0.0,1.0
+GAGR.SI_2016,GAGR.SI,2016,Food Services,Golden Agri-Resources Ltd,6,6,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0
+GAGR.SI_2017,GAGR.SI,2017,Food Services,Golden Agri-Resources Ltd,2,2,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+GAGR.SI_2019,GAGR.SI,2019,Food Services,Golden Agri-Resources Ltd,6,6,0.0,0.0,0.16666666666666666,0.0,0.0,0.5,0.3333333333333333,1.0
+GAGR.SI_2020,GAGR.SI,2020,Food Services,Golden Agri-Resources Ltd,2,2,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0
+GAGR.SI_2021,GAGR.SI,2021,Food Services,Golden Agri-Resources Ltd,2,2,0.0,0.0,0.5,0.0,0.0,0.5,0.0,1.0
+GAGR.SI_2022,GAGR.SI,2022,Food Services,Golden Agri-Resources Ltd,11,11,0.09090909090909091,0.09090909090909091,0.18181818181818182,0.0,0.0,0.45454545454545453,0.18181818181818182,1.0
+GAGR.SI_2023,GAGR.SI,2023,Food Services,Golden Agri-Resources Ltd,3,3,0.0,0.3333333333333333,0.0,0.0,0.0,0.3333333333333333,0.3333333333333333,1.0
+GAP.N_2021,GAP.N,2021,Retail,Gap Inc,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+GENM.KL_2018,GENM.KL,2018,Food Services,Genting Malaysia Bhd,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+GENM.KL_2022,GENM.KL,2022,Food Services,Genting Malaysia Bhd,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+GENM.KL_2023,GENM.KL,2023,Food Services,Genting Malaysia Bhd,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+GENP.KL_2011,GENP.KL,2011,Food Services,Genting Plantations Bhd,3,3,0.6666666666666666,0.0,0.0,0.0,0.0,0.3333333333333333,0.0,1.0
+GENP.KL_2012,GENP.KL,2012,Food Services,Genting Plantations Bhd,1,1,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0
+GENP.KL_2014,GENP.KL,2014,Food Services,Genting Plantations Bhd,3,3,0.0,0.0,0.6666666666666666,0.0,0.0,0.3333333333333333,0.0,1.0
+GENP.KL_2017,GENP.KL,2017,Food Services,Genting Plantations Bhd,7,7,0.2857142857142857,0.0,0.14285714285714285,0.0,0.0,0.5714285714285714,0.0,1.0
+GENP.KL_2018,GENP.KL,2018,Food Services,Genting Plantations Bhd,1,1,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0
+GENP.KL_2019,GENP.KL,2019,Food Services,Genting Plantations Bhd,2,2,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0
+GENP.KL_2020,GENP.KL,2020,Food Services,Genting Plantations Bhd,2,2,0.5,0.0,0.0,0.0,0.0,0.5,0.0,1.0
+GENP.KL_2021,GENP.KL,2021,Food Services,Genting Plantations Bhd,1,1,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0
+GENP.KL_2022,GENP.KL,2022,Food Services,Genting Plantations Bhd,4,4,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0
+GENP.KL_2023,GENP.KL,2023,Food Services,Genting Plantations Bhd,1,1,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0
+GENS.SI_2012,GENS.SI,2012,Food Services,Genting Singapore Ltd,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+GENS.SI_2018,GENS.SI,2018,Food Services,Genting Singapore Ltd,3,3,0.3333333333333333,0.0,0.0,0.6666666666666666,0.0,0.0,0.0,1.0
+GENS.SI_2021,GENS.SI,2021,Food Services,Genting Singapore Ltd,3,3,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+GENS.SI_2022,GENS.SI,2022,Food Services,Genting Singapore Ltd,2,2,0.0,0.5,0.0,0.0,0.5,0.0,0.0,1.0
+GENS.SI_2023,GENS.SI,2023,Food Services,Genting Singapore Ltd,4,4,0.0,0.75,0.0,0.0,0.25,0.0,0.0,1.0
+GIS.N_2016,GIS.N,2016,Food Services,General Mills Inc,3,3,0.0,0.3333333333333333,0.0,0.6666666666666666,0.0,0.0,0.0,1.0
+GNC.AX_2023,GNC.AX,2023,Retail,Graincorp Ltd,3,3,0.3333333333333333,0.0,0.6666666666666666,0.0,0.0,0.0,0.0,1.0
+GPC.N_2018,GPC.N,2018,Retail,Genuine Parts Co,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+GPC.N_2019,GPC.N,2019,Retail,Genuine Parts Co,2,2,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+GPC.N_2020,GPC.N,2020,Retail,Genuine Parts Co,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+GPC.N_2021,GPC.N,2021,Retail,Genuine Parts Co,4,4,0.75,0.25,0.0,0.0,0.0,0.0,0.0,1.0
+GRG.L_2014,GRG.L,2014,Food Services,Greggs PLC,1,1,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0
+GRG.L_2015,GRG.L,2015,Food Services,Greggs PLC,1,1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+GRG.L_2016,GRG.L,2016,Food Services,Greggs PLC,2,2,0.5,0.0,0.5,0.0,0.0,0.0,0.0,1.0
+GRG.L_2017,GRG.L,2017,Food Services,Greggs PLC,5,5,0.4,0.0,0.2,0.4,0.0,0.0,0.0,1.0
+GRG.L_2018,GRG.L,2018,Food Services,Greggs PLC,6,6,0.3333333333333333,0.0,0.3333333333333333,0.3333333333333333,0.0,0.0,0.0,1.0
+GRG.L_2020,GRG.L,2020,Food Services,Greggs PLC,4,4,0.0,0.25,0.25,0.25,0.0,0.0,0.25,1.0
+GRG.L_2021,GRG.L,2021,Food Services,Greggs PLC,4,4,0.25,0.25,0.0,0.25,0.0,0.0,0.25,1.0
+GRG.L_2022,GRG.L,2022,Food Services,Greggs PLC,6,6,0.3333333333333333,0.5,0.16666666666666666,0.0,0.0,0.0,0.0,0.9999999999999999
+GRG.L_2023,GRG.L,2023,Food Services,Greggs PLC,1,1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+GRPN.OQ_2017,GRPN.OQ,2017,Retail,Groupon Inc,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+H.N_2013,H.N,2013,Food Services,Hyatt Hotels Corp,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+H.N_2014,H.N,2014,Food Services,Hyatt Hotels Corp,1,1,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0
+HD.N_2012,HD.N,2012,Retail,Home Depot Inc,8,8,0.5,0.0,0.0,0.5,0.0,0.0,0.0,1.0
+HD.N_2014,HD.N,2014,Retail,Home Depot Inc,1,1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+HD.N_2017,HD.N,2017,Retail,Home Depot Inc,2,2,0.5,0.0,0.0,0.0,0.5,0.0,0.0,1.0
+HD.N_2018,HD.N,2018,Retail,Home Depot Inc,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+HEAD.L_2019,HEAD.L,2019,Retail,Headlam Group PLC,1,1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+HEAD.L_2021,HEAD.L,2021,Retail,Headlam Group PLC,2,2,0.5,0.5,0.0,0.0,0.0,0.0,0.0,1.0
+HEAD.L_2022,HEAD.L,2022,Retail,Headlam Group PLC,2,2,0.5,0.5,0.0,0.0,0.0,0.0,0.0,1.0
+HFD.L_2022,HFD.L,2022,Retail,Halfords Group PLC,5,5,0.2,0.4,0.0,0.2,0.2,0.0,0.0,1.0
+HMPRO.BK_2020,HMPRO.BK,2020,Retail,Home Product Center PCL,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+HMPRO.BK_2021,HMPRO.BK,2021,Retail,Home Product Center PCL,2,2,0.5,0.0,0.0,0.5,0.0,0.0,0.0,1.0
+HMPRO.BK_2022,HMPRO.BK,2022,Retail,Home Product Center PCL,2,2,0.5,0.0,0.0,0.0,0.5,0.0,0.0,1.0
+HMb.ST_2014,HMb.ST,2014,Retail,H & M Hennes & Mauritz AB,1,1,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0
+HMb.ST_2015,HMb.ST,2015,Retail,H & M Hennes & Mauritz AB,5,5,0.0,0.0,0.0,0.8,0.2,0.0,0.0,1.0
+HMb.ST_2016,HMb.ST,2016,Retail,H & M Hennes & Mauritz AB,1,1,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0
+HMb.ST_2018,HMb.ST,2018,Retail,H & M Hennes & Mauritz AB,3,3,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0
+HMb.ST_2019,HMb.ST,2019,Retail,H & M Hennes & Mauritz AB,2,2,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0
+HMb.ST_2020,HMb.ST,2020,Retail,H & M Hennes & Mauritz AB,5,5,0.2,0.2,0.0,0.6,0.0,0.0,0.0,1.0
+HMb.ST_2021,HMb.ST,2021,Retail,H & M Hennes & Mauritz AB,5,5,0.6,0.4,0.0,0.0,0.0,0.0,0.0,1.0
+HMb.ST_2022,HMb.ST,2022,Retail,H & M Hennes & Mauritz AB,3,3,0.3333333333333333,0.3333333333333333,0.0,0.0,0.0,0.0,0.3333333333333333,1.0
+HMb.ST_2023,HMb.ST,2023,Retail,H & M Hennes & Mauritz AB,6,6,0.16666666666666666,0.3333333333333333,0.0,0.5,0.0,0.0,0.0,1.0
+HRL.N_2022,HRL.N,2022,Food Services,Hormel Foods Corp,2,2,0.0,0.5,0.0,0.0,0.5,0.0,0.0,1.0
+HRL.N_2023,HRL.N,2023,Food Services,Hormel Foods Corp,2,2,0.0,0.5,0.0,0.0,0.5,0.0,0.0,1.0
+HSY.N_2013,HSY.N,2013,Food Services,Hershey Co,2,2,0.0,0.5,0.0,0.5,0.0,0.0,0.0,1.0
+HSY.N_2020,HSY.N,2020,Food Services,Hershey Co,2,2,0.0,0.5,0.5,0.0,0.0,0.0,0.0,1.0
+HVN.AX_2011,HVN.AX,2011,Retail,Harvey Norman Holdings Ltd,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+IHG.L_2019,IHG.L,2019,Food Services,InterContinental Hotels Group PLC,3,3,0.0,0.3333333333333333,0.0,0.3333333333333333,0.0,0.0,0.3333333333333333,1.0
+IHG.L_2020,IHG.L,2020,Food Services,InterContinental Hotels Group PLC,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+IHG.L_2021,IHG.L,2021,Food Services,InterContinental Hotels Group PLC,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+INCH.L_2012,INCH.L,2012,Retail,Inchcape PLC,1,1,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0
+INCH.L_2023,INCH.L,2023,Retail,Inchcape PLC,2,2,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+INDF.JK_2016,INDF.JK,2016,Food Services,Indofood Sukses Makmur Tbk PT,2,2,0.5,0.0,0.0,0.0,0.0,0.5,0.0,1.0
+INDF.JK_2020,INDF.JK,2020,Food Services,Indofood Sukses Makmur Tbk PT,3,3,0.6666666666666666,0.0,0.0,0.0,0.0,0.3333333333333333,0.0,1.0
+INDF.JK_2023,INDF.JK,2023,Food Services,Indofood Sukses Makmur Tbk PT,1,1,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+INGR.N_2016,INGR.N,2016,Food Services,Ingredion Inc,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+INGR.N_2019,INGR.N,2019,Food Services,Ingredion Inc,2,2,0.5,0.0,0.5,0.0,0.0,0.0,0.0,1.0
+INGR.N_2020,INGR.N,2020,Food Services,Ingredion Inc,2,2,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+INGR.N_2021,INGR.N,2021,Food Services,Ingredion Inc,3,3,0.0,0.0,0.3333333333333333,0.6666666666666666,0.0,0.0,0.0,1.0
+INGR.N_2022,INGR.N,2022,Food Services,Ingredion Inc,1,1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+INGR.N_2023,INGR.N,2023,Food Services,Ingredion Inc,1,1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+IOIB.KL_2011,IOIB.KL,2011,Food Services,IOI Corporation Bhd,3,3,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0
+IOIB.KL_2012,IOIB.KL,2012,Food Services,IOI Corporation Bhd,3,3,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0
+IOIB.KL_2013,IOIB.KL,2013,Food Services,IOI Corporation Bhd,3,3,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0
+IOIB.KL_2014,IOIB.KL,2014,Food Services,IOI Corporation Bhd,9,9,0.0,0.0,0.0,0.0,0.2222222222222222,0.7777777777777778,0.0,1.0
+IOIB.KL_2015,IOIB.KL,2015,Food Services,IOI Corporation Bhd,3,3,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0
+IOIB.KL_2016,IOIB.KL,2016,Food Services,IOI Corporation Bhd,2,2,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0
+IOIB.KL_2017,IOIB.KL,2017,Food Services,IOI Corporation Bhd,5,5,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0
+IOIB.KL_2018,IOIB.KL,2018,Food Services,IOI Corporation Bhd,1,1,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0
+IOIB.KL_2020,IOIB.KL,2020,Food Services,IOI Corporation Bhd,2,2,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0
+IOIB.KL_2021,IOIB.KL,2021,Food Services,IOI Corporation Bhd,3,3,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0
+IOIB.KL_2022,IOIB.KL,2022,Food Services,IOI Corporation Bhd,2,2,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0
+IOIB.KL_2023,IOIB.KL,2023,Food Services,IOI Corporation Bhd,5,5,0.0,0.8,0.0,0.0,0.0,0.2,0.0,1.0
+ITX.MC_2011,ITX.MC,2011,Retail,Industria de Diseno Textil SA,2,2,0.0,0.5,0.0,0.5,0.0,0.0,0.0,1.0
+ITX.MC_2012,ITX.MC,2012,Retail,Industria de Diseno Textil SA,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+ITX.MC_2014,ITX.MC,2014,Retail,Industria de Diseno Textil SA,3,3,0.6666666666666666,0.0,0.0,0.3333333333333333,0.0,0.0,0.0,1.0
+ITX.MC_2016,ITX.MC,2016,Retail,Industria de Diseno Textil SA,3,3,0.3333333333333333,0.0,0.0,0.6666666666666666,0.0,0.0,0.0,1.0
+ITX.MC_2017,ITX.MC,2017,Retail,Industria de Diseno Textil SA,5,5,0.2,0.0,0.0,0.6,0.2,0.0,0.0,1.0
+ITX.MC_2018,ITX.MC,2018,Retail,Industria de Diseno Textil SA,5,5,0.2,0.0,0.0,0.8,0.0,0.0,0.0,1.0
+ITX.MC_2019,ITX.MC,2019,Retail,Industria de Diseno Textil SA,2,2,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0
+ITX.MC_2020,ITX.MC,2020,Retail,Industria de Diseno Textil SA,3,3,0.0,0.0,0.0,0.6666666666666666,0.3333333333333333,0.0,0.0,1.0
+ITX.MC_2021,ITX.MC,2021,Retail,Industria de Diseno Textil SA,9,9,0.3333333333333333,0.2222222222222222,0.0,0.3333333333333333,0.1111111111111111,0.0,0.0,1.0
+ITX.MC_2023,ITX.MC,2023,Retail,Industria de Diseno Textil SA,3,3,0.3333333333333333,0.0,0.0,0.3333333333333333,0.0,0.3333333333333333,0.0,1.0
+JBH.AX_2013,JBH.AX,2013,Retail,JB Hi-Fi Ltd,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+JBH.AX_2014,JBH.AX,2014,Retail,JB Hi-Fi Ltd,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+JBH.AX_2015,JBH.AX,2015,Retail,JB Hi-Fi Ltd,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+JBH.AX_2020,JBH.AX,2020,Retail,JB Hi-Fi Ltd,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+JBH.AX_2021,JBH.AX,2021,Retail,JB Hi-Fi Ltd,2,2,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+JBH.AX_2022,JBH.AX,2022,Retail,JB Hi-Fi Ltd,2,2,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+JBH.AX_2023,JBH.AX,2023,Retail,JB Hi-Fi Ltd,2,2,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+KER.WA_2012,KER.WA,2012,Food Services,Kernel Holding SA,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+KER.WA_2016,KER.WA,2016,Food Services,Kernel Holding SA,2,2,0.5,0.0,0.5,0.0,0.0,0.0,0.0,1.0
+KER.WA_2017,KER.WA,2017,Food Services,Kernel Holding SA,1,1,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0
+KER.WA_2018,KER.WA,2018,Food Services,Kernel Holding SA,1,1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+KER.WA_2019,KER.WA,2019,Food Services,Kernel Holding SA,2,2,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0
+KER.WA_2020,KER.WA,2020,Food Services,Kernel Holding SA,1,1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+KER.WA_2021,KER.WA,2021,Food Services,Kernel Holding SA,4,4,0.0,0.0,0.0,0.0,0.75,0.0,0.25,1.0
+KER.WA_2022,KER.WA,2022,Food Services,Kernel Holding SA,3,3,0.0,0.0,0.3333333333333333,0.0,0.3333333333333333,0.0,0.3333333333333333,1.0
+KESKOB.HE_2015,KESKOB.HE,2015,Retail,Kesko Oyj,2,2,0.0,0.5,0.0,0.0,0.5,0.0,0.0,1.0
+KESKOB.HE_2016,KESKOB.HE,2016,Retail,Kesko Oyj,8,8,0.0,0.125,0.0,0.0,0.875,0.0,0.0,1.0
+KESKOB.HE_2018,KESKOB.HE,2018,Retail,Kesko Oyj,6,6,0.16666666666666666,0.16666666666666666,0.0,0.16666666666666666,0.3333333333333333,0.0,0.16666666666666666,0.9999999999999999
+KESKOB.HE_2019,KESKOB.HE,2019,Retail,Kesko Oyj,3,3,0.6666666666666666,0.0,0.0,0.0,0.0,0.0,0.3333333333333333,1.0
+KESKOB.HE_2020,KESKOB.HE,2020,Retail,Kesko Oyj,5,5,0.2,0.6,0.0,0.0,0.0,0.0,0.2,1.0
+KESKOB.HE_2021,KESKOB.HE,2021,Retail,Kesko Oyj,3,3,0.3333333333333333,0.6666666666666666,0.0,0.0,0.0,0.0,0.0,1.0
+KESKOB.HE_2022,KESKOB.HE,2022,Retail,Kesko Oyj,2,2,0.5,0.0,0.0,0.0,0.5,0.0,0.0,1.0
+KESKOB.HE_2023,KESKOB.HE,2023,Retail,Kesko Oyj,3,3,0.3333333333333333,0.6666666666666666,0.0,0.0,0.0,0.0,0.0,1.0
+KGF.L_2014,KGF.L,2014,Retail,Kingfisher PLC,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+KGF.L_2016,KGF.L,2016,Retail,Kingfisher PLC,3,3,0.6666666666666666,0.3333333333333333,0.0,0.0,0.0,0.0,0.0,1.0
+KGF.L_2018,KGF.L,2018,Retail,Kingfisher PLC,2,2,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+KGF.L_2021,KGF.L,2021,Retail,Kingfisher PLC,2,2,0.0,0.5,0.0,0.0,0.0,0.5,0.0,1.0
+KGF.L_2023,KGF.L,2023,Retail,Kingfisher PLC,5,5,0.2,0.6,0.0,0.0,0.2,0.0,0.0,1.0
+KLKK.KL_2012,KLKK.KL,2012,Food Services,Kuala Lumpur Kepong Bhd,2,2,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0
+KLKK.KL_2013,KLKK.KL,2013,Food Services,Kuala Lumpur Kepong Bhd,4,4,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0
+KLKK.KL_2014,KLKK.KL,2014,Food Services,Kuala Lumpur Kepong Bhd,3,3,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0
+KLKK.KL_2015,KLKK.KL,2015,Food Services,Kuala Lumpur Kepong Bhd,2,2,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+KLKK.KL_2017,KLKK.KL,2017,Food Services,Kuala Lumpur Kepong Bhd,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+KLKK.KL_2018,KLKK.KL,2018,Food Services,Kuala Lumpur Kepong Bhd,4,4,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0
+KLKK.KL_2019,KLKK.KL,2019,Food Services,Kuala Lumpur Kepong Bhd,2,2,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0
+KLKK.KL_2021,KLKK.KL,2021,Food Services,Kuala Lumpur Kepong Bhd,1,1,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+KLKK.KL_2022,KLKK.KL,2022,Food Services,Kuala Lumpur Kepong Bhd,1,1,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0
+KMD.NZ_2014,KMD.NZ,2014,Retail,KMD Brands Ltd,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+KMD.NZ_2016,KMD.NZ,2016,Retail,KMD Brands Ltd,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+KMD.NZ_2018,KMD.NZ,2018,Retail,KMD Brands Ltd,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+KMD.NZ_2020,KMD.NZ,2020,Retail,KMD Brands Ltd,6,6,0.16666666666666666,0.16666666666666666,0.0,0.6666666666666666,0.0,0.0,0.0,1.0
+KMX.N_2012,KMX.N,2012,Retail,Carmax Inc,2,2,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+KMX.N_2013,KMX.N,2013,Retail,Carmax Inc,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+KMX.N_2016,KMX.N,2016,Retail,Carmax Inc,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+KMX.N_2017,KMX.N,2017,Retail,Carmax Inc,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+KMX.N_2022,KMX.N,2022,Retail,Carmax Inc,2,2,0.5,0.5,0.0,0.0,0.0,0.0,0.0,1.0
+KMX.N_2023,KMX.N,2023,Retail,Carmax Inc,3,3,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+KR.N_2020,KR.N,2020,Retail,Kroger Co,1,1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+KR.N_2021,KR.N,2021,Retail,Kroger Co,1,1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+KR.N_2022,KR.N,2022,Retail,Kroger Co,4,4,0.0,0.75,0.25,0.0,0.0,0.0,0.0,1.0
+KR.N_2023,KR.N,2023,Retail,Kroger Co,1,1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+KYGa.I_2018,KYGa.I,2018,Food Services,Kerry Group PLC,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+KYGa.I_2019,KYGa.I,2019,Food Services,Kerry Group PLC,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+KYGa.I_2020,KYGa.I,2020,Food Services,Kerry Group PLC,2,2,0.0,0.5,0.5,0.0,0.0,0.0,0.0,1.0
+KYGa.I_2021,KYGa.I,2021,Food Services,Kerry Group PLC,3,3,0.0,0.6666666666666666,0.3333333333333333,0.0,0.0,0.0,0.0,1.0
+KYGa.I_2022,KYGa.I,2022,Food Services,Kerry Group PLC,2,2,0.0,0.5,0.5,0.0,0.0,0.0,0.0,1.0
+KYGa.I_2023,KYGa.I,2023,Food Services,Kerry Group PLC,1,1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+L.TO_2017,L.TO,2017,Retail,Loblaw Companies Ltd,1,1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+L.TO_2019,L.TO,2019,Retail,Loblaw Companies Ltd,2,2,0.0,0.5,0.5,0.0,0.0,0.0,0.0,1.0
+L.TO_2021,L.TO,2021,Retail,Loblaw Companies Ltd,4,4,0.25,0.25,0.0,0.25,0.0,0.0,0.25,1.0
+L.TO_2022,L.TO,2022,Retail,Loblaw Companies Ltd,1,1,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+L.TO_2023,L.TO,2023,Retail,Loblaw Companies Ltd,1,1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+LISN.S_2015,LISN.S,2015,Food Services,Chocoladefabriken Lindt & Spruengli AG,1,1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+LISN.S_2016,LISN.S,2016,Food Services,Chocoladefabriken Lindt & Spruengli AG,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+LISN.S_2017,LISN.S,2017,Food Services,Chocoladefabriken Lindt & Spruengli AG,2,2,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+LISN.S_2018,LISN.S,2018,Food Services,Chocoladefabriken Lindt & Spruengli AG,1,1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+LISN.S_2019,LISN.S,2019,Food Services,Chocoladefabriken Lindt & Spruengli AG,1,1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+LISN.S_2020,LISN.S,2020,Food Services,Chocoladefabriken Lindt & Spruengli AG,2,2,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+LISN.S_2021,LISN.S,2021,Food Services,Chocoladefabriken Lindt & Spruengli AG,5,5,0.0,0.4,0.0,0.6,0.0,0.0,0.0,1.0
+LISN.S_2022,LISN.S,2022,Food Services,Chocoladefabriken Lindt & Spruengli AG,3,3,0.0,0.3333333333333333,0.6666666666666666,0.0,0.0,0.0,0.0,1.0
+LISN.S_2023,LISN.S,2023,Food Services,Chocoladefabriken Lindt & Spruengli AG,3,3,0.0,0.3333333333333333,0.3333333333333333,0.0,0.0,0.0,0.3333333333333333,1.0
+LOW.N_2021,LOW.N,2021,Retail,Lowe's Companies Inc,3,3,0.3333333333333333,0.6666666666666666,0.0,0.0,0.0,0.0,0.0,1.0
+LOW.N_2022,LOW.N,2022,Retail,Lowe's Companies Inc,1,1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+LREN3.SA_2014,LREN3.SA,2014,Retail,Lojas Renner SA,5,5,0.6,0.4,0.0,0.0,0.0,0.0,0.0,1.0
+LREN3.SA_2019,LREN3.SA,2019,Retail,Lojas Renner SA,1,1,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0
+LREN3.SA_2022,LREN3.SA,2022,Retail,Lojas Renner SA,7,7,0.14285714285714285,0.14285714285714285,0.0,0.7142857142857143,0.0,0.0,0.0,1.0
+LREN3.SA_2023,LREN3.SA,2023,Retail,Lojas Renner SA,2,2,0.5,0.0,0.0,0.5,0.0,0.0,0.0,1.0
+MAB.L_2019,MAB.L,2019,Food Services,Mitchells & Butlers PLC,6,6,0.3333333333333333,0.0,0.5,0.16666666666666666,0.0,0.0,0.0,0.9999999999999999
+MAB.L_2021,MAB.L,2021,Food Services,Mitchells & Butlers PLC,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+MAB.L_2022,MAB.L,2022,Food Services,Mitchells & Butlers PLC,2,2,0.5,0.0,0.0,0.5,0.0,0.0,0.0,1.0
+MAB.L_2023,MAB.L,2023,Food Services,Mitchells & Butlers PLC,17,17,0.17647058823529413,0.47058823529411764,0.17647058823529413,0.11764705882352941,0.058823529411764705,0.0,0.0,1.0
+MAR.OQ_2013,MAR.OQ,2013,Food Services,Marriott International Inc,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+MAR.OQ_2014,MAR.OQ,2014,Food Services,Marriott International Inc,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+MAR.OQ_2018,MAR.OQ,2018,Food Services,Marriott International Inc,2,2,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0
+MAR.OQ_2019,MAR.OQ,2019,Food Services,Marriott International Inc,3,3,0.3333333333333333,0.0,0.0,0.6666666666666666,0.0,0.0,0.0,1.0
+MAR.OQ_2021,MAR.OQ,2021,Food Services,Marriott International Inc,1,1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+MAR.OQ_2022,MAR.OQ,2022,Food Services,Marriott International Inc,2,2,0.5,0.5,0.0,0.0,0.0,0.0,0.0,1.0
+MAR.OQ_2023,MAR.OQ,2023,Food Services,Marriott International Inc,1,1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+MCD.N_2013,MCD.N,2013,Food Services,McDonald's Corp,1,1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+MCD.N_2020,MCD.N,2020,Food Services,McDonald's Corp,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+MFI.TO_2014,MFI.TO,2014,Food Services,Maple Leaf Foods Inc,1,1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+MFI.TO_2015,MFI.TO,2015,Food Services,Maple Leaf Foods Inc,6,6,0.3333333333333333,0.0,0.6666666666666666,0.0,0.0,0.0,0.0,1.0
+MFI.TO_2016,MFI.TO,2016,Food Services,Maple Leaf Foods Inc,3,3,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+MFI.TO_2017,MFI.TO,2017,Food Services,Maple Leaf Foods Inc,12,12,0.16666666666666666,0.08333333333333333,0.6666666666666666,0.0,0.0,0.0,0.08333333333333333,1.0
+MFI.TO_2018,MFI.TO,2018,Food Services,Maple Leaf Foods Inc,11,11,0.09090909090909091,0.09090909090909091,0.8181818181818182,0.0,0.0,0.0,0.0,1.0
+MFI.TO_2019,MFI.TO,2019,Food Services,Maple Leaf Foods Inc,10,10,0.1,0.4,0.5,0.0,0.0,0.0,0.0,1.0
+MFI.TO_2021,MFI.TO,2021,Food Services,Maple Leaf Foods Inc,5,5,0.0,0.2,0.6,0.0,0.0,0.0,0.2,1.0
+MFI.TO_2023,MFI.TO,2023,Food Services,Maple Leaf Foods Inc,3,3,0.0,0.3333333333333333,0.6666666666666666,0.0,0.0,0.0,0.0,1.0
+MGM.N_2012,MGM.N,2012,Food Services,MGM Resorts International,1,1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+MGM.N_2017,MGM.N,2017,Food Services,MGM Resorts International,2,2,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+MKC.N_2011,MKC.N,2011,Food Services,McCormick & Company Inc,1,1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+MKC.N_2014,MKC.N,2014,Food Services,McCormick & Company Inc,1,1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+MKC.N_2016,MKC.N,2016,Food Services,McCormick & Company Inc,1,1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+MKC.N_2021,MKC.N,2021,Food Services,McCormick & Company Inc,2,2,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+MKC.N_2023,MKC.N,2023,Food Services,McCormick & Company Inc,1,1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+MKS.L_2017,MKS.L,2017,Retail,Marks and Spencer Group PLC,2,2,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+MKS.L_2018,MKS.L,2018,Retail,Marks and Spencer Group PLC,1,1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+MKS.L_2019,MKS.L,2019,Retail,Marks and Spencer Group PLC,1,1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+MKS.L_2020,MKS.L,2020,Retail,Marks and Spencer Group PLC,1,1,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+MKS.L_2022,MKS.L,2022,Retail,Marks and Spencer Group PLC,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+MOWI.OL_2013,MOWI.OL,2013,Food Services,Mowi ASA,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+MOWI.OL_2016,MOWI.OL,2016,Food Services,Mowi ASA,5,5,0.0,0.2,0.4,0.2,0.0,0.0,0.2,1.0
+MOWI.OL_2019,MOWI.OL,2019,Food Services,Mowi ASA,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+MOWI.OL_2020,MOWI.OL,2020,Food Services,Mowi ASA,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+MOWI.OL_2021,MOWI.OL,2021,Food Services,Mowi ASA,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+MOWI.OL_2022,MOWI.OL,2022,Food Services,Mowi ASA,4,4,0.25,0.5,0.0,0.0,0.0,0.0,0.25,1.0
+MOWI.OL_2023,MOWI.OL,2023,Food Services,Mowi ASA,6,6,0.3333333333333333,0.5,0.16666666666666666,0.0,0.0,0.0,0.0,0.9999999999999999
+MRCO.NS_2017,MRCO.NS,2017,Food Services,Marico Ltd,7,7,0.2857142857142857,0.5714285714285714,0.0,0.0,0.0,0.0,0.14285714285714285,1.0
+MRCO.NS_2019,MRCO.NS,2019,Food Services,Marico Ltd,5,5,0.6,0.0,0.0,0.4,0.0,0.0,0.0,1.0
+MRCO.NS_2020,MRCO.NS,2020,Food Services,Marico Ltd,10,10,0.4,0.0,0.0,0.3,0.1,0.1,0.1,0.9999999999999999
+MRCO.NS_2021,MRCO.NS,2021,Food Services,Marico Ltd,9,9,0.2222222222222222,0.2222222222222222,0.0,0.3333333333333333,0.1111111111111111,0.0,0.1111111111111111,1.0
+MRCO.NS_2022,MRCO.NS,2022,Food Services,Marico Ltd,10,10,0.4,0.1,0.1,0.3,0.0,0.0,0.1,0.9999999999999999
+MRCO.NS_2023,MRCO.NS,2023,Food Services,Marico Ltd,8,8,0.375,0.125,0.125,0.375,0.0,0.0,0.0,1.0
+MRFG3.SA_2011,MRFG3.SA,2011,Food Services,Marfrig Global Foods SA,1,1,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0
+MRFG3.SA_2012,MRFG3.SA,2012,Food Services,Marfrig Global Foods SA,2,2,0.5,0.0,0.0,0.0,0.0,0.5,0.0,1.0
+MRFG3.SA_2013,MRFG3.SA,2013,Food Services,Marfrig Global Foods SA,2,2,0.5,0.0,0.0,0.5,0.0,0.0,0.0,1.0
+MRFG3.SA_2015,MRFG3.SA,2015,Food Services,Marfrig Global Foods SA,3,3,0.3333333333333333,0.0,0.3333333333333333,0.0,0.0,0.3333333333333333,0.0,1.0
+MRFG3.SA_2016,MRFG3.SA,2016,Food Services,Marfrig Global Foods SA,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+MRFG3.SA_2017,MRFG3.SA,2017,Food Services,Marfrig Global Foods SA,1,1,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0
+MRFG3.SA_2018,MRFG3.SA,2018,Food Services,Marfrig Global Foods SA,1,1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+MRFG3.SA_2019,MRFG3.SA,2019,Food Services,Marfrig Global Foods SA,2,2,0.0,0.0,0.5,0.0,0.0,0.5,0.0,1.0
+MRFG3.SA_2020,MRFG3.SA,2020,Food Services,Marfrig Global Foods SA,6,6,0.16666666666666666,0.0,0.3333333333333333,0.0,0.0,0.5,0.0,1.0
+MRFG3.SA_2021,MRFG3.SA,2021,Food Services,Marfrig Global Foods SA,3,3,0.3333333333333333,0.0,0.3333333333333333,0.0,0.0,0.3333333333333333,0.0,1.0
+MRFG3.SA_2022,MRFG3.SA,2022,Food Services,Marfrig Global Foods SA,8,8,0.375,0.0,0.5,0.0,0.0,0.125,0.0,1.0
+MRFG3.SA_2023,MRFG3.SA,2023,Food Services,Marfrig Global Foods SA,4,4,0.25,0.0,0.5,0.0,0.0,0.25,0.0,1.0
+MRU.TO_2022,MRU.TO,2022,Retail,Metro Inc,2,2,0.0,0.0,0.5,0.5,0.0,0.0,0.0,1.0
+MRU.TO_2023,MRU.TO,2023,Retail,Metro Inc,3,3,0.3333333333333333,0.6666666666666666,0.0,0.0,0.0,0.0,0.0,1.0
+MTS.AX_2016,MTS.AX,2016,Retail,Metcash Ltd,1,1,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0
+MTS.AX_2022,MTS.AX,2022,Retail,Metcash Ltd,1,1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+MTS.AX_2023,MTS.AX,2023,Retail,Metcash Ltd,1,1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+MYR.AX_2011,MYR.AX,2011,Retail,Myer Holdings Ltd,1,1,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+NESN.S_2012,NESN.S,2012,Food Services,Nestle SA,2,2,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+NESN.S_2018,NESN.S,2018,Food Services,Nestle SA,3,3,0.3333333333333333,0.0,0.3333333333333333,0.3333333333333333,0.0,0.0,0.0,1.0
+NESN.S_2019,NESN.S,2019,Food Services,Nestle SA,11,11,0.0,0.2727272727272727,0.2727272727272727,0.36363636363636365,0.0,0.0,0.09090909090909091,1.0
+NESN.S_2020,NESN.S,2020,Food Services,Nestle SA,6,6,0.5,0.16666666666666666,0.16666666666666666,0.16666666666666666,0.0,0.0,0.0,0.9999999999999999
+NESN.S_2021,NESN.S,2021,Food Services,Nestle SA,8,8,0.125,0.0,0.875,0.0,0.0,0.0,0.0,1.0
+NESN.S_2022,NESN.S,2022,Food Services,Nestle SA,3,3,0.6666666666666666,0.0,0.3333333333333333,0.0,0.0,0.0,0.0,1.0
+NESN.S_2023,NESN.S,2023,Food Services,Nestle SA,3,3,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+NPNJn.J_2012,NPNJn.J,2012,Retail,Naspers Ltd,3,3,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+NPNJn.J_2013,NPNJn.J,2013,Retail,Naspers Ltd,2,2,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+NPNJn.J_2014,NPNJn.J,2014,Retail,Naspers Ltd,2,2,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+NPNJn.J_2018,NPNJn.J,2018,Retail,Naspers Ltd,2,2,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+NPNJn.J_2022,NPNJn.J,2022,Retail,Naspers Ltd,2,2,0.0,0.5,0.0,0.0,0.0,0.0,0.5,1.0
+NPNJn.J_2023,NPNJn.J,2023,Retail,Naspers Ltd,3,3,0.3333333333333333,0.6666666666666666,0.0,0.0,0.0,0.0,0.0,1.0
+NWC.TO_2012,NWC.TO,2012,Retail,North West Company Inc,1,1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+NWC.TO_2017,NWC.TO,2017,Retail,North West Company Inc,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+NWC.TO_2018,NWC.TO,2018,Retail,North West Company Inc,1,1,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+NWC.TO_2021,NWC.TO,2021,Retail,North West Company Inc,1,1,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+NWC.TO_2023,NWC.TO,2023,Retail,North West Company Inc,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+ORK.OL_2016,ORK.OL,2016,Food Services,Orkla ASA,1,1,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0
+ORK.OL_2017,ORK.OL,2017,Food Services,Orkla ASA,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+ORK.OL_2018,ORK.OL,2018,Food Services,Orkla ASA,3,3,0.6666666666666666,0.0,0.0,0.3333333333333333,0.0,0.0,0.0,1.0
+ORK.OL_2019,ORK.OL,2019,Food Services,Orkla ASA,1,1,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0
+ORK.OL_2020,ORK.OL,2020,Food Services,Orkla ASA,1,1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+ORK.OL_2021,ORK.OL,2021,Food Services,Orkla ASA,3,3,0.3333333333333333,0.0,0.3333333333333333,0.3333333333333333,0.0,0.0,0.0,1.0
+ORK.OL_2022,ORK.OL,2022,Food Services,Orkla ASA,4,4,0.0,0.5,0.0,0.25,0.0,0.0,0.25,1.0
+ORK.OL_2023,ORK.OL,2023,Food Services,Orkla ASA,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+PEPT.KL_2016,PEPT.KL,2016,Food Services,PPB Group Bhd,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+PEPT.KL_2017,PEPT.KL,2017,Food Services,PPB Group Bhd,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+PEPT.KL_2019,PEPT.KL,2019,Food Services,PPB Group Bhd,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+PEPT.KL_2020,PEPT.KL,2020,Food Services,PPB Group Bhd,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+PEPT.KL_2021,PEPT.KL,2021,Food Services,PPB Group Bhd,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+PEPT.KL_2022,PEPT.KL,2022,Food Services,PPB Group Bhd,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+PEPT.KL_2023,PEPT.KL,2023,Food Services,PPB Group Bhd,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+PFD.L_2011,PFD.L,2011,Food Services,Premier Foods PLC,1,1,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0
+PFD.L_2012,PFD.L,2012,Food Services,Premier Foods PLC,2,2,0.5,0.0,0.5,0.0,0.0,0.0,0.0,1.0
+PFD.L_2013,PFD.L,2013,Food Services,Premier Foods PLC,2,2,0.5,0.0,0.0,0.5,0.0,0.0,0.0,1.0
+PFD.L_2015,PFD.L,2015,Food Services,Premier Foods PLC,1,1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+PFD.L_2017,PFD.L,2017,Food Services,Premier Foods PLC,1,1,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0
+PFD.L_2021,PFD.L,2021,Food Services,Premier Foods PLC,1,1,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+PFD.L_2022,PFD.L,2022,Food Services,Premier Foods PLC,1,1,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+PFT.AX_2023,PFT.AX,2023,Food Services,Pure Foods Tasmania Ltd,1,1,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+PIKJ.J_2011,PIKJ.J,2011,Retail,Pick N Pay Stores Ltd,2,2,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+PIKJ.J_2014,PIKJ.J,2014,Retail,Pick N Pay Stores Ltd,3,3,0.3333333333333333,0.6666666666666666,0.0,0.0,0.0,0.0,0.0,1.0
+PIKJ.J_2015,PIKJ.J,2015,Retail,Pick N Pay Stores Ltd,5,5,0.0,0.8,0.0,0.0,0.2,0.0,0.0,1.0
+PIKJ.J_2016,PIKJ.J,2016,Retail,Pick N Pay Stores Ltd,1,1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+PIKJ.J_2018,PIKJ.J,2018,Retail,Pick N Pay Stores Ltd,9,9,0.0,0.1111111111111111,0.2222222222222222,0.6666666666666666,0.0,0.0,0.0,1.0
+PIKJ.J_2019,PIKJ.J,2019,Retail,Pick N Pay Stores Ltd,8,8,0.125,0.0,0.0,0.875,0.0,0.0,0.0,1.0
+PIKJ.J_2020,PIKJ.J,2020,Retail,Pick N Pay Stores Ltd,6,6,0.0,0.0,0.8333333333333334,0.16666666666666666,0.0,0.0,0.0,1.0
+PIKJ.J_2021,PIKJ.J,2021,Retail,Pick N Pay Stores Ltd,6,6,0.0,0.0,0.16666666666666666,0.6666666666666666,0.16666666666666666,0.0,0.0,0.9999999999999999
+PIKJ.J_2022,PIKJ.J,2022,Retail,Pick N Pay Stores Ltd,4,4,0.25,0.0,0.25,0.25,0.0,0.0,0.25,1.0
+PIKJ.J_2023,PIKJ.J,2023,Retail,Pick N Pay Stores Ltd,3,3,0.0,0.0,0.6666666666666666,0.0,0.0,0.0,0.3333333333333333,1.0
+PMV.AX_2011,PMV.AX,2011,Retail,Premier Investments Ltd,1,1,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+PRKN.KL_2019,PRKN.KL,2019,Retail,Parkson Holdings Bhd,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+QVCGA.OQ_2011,QVCGA.OQ,2011,Retail,QVC Group Inc,1,1,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0
+QVCGA.OQ_2013,QVCGA.OQ,2013,Retail,QVC Group Inc,1,1,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0
+QVCGA.OQ_2020,QVCGA.OQ,2020,Retail,QVC Group Inc,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+RCL.N_2014,RCL.N,2014,Food Services,Royal Caribbean Cruises Ltd,1,1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+RNK.L_2023,RNK.L,2023,Food Services,Rank Group PLC,1,1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+ROST.OQ_2011,ROST.OQ,2011,Retail,Ross Stores Inc,1,1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+ROST.OQ_2012,ROST.OQ,2012,Retail,Ross Stores Inc,1,1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+ROST.OQ_2015,ROST.OQ,2015,Retail,Ross Stores Inc,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+ROST.OQ_2016,ROST.OQ,2016,Retail,Ross Stores Inc,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+ROST.OQ_2017,ROST.OQ,2017,Retail,Ross Stores Inc,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+ROST.OQ_2018,ROST.OQ,2018,Retail,Ross Stores Inc,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+ROST.OQ_2019,ROST.OQ,2019,Retail,Ross Stores Inc,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+ROST.OQ_2020,ROST.OQ,2020,Retail,Ross Stores Inc,3,3,0.6666666666666666,0.3333333333333333,0.0,0.0,0.0,0.0,0.0,1.0
+ROST.OQ_2021,ROST.OQ,2021,Retail,Ross Stores Inc,3,3,0.6666666666666666,0.3333333333333333,0.0,0.0,0.0,0.0,0.0,1.0
+ROST.OQ_2022,ROST.OQ,2022,Retail,Ross Stores Inc,3,3,0.3333333333333333,0.6666666666666666,0.0,0.0,0.0,0.0,0.0,1.0
+ROST.OQ_2023,ROST.OQ,2023,Retail,Ross Stores Inc,3,3,0.3333333333333333,0.6666666666666666,0.0,0.0,0.0,0.0,0.0,1.0
+SAP.TO_2015,SAP.TO,2015,Food Services,Saputo Inc,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+SAP.TO_2017,SAP.TO,2017,Food Services,Saputo Inc,1,1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+SAP.TO_2020,SAP.TO,2020,Food Services,Saputo Inc,1,1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+SAP.TO_2022,SAP.TO,2022,Food Services,Saputo Inc,4,4,0.0,0.0,0.25,0.25,0.5,0.0,0.0,1.0
+SAP.TO_2023,SAP.TO,2023,Food Services,Saputo Inc,4,4,0.25,0.0,0.5,0.25,0.0,0.0,0.0,1.0
+SBH.N_2021,SBH.N,2021,Retail,Sally Beauty Holdings Inc,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+SBRY.L_2021,SBRY.L,2021,Retail,J Sainsbury PLC,2,2,0.0,0.5,0.5,0.0,0.0,0.0,0.0,1.0
+SBRY.L_2022,SBRY.L,2022,Retail,J Sainsbury PLC,5,5,0.0,0.4,0.4,0.0,0.0,0.0,0.2,1.0
+SGR.AX_2015,SGR.AX,2015,Food Services,Star Entertainment Group Ltd,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+SGR.AX_2016,SGR.AX,2016,Food Services,Star Entertainment Group Ltd,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+SGR.AX_2020,SGR.AX,2020,Food Services,Star Entertainment Group Ltd,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+SHPJ.J_2014,SHPJ.J,2014,Retail,Shoprite Holdings Ltd,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+SHPJ.J_2016,SHPJ.J,2016,Retail,Shoprite Holdings Ltd,4,4,0.0,0.25,0.0,0.25,0.0,0.0,0.5,1.0
+SHPJ.J_2017,SHPJ.J,2017,Retail,Shoprite Holdings Ltd,2,2,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0
+SHPJ.J_2019,SHPJ.J,2019,Retail,Shoprite Holdings Ltd,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+SHPJ.J_2020,SHPJ.J,2020,Retail,Shoprite Holdings Ltd,6,6,0.6666666666666666,0.0,0.0,0.3333333333333333,0.0,0.0,0.0,1.0
+SHPJ.J_2021,SHPJ.J,2021,Retail,Shoprite Holdings Ltd,3,3,0.3333333333333333,0.0,0.0,0.0,0.3333333333333333,0.0,0.3333333333333333,1.0
+SHPJ.J_2022,SHPJ.J,2022,Retail,Shoprite Holdings Ltd,3,3,0.6666666666666666,0.0,0.0,0.0,0.0,0.0,0.3333333333333333,1.0
+SHPJ.J_2023,SHPJ.J,2023,Retail,Shoprite Holdings Ltd,7,7,0.14285714285714285,0.14285714285714285,0.0,0.2857142857142857,0.2857142857142857,0.0,0.14285714285714285,1.0
+SIG.N_2018,SIG.N,2018,Retail,Signet Jewelers Ltd,1,1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+SJM.N_2019,SJM.N,2019,Food Services,J M Smucker Co,1,1,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0
+SKC.NZ_2019,SKC.NZ,2019,Food Services,Skycity Entertainment Group Ltd,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+SMWH.L_2011,SMWH.L,2011,Retail,WH Smith PLC,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+SMWH.L_2012,SMWH.L,2012,Retail,WH Smith PLC,1,1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+SMWH.L_2013,SMWH.L,2013,Retail,WH Smith PLC,1,1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+SMWH.L_2016,SMWH.L,2016,Retail,WH Smith PLC,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+SMWH.L_2018,SMWH.L,2018,Retail,WH Smith PLC,1,1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+SMWH.L_2020,SMWH.L,2020,Retail,WH Smith PLC,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+SMWH.L_2021,SMWH.L,2021,Retail,WH Smith PLC,2,2,0.0,0.5,0.0,0.5,0.0,0.0,0.0,1.0
+SMWH.L_2022,SMWH.L,2022,Retail,WH Smith PLC,1,1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+SMWH.L_2023,SMWH.L,2023,Retail,WH Smith PLC,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+SPOR.KL_2017,SPOR.KL,2017,Food Services,Sports Toto Bhd,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+SPPJ.J_2011,SPPJ.J,2011,Retail,SPAR Group Ltd,2,2,0.5,0.0,0.0,0.0,0.0,0.0,0.5,1.0
+SPPJ.J_2016,SPPJ.J,2016,Retail,SPAR Group Ltd,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+SUL.AX_2011,SUL.AX,2011,Retail,Super Retail Group Ltd,1,1,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0
+SUL.AX_2012,SUL.AX,2012,Retail,Super Retail Group Ltd,2,2,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0
+SUL.AX_2013,SUL.AX,2013,Retail,Super Retail Group Ltd,2,2,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0
+SUL.AX_2014,SUL.AX,2014,Retail,Super Retail Group Ltd,6,6,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0
+SUL.AX_2015,SUL.AX,2015,Retail,Super Retail Group Ltd,5,5,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0
+SUL.AX_2018,SUL.AX,2018,Retail,Super Retail Group Ltd,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+SUL.AX_2019,SUL.AX,2019,Retail,Super Retail Group Ltd,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+SUL.AX_2020,SUL.AX,2020,Retail,Super Retail Group Ltd,1,1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+SUL.AX_2021,SUL.AX,2021,Retail,Super Retail Group Ltd,2,2,0.0,0.5,0.0,0.5,0.0,0.0,0.0,1.0
+SUL.AX_2022,SUL.AX,2022,Retail,Super Retail Group Ltd,6,6,0.3333333333333333,0.5,0.0,0.0,0.0,0.0,0.16666666666666666,0.9999999999999999
+SUL.AX_2023,SUL.AX,2023,Retail,Super Retail Group Ltd,4,4,0.5,0.5,0.0,0.0,0.0,0.0,0.0,1.0
+SYY.N_2020,SYY.N,2020,Retail,Sysco Corp,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+SYY.N_2022,SYY.N,2022,Retail,Sysco Corp,2,2,0.0,0.5,0.5,0.0,0.0,0.0,0.0,1.0
+SYY.N_2023,SYY.N,2023,Retail,Sysco Corp,2,2,0.0,0.5,0.0,0.0,0.5,0.0,0.0,1.0
+SZUG.DE_2011,SZUG.DE,2011,Food Services,Suedzucker AG,1,1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+SZUG.DE_2012,SZUG.DE,2012,Food Services,Suedzucker AG,2,2,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+SZUG.DE_2013,SZUG.DE,2013,Food Services,Suedzucker AG,1,1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+SZUG.DE_2014,SZUG.DE,2014,Food Services,Suedzucker AG,1,1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+SZUG.DE_2015,SZUG.DE,2015,Food Services,Suedzucker AG,2,2,0.0,0.5,0.5,0.0,0.0,0.0,0.0,1.0
+SZUG.DE_2016,SZUG.DE,2016,Food Services,Suedzucker AG,2,2,0.0,0.5,0.5,0.0,0.0,0.0,0.0,1.0
+SZUG.DE_2018,SZUG.DE,2018,Food Services,Suedzucker AG,3,3,0.0,0.0,0.3333333333333333,0.3333333333333333,0.3333333333333333,0.0,0.0,1.0
+SZUG.DE_2019,SZUG.DE,2019,Food Services,Suedzucker AG,4,4,0.0,0.25,0.5,0.0,0.0,0.0,0.25,1.0
+SZUG.DE_2020,SZUG.DE,2020,Food Services,Suedzucker AG,3,3,0.3333333333333333,0.3333333333333333,0.0,0.0,0.0,0.0,0.3333333333333333,1.0
+SZUG.DE_2021,SZUG.DE,2021,Food Services,Suedzucker AG,9,9,0.1111111111111111,0.0,0.6666666666666666,0.0,0.1111111111111111,0.0,0.1111111111111111,1.0
+SZUG.DE_2022,SZUG.DE,2022,Food Services,Suedzucker AG,8,8,0.0,0.5,0.375,0.0,0.0,0.0,0.125,1.0
+SZUG.DE_2023,SZUG.DE,2023,Food Services,Suedzucker AG,1,1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+TAH.AX_2022,TAH.AX,2022,Food Services,Tabcorp Holdings Ltd,1,1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+TATE.L_2012,TATE.L,2012,Food Services,Tate & Lyle PLC,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+TATE.L_2013,TATE.L,2013,Food Services,Tate & Lyle PLC,1,1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+TATE.L_2017,TATE.L,2017,Food Services,Tate & Lyle PLC,2,2,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+TATE.L_2018,TATE.L,2018,Food Services,Tate & Lyle PLC,1,1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+TATE.L_2019,TATE.L,2019,Food Services,Tate & Lyle PLC,2,2,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+TATE.L_2020,TATE.L,2020,Food Services,Tate & Lyle PLC,1,1,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+TATE.L_2021,TATE.L,2021,Food Services,Tate & Lyle PLC,4,4,0.0,0.25,0.25,0.0,0.0,0.0,0.5,1.0
+TATE.L_2022,TATE.L,2022,Food Services,Tate & Lyle PLC,2,2,0.0,0.5,0.0,0.0,0.0,0.0,0.5,1.0
+TATE.L_2023,TATE.L,2023,Food Services,Tate & Lyle PLC,3,3,0.0,0.0,0.3333333333333333,0.0,0.0,0.0,0.6666666666666666,1.0
+TBSJ.J_2016,TBSJ.J,2016,Food Services,Tiger Brands Ltd,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+TBSJ.J_2017,TBSJ.J,2017,Food Services,Tiger Brands Ltd,2,2,0.5,0.0,0.5,0.0,0.0,0.0,0.0,1.0
+TBSJ.J_2019,TBSJ.J,2019,Food Services,Tiger Brands Ltd,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+TBSJ.J_2020,TBSJ.J,2020,Food Services,Tiger Brands Ltd,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+TBSJ.J_2021,TBSJ.J,2021,Food Services,Tiger Brands Ltd,2,2,0.0,0.0,0.5,0.5,0.0,0.0,0.0,1.0
+TBSJ.J_2022,TBSJ.J,2022,Food Services,Tiger Brands Ltd,2,2,0.5,0.0,0.0,0.0,0.5,0.0,0.0,1.0
+TFGJ.J_2014,TFGJ.J,2014,Retail,Foschini Group Ltd,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+TGT.N_2020,TGT.N,2020,Retail,Target Corp,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+TGT.N_2021,TGT.N,2021,Retail,Target Corp,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+TJX.N_2020,TJX.N,2020,Retail,TJX Companies Inc,2,2,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+TJX.N_2021,TJX.N,2021,Retail,TJX Companies Inc,3,3,0.6666666666666666,0.3333333333333333,0.0,0.0,0.0,0.0,0.0,1.0
+TJX.N_2022,TJX.N,2022,Retail,TJX Companies Inc,3,3,0.6666666666666666,0.3333333333333333,0.0,0.0,0.0,0.0,0.0,1.0
+TJX.N_2023,TJX.N,2023,Retail,TJX Companies Inc,2,2,0.5,0.5,0.0,0.0,0.0,0.0,0.0,1.0
+TPT.L_2013,TPT.L,2013,Retail,Topps Tiles PLC,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+TPT.L_2021,TPT.L,2021,Retail,Topps Tiles PLC,1,1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+TRS.AX_2017,TRS.AX,2017,Retail,Reject Shop Ltd,2,2,0.5,0.5,0.0,0.0,0.0,0.0,0.0,1.0
+TRS.AX_2018,TRS.AX,2018,Retail,Reject Shop Ltd,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+TRUJ.J_2012,TRUJ.J,2012,Retail,Truworths International Ltd,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+TRUJ.J_2013,TRUJ.J,2013,Retail,Truworths International Ltd,2,2,0.5,0.0,0.0,0.5,0.0,0.0,0.0,1.0
+TRUJ.J_2014,TRUJ.J,2014,Retail,Truworths International Ltd,1,1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+TSCO.L_2011,TSCO.L,2011,Retail,Tesco PLC,1,1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+TSCO.L_2012,TSCO.L,2012,Retail,Tesco PLC,2,2,0.0,0.5,0.5,0.0,0.0,0.0,0.0,1.0
+TSCO.L_2016,TSCO.L,2016,Retail,Tesco PLC,1,1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+TSCO.L_2017,TSCO.L,2017,Retail,Tesco PLC,1,1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+TSCO.L_2018,TSCO.L,2018,Retail,Tesco PLC,2,2,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+TSCO.L_2019,TSCO.L,2019,Retail,Tesco PLC,2,2,0.5,0.0,0.0,0.5,0.0,0.0,0.0,1.0
+TSCO.L_2022,TSCO.L,2022,Retail,Tesco PLC,5,5,0.0,0.2,0.6,0.0,0.0,0.0,0.2,1.0
+TSCO.L_2023,TSCO.L,2023,Retail,Tesco PLC,5,5,0.0,0.4,0.2,0.4,0.0,0.0,0.0,1.0
+TSCO.OQ_2013,TSCO.OQ,2013,Retail,Tractor Supply Co,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+TSCO.OQ_2018,TSCO.OQ,2018,Retail,Tractor Supply Co,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+TSCO.OQ_2020,TSCO.OQ,2020,Retail,Tractor Supply Co,1,1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+TSCO.OQ_2021,TSCO.OQ,2021,Retail,Tractor Supply Co,4,4,0.25,0.75,0.0,0.0,0.0,0.0,0.0,1.0
+TSCO.OQ_2022,TSCO.OQ,2022,Retail,Tractor Supply Co,4,4,0.0,0.75,0.0,0.0,0.0,0.0,0.25,1.0
+TUI1n.DE_2019,TUI1n.DE,2019,Food Services,TUI AG,2,2,0.5,0.0,0.0,0.0,0.0,0.0,0.5,1.0
+UNFI.N_2011,UNFI.N,2011,Retail,United Natural Foods Inc,3,3,0.3333333333333333,0.6666666666666666,0.0,0.0,0.0,0.0,0.0,1.0
+UNFI.N_2016,UNFI.N,2016,Retail,United Natural Foods Inc,2,2,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0
+UNFI.N_2017,UNFI.N,2017,Retail,United Natural Foods Inc,2,2,0.0,0.0,0.5,0.5,0.0,0.0,0.0,1.0
+UNFI.N_2019,UNFI.N,2019,Retail,United Natural Foods Inc,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+UNFI.N_2020,UNFI.N,2020,Retail,United Natural Foods Inc,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+UNFI.N_2021,UNFI.N,2021,Retail,United Natural Foods Inc,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+UNFI.N_2022,UNFI.N,2022,Retail,United Natural Foods Inc,1,1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+UNFI.N_2023,UNFI.N,2023,Retail,United Natural Foods Inc,2,2,0.5,0.0,0.0,0.0,0.5,0.0,0.0,1.0
+WEN.OQ_2018,WEN.OQ,2018,Food Services,Wendy's Co,2,2,0.5,0.0,0.5,0.0,0.0,0.0,0.0,1.0
+WEN.OQ_2021,WEN.OQ,2021,Food Services,Wendy's Co,2,2,0.0,0.5,0.0,0.5,0.0,0.0,0.0,1.0
+WEN.OQ_2022,WEN.OQ,2022,Food Services,Wendy's Co,1,1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+WES.AX_2012,WES.AX,2012,Retail,Wesfarmers Ltd,3,3,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+WES.AX_2013,WES.AX,2013,Retail,Wesfarmers Ltd,2,2,0.0,0.5,0.0,0.5,0.0,0.0,0.0,1.0
+WES.AX_2016,WES.AX,2016,Retail,Wesfarmers Ltd,2,2,0.5,0.5,0.0,0.0,0.0,0.0,0.0,1.0
+WES.AX_2021,WES.AX,2021,Retail,Wesfarmers Ltd,3,3,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+WES.AX_2022,WES.AX,2022,Retail,Wesfarmers Ltd,3,3,0.0,0.6666666666666666,0.0,0.0,0.0,0.0,0.3333333333333333,1.0
+WES.AX_2023,WES.AX,2023,Retail,Wesfarmers Ltd,2,2,0.5,0.5,0.0,0.0,0.0,0.0,0.0,1.0
+WHLJ.J_2017,WHLJ.J,2017,Retail,Woolworths Holdings Ltd,1,1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+WHLJ.J_2018,WHLJ.J,2018,Retail,Woolworths Holdings Ltd,3,3,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0
+WHLJ.J_2019,WHLJ.J,2019,Retail,Woolworths Holdings Ltd,10,10,0.0,0.2,0.4,0.4,0.0,0.0,0.0,1.0
+WHLJ.J_2020,WHLJ.J,2020,Retail,Woolworths Holdings Ltd,10,10,0.0,0.2,0.0,0.6,0.0,0.0,0.2,1.0
+WHLJ.J_2021,WHLJ.J,2021,Retail,Woolworths Holdings Ltd,8,8,0.25,0.0,0.0,0.25,0.5,0.0,0.0,1.0
+WHLJ.J_2022,WHLJ.J,2022,Retail,Woolworths Holdings Ltd,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+WLIL.SI_2011,WLIL.SI,2011,Food Services,Wilmar International Ltd,3,3,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0
+WLIL.SI_2012,WLIL.SI,2012,Food Services,Wilmar International Ltd,1,1,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0
+WLIL.SI_2013,WLIL.SI,2013,Food Services,Wilmar International Ltd,4,4,0.0,0.0,0.5,0.0,0.0,0.5,0.0,1.0
+WLIL.SI_2014,WLIL.SI,2014,Food Services,Wilmar International Ltd,1,1,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0
+WLIL.SI_2015,WLIL.SI,2015,Food Services,Wilmar International Ltd,1,1,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0
+WLIL.SI_2016,WLIL.SI,2016,Food Services,Wilmar International Ltd,3,3,0.3333333333333333,0.0,0.0,0.0,0.0,0.6666666666666666,0.0,1.0
+WLIL.SI_2019,WLIL.SI,2019,Food Services,Wilmar International Ltd,1,1,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0
+WLIL.SI_2020,WLIL.SI,2020,Food Services,Wilmar International Ltd,2,2,0.0,0.0,0.5,0.0,0.0,0.5,0.0,1.0
+WLIL.SI_2021,WLIL.SI,2021,Food Services,Wilmar International Ltd,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+WLIL.SI_2022,WLIL.SI,2022,Food Services,Wilmar International Ltd,3,3,0.0,0.3333333333333333,0.0,0.0,0.0,0.6666666666666666,0.0,1.0
+WLIL.SI_2023,WLIL.SI,2023,Food Services,Wilmar International Ltd,3,3,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0
+WMT.N_2011,WMT.N,2011,Retail,Walmart Inc,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+WMT.N_2013,WMT.N,2013,Retail,Walmart Inc,1,1,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0
+WMT.N_2014,WMT.N,2014,Retail,Walmart Inc,1,1,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+WMT.N_2015,WMT.N,2015,Retail,Walmart Inc,2,2,0.5,0.0,0.5,0.0,0.0,0.0,0.0,1.0
+WMT.N_2016,WMT.N,2016,Retail,Walmart Inc,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+WMT.N_2017,WMT.N,2017,Retail,Walmart Inc,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+WMT.N_2018,WMT.N,2018,Retail,Walmart Inc,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+WMT.N_2019,WMT.N,2019,Retail,Walmart Inc,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+WOW.AX_2018,WOW.AX,2018,Retail,Woolworths Group Ltd,1,1,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0
+WOW.AX_2019,WOW.AX,2019,Retail,Woolworths Group Ltd,2,2,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+WOW.AX_2020,WOW.AX,2020,Retail,Woolworths Group Ltd,10,10,0.0,0.2,0.0,0.6,0.0,0.0,0.2,1.0
+WOW.AX_2021,WOW.AX,2021,Retail,Woolworths Group Ltd,2,2,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+WSM.N_2021,WSM.N,2021,Retail,Williams-Sonoma Inc,2,2,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+WTB.L_2011,WTB.L,2011,Food Services,Whitbread PLC,2,2,0.0,0.5,0.5,0.0,0.0,0.0,0.0,1.0
+WTB.L_2012,WTB.L,2012,Food Services,Whitbread PLC,3,3,0.3333333333333333,0.6666666666666666,0.0,0.0,0.0,0.0,0.0,1.0
+WTB.L_2015,WTB.L,2015,Food Services,Whitbread PLC,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+WTB.L_2018,WTB.L,2018,Food Services,Whitbread PLC,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+WTB.L_2020,WTB.L,2020,Food Services,Whitbread PLC,1,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+WTB.L_2021,WTB.L,2021,Food Services,Whitbread PLC,5,5,0.0,0.6,0.2,0.0,0.0,0.0,0.2,1.0
+WTB.L_2022,WTB.L,2022,Food Services,Whitbread PLC,1,1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+WTB.L_2023,WTB.L,2023,Food Services,Whitbread PLC,6,6,0.0,0.8333333333333334,0.0,0.16666666666666666,0.0,0.0,0.0,1.0
+YSO.LS_2016,YSO.LS,2016,Retail,Sonae SGPS SA,1,1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+YSO.LS_2018,YSO.LS,2018,Retail,Sonae SGPS SA,2,2,0.0,0.0,0.0,0.0,0.5,0.0,0.5,1.0
+YSO.LS_2019,YSO.LS,2019,Retail,Sonae SGPS SA,9,9,0.2222222222222222,0.0,0.0,0.5555555555555556,0.1111111111111111,0.0,0.1111111111111111,1.0
+YSO.LS_2020,YSO.LS,2020,Retail,Sonae SGPS SA,9,9,0.1111111111111111,0.1111111111111111,0.1111111111111111,0.1111111111111111,0.1111111111111111,0.3333333333333333,0.1111111111111111,1.0
+YSO.LS_2021,YSO.LS,2021,Retail,Sonae SGPS SA,4,4,0.0,0.25,0.0,0.25,0.5,0.0,0.0,1.0
+YSO.LS_2022,YSO.LS,2022,Retail,Sonae SGPS SA,9,9,0.1111111111111111,0.1111111111111111,0.0,0.2222222222222222,0.1111111111111111,0.3333333333333333,0.1111111111111111,1.0
+YSO.LS_2023,YSO.LS,2023,Retail,Sonae SGPS SA,9,9,0.1111111111111111,0.3333333333333333,0.2222222222222222,0.0,0.2222222222222222,0.1111111111111111,0.0,1.0
+YUM.N_2020,YUM.N,2020,Food Services,Yum! Brands Inc,3,3,0.6666666666666666,0.0,0.3333333333333333,0.0,0.0,0.0,0.0,1.0
+YUM.N_2021,YUM.N,2021,Food Services,Yum! Brands Inc,2,2,0.0,0.5,0.5,0.0,0.0,0.0,0.0,1.0
+YUM.N_2022,YUM.N,2022,Food Services,Yum! Brands Inc,4,4,0.0,0.25,0.25,0.5,0.0,0.0,0.0,1.0
+YUM.N_2023,YUM.N,2023,Food Services,Yum! Brands Inc,3,3,0.0,0.3333333333333333,0.0,0.6666666666666666,0.0,0.0,0.0,1.0

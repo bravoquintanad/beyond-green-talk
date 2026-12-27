@@ -1,0 +1,22 @@
+channel,sample,variable,mean,sd,firm_years,firms
+ceo,sentiment,Environmental Pillar Score,48.3801310243382,28.2992415746152,2480,227
+ceo,sentiment,sentiment_raw_text,0.506471774193548,0.330150031307472,2480,227
+ceo,sentiment,roa_w,6.25118074466078,7.45191792516659,2480,227
+ceo,sentiment,leverage_w,0.258538458173154,0.183599844602964,2480,227
+ceo,sentiment,log_size,23.4265963139066,2.2897695093783,2480,227
+ceo,topics,specific_share,0.676256912638437,0.408494731226244,852,194
+ceo,topics,CEO_T0_general_environmental_sustainability_discourse,0.323743087361563,0.408494731226244,852,194
+facebook,sentiment,Environmental Pillar Score,49.6433599878148,29.2279498338657,1012,86
+facebook,sentiment,sentiment_posts_fb_vector,0.672924901185771,0.186057387455579,1012,86
+facebook,sentiment,roa_w,7.70566355414694,7.81825124520923,1012,86
+facebook,sentiment,leverage_w,0.284706826211289,0.199565667367059,1012,86
+facebook,sentiment,log_size,22.7135201014508,1.53832683057727,1012,86
+facebook,topics,specific_share,0.663507780318734,0.395906847116427,435,76
+facebook,topics,FB_T1_general_environmental_sustainability_discourse,0.336492219681266,0.395906847116427,435,76
+instagram,sentiment,Environmental Pillar Score,53.1573994332254,28.1173781642869,759,92
+instagram,sentiment,sentiment_posts_ig_vector,0.737022397891963,0.143411463219064,759,92
+instagram,sentiment,roa_w,7.56565645629504,8.21954788811713,759,92
+instagram,sentiment,leverage_w,0.303934055538138,0.213994322518981,759,92
+instagram,sentiment,log_size,22.874969989489,1.65571498526715,759,92
+instagram,topics,specific_share,0.739618171312445,0.373112151090746,328,79
+instagram,topics,IG_T1_general_environmental_sustainability_discourse,0.260381828687555,0.373112151090746,328,79

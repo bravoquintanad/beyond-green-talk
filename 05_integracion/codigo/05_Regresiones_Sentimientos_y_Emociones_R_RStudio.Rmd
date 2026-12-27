@@ -1,0 +1,906 @@
+---
+title: "Regresiones de sentimiento y emociones en R"
+output: html_notebook
+---
+
+# Regresiones de sentimiento y emociones — CEO, Facebook e Instagram
+
+Este cuaderno utiliza los puntajes históricos auditados sin recalcularlos. La medida principal corresponde a la comunicación completa de cada canal. Las muestras restringidas a documentos con contenido ambiental se consideran diagnósticos de selección y no medidas de sentimiento ambiental.
+
+## Decisiones congeladas antes de observar los coeficientes
+
+- Variable dependiente: `Environmental Pillar Score`.
+- Controles principales: ROA y leverage winsorizados con límites comunes, más `log_size`.
+- Errores estándar agrupados por empresa (`RIC`).
+- Secuencia principal: M0 agrupado; M1 con controles; M2 con año e industria; M3 con empresa y año.
+- Emociones incluidas: alegría, enojo y sorpresa. Miedo es la referencia porque las cuatro participaciones suman uno.
+- Se reportan coeficientes crudos y efectos por una desviación estándar congelada en la muestra principal de cada canal.
+- Las diferencias entre canales son comparativas; este cuaderno no realiza todavía una prueba formal de igualdad entre canales.
+
+## 0. Verificar entradas, huellas, paquetes y carpeta de salida
+
+```{r verificacion-entradas}
+suppressPackageStartupMessages({
+  library(data.table)
+  library(fixest)
+  library(jsonlite)
+  library(digest)
+})
+
+PROJECT_DIR <- 'C:/Users/bravo/OneDrive/Desktop/00_RECONSTRUCCION_METODO'
+INPUT_DIR <- file.path(
+  PROJECT_DIR, '05_integracion', 'outputs',
+  '04_auditoria_sentimientos_emociones', 'full_communication_v1'
+)
+FINANCIAL_DIR <- file.path(
+  PROJECT_DIR, '05_integracion', 'outputs',
+  '02_union_base_financiera', 'expanded85_v1', 'ceo_k07_fb_k05_ig_k05'
+)
+OUTPUT_DIR <- file.path(
+  PROJECT_DIR, '05_integracion', 'outputs',
+  '05_regresiones_sentimientos_emociones', 'full_communication_v1'
+)
+INPUT_CONFIG_PATH <- file.path(INPUT_DIR, 'auditoria_sentimientos_emociones_config.json')
+INPUT_MANIFEST_PATH <- file.path(INPUT_DIR, 'auditoria_sentimientos_emociones_manifest.json')
+LIMITS_PATH <- file.path(FINANCIAL_DIR, 'limites_winsorizacion_prospectivos.csv')
+SAVE_OUTPUTS <- Sys.getenv('SENTEMOC_REGRESSION_DRY_RUN', '0') != '1'
+
+EXPECTED_CONFIG_SHA256 <- 'E73425FF3851A10316B1716E33617CE31BCC3F7AFC25849540B2482276D84D9C'
+EXPECTED_MANIFEST_SHA256 <- 'F518F4D61F538A8396964090E88BFDC7F1AE1554DBD46C1D1B9D51707921B17B'
+EXPECTED_LIMITS_SHA256 <- '543D2C0F832F9A43D34A676E494C1D5A1A5954886CB74395971499D4C7335C25'
+
+CHANNELS <- list(
+  CEO = list(
+    file = 'ceo_sentimientos_emociones_auditado.csv',
+    sentiment = 'sentiment_raw_text',
+    emotions = c(
+      joy = 'alegria_raw_text', anger = 'enojo_raw_text',
+      surprise = 'sorpresa_raw_text', fear = 'miedo_raw_text'
+    )
+  ),
+  Facebook = list(
+    file = 'facebook_sentimientos_emociones_auditado.csv',
+    sentiment = 'sentiment_posts_fb_vector',
+    emotions = c(
+      joy = 'alegria_posts_fb_vector', anger = 'enojo_posts_fb_vector',
+      surprise = 'sorpresa_posts_fb_vector', fear = 'miedo_posts_fb_vector'
+    )
+  ),
+  Instagram = list(
+    file = 'instagram_sentimientos_emociones_auditado.csv',
+    sentiment = 'sentiment_posts_ig_vector',
+    emotions = c(
+      joy = 'alegria_posts_ig_vector', anger = 'enojo_posts_ig_vector',
+      surprise = 'sorpresa_posts_ig_vector', fear = 'miedo_posts_ig_vector'
+    )
+  )
+)
+
+DEPENDENT_VARIABLE <- 'Environmental Pillar Score'
+PRIMARY_CONTROLS <- c('roa_w', 'leverage_w', 'log_size')
+
+file_sha256 <- function(path) {
+  toupper(digest::digest(file = path, algo = 'sha256', serialize = FALSE))
+}
+
+if (file_sha256(INPUT_CONFIG_PATH) != EXPECTED_CONFIG_SHA256) {
+  stop('La configuración de auditoría cambió.')
+}
+if (file_sha256(INPUT_MANIFEST_PATH) != EXPECTED_MANIFEST_SHA256) {
+  stop('El manifiesto de auditoría cambió.')
+}
+if (file_sha256(LIMITS_PATH) != EXPECTED_LIMITS_SHA256) {
+  stop('Los límites comunes de winsorización cambiaron.')
+}
+
+input_config <- jsonlite::fromJSON(INPUT_CONFIG_PATH, simplifyVector = FALSE)
+input_manifest <- jsonlite::fromJSON(INPUT_MANIFEST_PATH, simplifyVector = TRUE)
+for (settings in CHANNELS) {
+  path <- file.path(INPUT_DIR, settings$file)
+  if (!file.exists(path)) stop('No existe: ', path)
+  if (file_sha256(path) != input_manifest[[settings$file]]) {
+    stop('Huella SHA256 incorrecta: ', settings$file)
+  }
+}
+if (dir.exists(OUTPUT_DIR) && SAVE_OUTPUTS) {
+  stop('La carpeta final ya existe y no se sobrescribirá: ', OUTPUT_DIR)
+}
+
+versions <- list(
+  R = as.character(getRversion()),
+  fixest = as.character(packageVersion('fixest')),
+  data.table = as.character(packageVersion('data.table')),
+  jsonlite = as.character(packageVersion('jsonlite')),
+  digest = as.character(packageVersion('digest'))
+)
+
+cat('Entradas auditadas de sentimiento y emociones verificadas correctamente.\n')
+cat('Alcance principal: comunicación completa de cada canal.\n')
+cat('Los puntajes históricos no serán recalculados.\n')
+cat('Emoción de referencia: miedo.\n')
+cat('Todavía no se ha estimado ninguna regresión.\n')
+cat('La carpeta final todavía no existe.\n')
+print(versions)
+```
+
+## 1. Aplicar límites comunes y construir muestras
+
+```{r muestras-y-winsorizacion}
+limits <- fread(LIMITS_PATH)
+roa_lower <- limits[variable == 'roa', lower_bound]
+roa_upper <- limits[variable == 'roa', upper_bound]
+leverage_lower <- limits[variable == 'leverage', lower_bound]
+leverage_upper <- limits[variable == 'leverage', upper_bound]
+
+clip_value <- function(x, lower, upper) pmin(pmax(x, lower), upper)
+
+channel_data <- list()
+for (channel in names(CHANNELS)) {
+  settings <- CHANNELS[[channel]]
+  frame <- fread(file.path(INPUT_DIR, settings$file), check.names = FALSE)
+  if (anyDuplicated(frame$doc_id)) stop('doc_id duplicados en ', channel)
+  if (nrow(frame) != 3614L) stop('Filas inesperadas en ', channel)
+  frame[, roa_w := clip_value(roa, roa_lower, roa_upper)]
+  frame[, leverage_w := clip_value(leverage, leverage_lower, leverage_upper)]
+  channel_data[[channel]] <- frame
+}
+
+predictor_terms <- function(channel, family) {
+  settings <- CHANNELS[[channel]]
+  if (family == 'sentiment') return(settings$sentiment)
+  unname(settings$emotions[c('joy', 'anger', 'surprise')])
+}
+
+reference_term <- function(channel, family) {
+  if (family == 'sentiment') return(NA_character_)
+  unname(CHANNELS[[channel]]$emotions['fear'])
+}
+
+family_valid_mask <- function(frame, channel, family) {
+  settings <- CHANNELS[[channel]]
+  if (family == 'sentiment') {
+    return(frame$source_text_present & frame$sentiment_score_present)
+  }
+  frame$source_text_present & frame$emotion_scores_complete
+}
+
+prepare_sample <- function(channel, family, sample_kind) {
+  frame <- copy(channel_data[[channel]])
+  valid <- family_valid_mask(frame, channel, family)
+  predictors <- predictor_terms(channel, family)
+  base_required <- c(
+    DEPENDENT_VARIABLE, 'RIC', 'Year', 'Industry_Group', predictors, 'roa', 'leverage'
+  )
+  extra_required <- switch(
+    sample_kind,
+    primary = 'log_size',
+    reduced = character(0),
+    mcap = 'log_mcap',
+    all_four = c('log_size', 'log_mcap'),
+    environmental = 'log_size',
+    topic_corpus = 'log_size',
+    stop('sample_kind desconocido: ', sample_kind)
+  )
+  required <- unique(c(base_required, extra_required))
+  keep <- valid & complete.cases(frame[, ..required])
+  if (sample_kind == 'environmental') {
+    keep <- keep & frame$has_finbert_environmental_content
+  }
+  if (sample_kind == 'topic_corpus') {
+    keep <- keep & frame$in_final_dictionary_topic_corpus
+  }
+  frame[keep]
+}
+
+primary_samples <- list(sentiment = list(), emotions = list())
+scale_maps <- list(sentiment = list(), emotions = list())
+sample_summary_records <- list()
+counter <- 1L
+
+expected_primary_n <- list(
+  sentiment = c(CEO = 2480L, Facebook = 1012L, Instagram = 759L),
+  emotions = c(CEO = 2480L, Facebook = 1012L, Instagram = 757L)
+)
+
+for (family in c('sentiment', 'emotions')) {
+  for (channel in names(CHANNELS)) {
+    frame <- prepare_sample(channel, family, 'primary')
+    if (nrow(frame) != expected_primary_n[[family]][[channel]]) {
+      stop('N principal inesperado para ', family, ' ', channel)
+    }
+    if (family == 'emotions' && !isTRUE(all.equal(frame$emotion_sum, rep(1, nrow(frame)), tolerance = 1e-12))) {
+      stop('Las emociones no suman uno en ', channel)
+    }
+    primary_samples[[family]][[channel]] <- frame
+    terms <- predictor_terms(channel, family)
+    scales <- vapply(terms, function(term) sd(frame[[term]], na.rm = TRUE), numeric(1))
+    if (any(!is.finite(scales)) || any(scales <= 0)) stop('Escala inválida en ', family, ' ', channel)
+    scale_maps[[family]][[channel]] <- scales
+    sample_summary_records[[counter]] <- data.table(
+      family = family, channel = channel, firm_years = nrow(frame),
+      firms = uniqueN(frame$RIC), first_year = min(frame$Year), last_year = max(frame$Year),
+      predictors = paste(terms, collapse = ' | '),
+      reference = reference_term(channel, family)
+    )
+    counter <- counter + 1L
+  }
+}
+
+sample_summary <- rbindlist(sample_summary_records)
+winsor_audit <- rbindlist(lapply(c('sentiment', 'emotions'), function(family) {
+  rbindlist(lapply(names(CHANNELS), function(channel) {
+    frame <- primary_samples[[family]][[channel]]
+    rbind(
+      data.table(
+        family = family, channel = channel, variable = 'roa',
+        lower_bound_common = roa_lower, upper_bound_common = roa_upper,
+        values_clipped_lower = sum(frame$roa < roa_lower, na.rm = TRUE),
+        values_clipped_upper = sum(frame$roa > roa_upper, na.rm = TRUE)
+      ),
+      data.table(
+        family = family, channel = channel, variable = 'leverage',
+        lower_bound_common = leverage_lower, upper_bound_common = leverage_upper,
+        values_clipped_lower = sum(frame$leverage < leverage_lower, na.rm = TRUE),
+        values_clipped_upper = sum(frame$leverage > leverage_upper, na.rm = TRUE)
+      )
+    )
+  }))
+}))
+
+cat('Muestras principales y escalas verificadas.\n')
+print(sample_summary)
+cat('\nWinsorización común aplicada solo a ROA y leverage:\n')
+print(winsor_audit)
+cat('\nLas desviaciones estándar quedan congeladas en la muestra principal de cada canal y familia.\n')
+```
+
+
+print(as.data.frame(sample_summary))
+
+
+print(as.data.frame(winsor_audit))
+
+
+
+## PAUSA 1
+
+Comparte el resumen de muestras y la auditoría de winsorización. Todavía no se habrá estimado ningún modelo.
+
+## 2. Definir especificaciones, inferencia y recolección de resultados
+
+```{r funciones-y-especificaciones}
+SSC_RULE <- fixest::ssc(
+  K.adj = TRUE, K.fixef = 'nonnested',
+  G.adj = TRUE, G.df = 'min', t.df = 'min'
+)
+
+MAIN_SPECIFICATIONS <- list(
+  M0_pooled_text_only = list(
+    sample = 'primary', controls = character(0), fixed_effects = character(0),
+    role = 'reported pooled OLS baseline on common primary sample'
+  ),
+  M1_pooled_primary_controls = list(
+    sample = 'primary', controls = PRIMARY_CONTROLS, fixed_effects = character(0),
+    role = 'pooled OLS with frozen primary controls'
+  ),
+  M2_historical_year_industry_fe = list(
+    sample = 'primary', controls = PRIMARY_CONTROLS,
+    fixed_effects = c('Year', 'Industry_Group'),
+    role = 'historical year and industry fixed effects'
+  ),
+  M3_firm_year_fe_primary = list(
+    sample = 'primary', controls = PRIMARY_CONTROLS,
+    fixed_effects = c('RIC', 'Year'),
+    role = 'conservative firm and year fixed effects'
+  )
+)
+
+build_formula <- function(predictors, controls, fixed_effects = character(0)) {
+  rhs <- paste(c(predictors, controls), collapse = ' + ')
+  formula_text <- paste0('`', DEPENDENT_VARIABLE, '` ~ ', rhs)
+  if (length(fixed_effects) > 0) {
+    formula_text <- paste(formula_text, '|', paste(fixed_effects, collapse = ' + '))
+  }
+  as.formula(formula_text)
+}
+
+fit_clustered_model <- function(frame, formula) {
+  fixest::feols(
+    fml = formula, data = frame, vcov = ~RIC, ssc = SSC_RULE,
+    notes = TRUE, warn = TRUE
+  )
+}
+
+safe_fitstat <- function(model, statistic) {
+  tryCatch(as.numeric(fixest::fitstat(model, statistic)), error = function(e) NA_real_)
+}
+
+estimation_rows <- function(model, frame) {
+  rows <- seq_len(nrow(frame))
+  removed <- model$obs_selection$obsRemoved
+  if (!is.null(removed) && length(removed) > 0) {
+    if (all(removed < 0)) rows <- rows[removed] else rows <- setdiff(rows, removed)
+  }
+  rows
+}
+
+significance_stars <- function(p) {
+  ifelse(p < 0.01, '***', ifelse(p < 0.05, '**', ifelse(p < 0.10, '*', '')))
+}
+
+joint_predictor_wald <- function(model, predictors, n_clusters) {
+  beta <- coef(model)[predictors]
+  covariance <- vcov(model)[predictors, predictors, drop = FALSE]
+  q <- length(predictors)
+  statistic <- as.numeric(crossprod(beta, solve(covariance, beta)) / q)
+  denominator_df <- n_clusters - 1
+  data.table(
+    wald_statistic = statistic,
+    wald_p_value = stats::pf(statistic, df1 = q, df2 = denominator_df, lower.tail = FALSE),
+    wald_stars = significance_stars(
+      stats::pf(statistic, df1 = q, df2 = denominator_df, lower.tail = FALSE)
+    ),
+    wald_df_num = q, wald_df_denom = denominator_df,
+    wald_distribution = 'cluster-robust F'
+  )
+}
+
+collect_model_output <- function(
+  family, channel, specification, model, frame, predictors, scale_map, spec_info
+) {
+  used_rows <- estimation_rows(model, frame)
+  estimation_frame <- frame[used_rows]
+  coefficient_matrix <- fixest::coeftable(model)
+  confidence_matrix <- confint(model, level = 0.95)
+  retained_terms <- c(predictors, spec_info$controls)
+  retained_terms <- retained_terms[retained_terms %in% rownames(coefficient_matrix)]
+
+  coefficient_rows <- rbindlist(lapply(retained_terms, function(term) {
+    is_predictor <- term %in% predictors
+    term_sd <- if (is_predictor) unname(scale_map[[term]]) else NA_real_
+    estimate <- coefficient_matrix[term, 'Estimate']
+    std_error <- coefficient_matrix[term, 'Std. Error']
+    p_value <- coefficient_matrix[term, 'Pr(>|t|)']
+    data.table(
+      family = family, channel = channel, specification = specification, term = term,
+      term_role = ifelse(is_predictor, family, 'financial_control'),
+      reference_term = reference_term(channel, family),
+      coefficient_raw = estimate,
+      std_error_clustered_firm_raw = std_error,
+      t_statistic = coefficient_matrix[term, 't value'], p_value = p_value,
+      significance = significance_stars(p_value),
+      ci_95_lower_raw = confidence_matrix[term, 1],
+      ci_95_upper_raw = confidence_matrix[term, 2],
+      primary_sample_sd = term_sd,
+      effect_per_primary_sd = ifelse(is_predictor, estimate * term_sd, NA_real_),
+      std_error_per_primary_sd = ifelse(is_predictor, std_error * term_sd, NA_real_),
+      ci_95_lower_per_primary_sd = ifelse(is_predictor, confidence_matrix[term, 1] * term_sd, NA_real_),
+      ci_95_upper_per_primary_sd = ifelse(is_predictor, confidence_matrix[term, 2] * term_sd, NA_real_)
+    )
+  }))
+
+  overview <- data.table(
+    family = family, channel = channel, specification = specification,
+    role = spec_info$role, n_obs_input = nrow(frame), n_obs = nobs(model),
+    observations_removed_as_fe_singletons = nrow(frame) - nobs(model),
+    n_firms = uniqueN(estimation_frame$RIC),
+    first_year = min(estimation_frame$Year), last_year = max(estimation_frame$Year),
+    r_squared_total = safe_fitstat(model, 'r2'),
+    adjusted_r_squared_total = safe_fitstat(model, 'ar2'),
+    r_squared_within = safe_fitstat(model, 'wr2'),
+    adjusted_r_squared_within = safe_fitstat(model, 'war2'),
+    controls = ifelse(length(spec_info$controls) == 0, 'none', paste(spec_info$controls, collapse = ' | ')),
+    fixed_effects = ifelse(length(spec_info$fixed_effects) == 0, 'none', paste(spec_info$fixed_effects, collapse = ' | ')),
+    clustered_by = 'RIC',
+    reference_term = reference_term(channel, family),
+    formula = paste(deparse(formula(model)), collapse = ' ')
+  )
+
+  wald <- cbind(
+    data.table(
+      family = family, channel = channel, specification = specification,
+      null_hypothesis = 'all focal predictor coefficients equal zero',
+      n_predictor_restrictions = length(predictors)
+    ),
+    joint_predictor_wald(model, predictors, uniqueN(estimation_frame$RIC))
+  )
+  list(coefficients = coefficient_rows, overview = overview, wald = wald)
+}
+
+estimate_model_set <- function(family, specifications) {
+  models <- list()
+  coefficient_records <- list()
+  overview_records <- list()
+  wald_records <- list()
+  counter <- 1L
+
+  for (channel in names(CHANNELS)) {
+    models[[channel]] <- list()
+    predictors <- predictor_terms(channel, family)
+    scale_map <- scale_maps[[family]][[channel]]
+    cat('Estimando ', family, ' de ', channel, '...\n', sep = '')
+    for (specification in names(specifications)) {
+      spec_info <- specifications[[specification]]
+      frame <- prepare_sample(channel, family, spec_info$sample)
+      model_formula <- build_formula(predictors, spec_info$controls, spec_info$fixed_effects)
+      model <- fit_clustered_model(frame, model_formula)
+      models[[channel]][[specification]] <- model
+      collected <- collect_model_output(
+        family, channel, specification, model, frame, predictors, scale_map, spec_info
+      )
+      coefficient_records[[counter]] <- collected$coefficients
+      overview_records[[counter]] <- collected$overview
+      wald_records[[counter]] <- collected$wald
+      counter <- counter + 1L
+    }
+  }
+  list(
+    models = models,
+    coefficients = rbindlist(coefficient_records, fill = TRUE),
+    overview = rbindlist(overview_records, fill = TRUE),
+    wald = rbindlist(wald_records, fill = TRUE)
+  )
+}
+
+paper_view <- function(coefficients, role) {
+  coefficients[
+    term_role == role,
+    .(
+      family, channel, specification, term,
+      coefficient_raw, effect_per_primary_sd,
+      std_error_clustered_firm_raw, p_value, significance,
+      ci_95_lower_raw, ci_95_upper_raw
+    )
+  ]
+}
+
+cat('Funciones, inferencia y especificaciones definidas correctamente.\n')
+cat('Todavía no se ha estimado ningún modelo.\n')
+```
+
+## 3. Estimar sentimiento en la muestra principal
+
+```{r modelos-principales-sentimiento}
+sentiment_main <- estimate_model_set('sentiment', MAIN_SPECIFICATIONS)
+
+cat('Modelos principales de sentimiento estimados.\n\n')
+cat('Resumen de modelos:\n')
+print(sentiment_main$overview[, .(
+  channel, specification, n_obs_input, n_obs,
+  observations_removed_as_fe_singletons, n_firms,
+  r_squared_total, r_squared_within, controls, fixed_effects
+)])
+cat('\nCoeficientes crudos y efectos por una desviación estándar:\n')
+print(paper_view(sentiment_main$coefficients, 'sentiment'))
+```
+
+
+
+print(paper_view(sentiment_main$coefficients, 'sentiment'))
+
+## PAUSA 2
+
+Comparte el resumen y los coeficientes de sentimiento. Revisaremos cuándo se mantiene o pierde la asociación antes de estimar emociones.
+
+## 4. Estimar emociones en la muestra principal
+
+```{r modelos-principales-emociones}
+emotions_main <- estimate_model_set('emotions', MAIN_SPECIFICATIONS)
+
+cat('Modelos principales de emociones estimados con miedo como referencia.\n\n')
+cat('Resumen de modelos:\n')
+print(emotions_main$overview[, .(
+  channel, specification, n_obs_input, n_obs,
+  observations_removed_as_fe_singletons, n_firms,
+  r_squared_total, r_squared_within, controls, fixed_effects
+)])
+cat('\nPruebas conjuntas de Wald de alegría, enojo y sorpresa:\n')
+print(emotions_main$wald)
+cat('\nCoeficientes crudos y efectos por una desviación estándar:\n')
+print(paper_view(emotions_main$coefficients, 'emotions'))
+```
+
+print(paper_view(emotions_main$coefficients, 'emotions'))
+
+print(as.data.frame(emotions_main$wald))
+
+print(as.data.frame(emotions_main$overview))
+
+
+## PAUSA 3
+
+Comparte el resumen, las pruebas de Wald y los coeficientes emocionales. La interpretación será siempre relativa a miedo.
+
+## 5. Robusteces de controles sobre el modelo empresa + año
+
+```{r robusteces-controles}
+CONTROL_ROBUSTNESS_SPECIFICATIONS <- list(
+  R0_primary_winsorized = list(
+    sample = 'primary', controls = c('roa_w', 'leverage_w', 'log_size'),
+    fixed_effects = c('RIC', 'Year'), role = 'preferred firm and year FE model'
+  ),
+  R1_primary_raw_controls = list(
+    sample = 'primary', controls = c('roa', 'leverage', 'log_size'),
+    fixed_effects = c('RIC', 'Year'), role = 'robustness without winsorization'
+  ),
+  R2_reduced_no_size = list(
+    sample = 'reduced', controls = c('roa_w', 'leverage_w'),
+    fixed_effects = c('RIC', 'Year'), role = 'robustness without size control'
+  ),
+  R3_alternative_log_mcap = list(
+    sample = 'mcap', controls = c('roa_w', 'leverage_w', 'log_mcap'),
+    fixed_effects = c('RIC', 'Year'), role = 'alternative market-size measure'
+  ),
+  R4_historical_all_four_raw = list(
+    sample = 'all_four', controls = c('roa', 'leverage', 'log_size', 'log_mcap'),
+    fixed_effects = c('RIC', 'Year'), role = 'historical four-control diagnostic'
+  )
+)
+
+sentiment_control_robustness <- estimate_model_set(
+  'sentiment', CONTROL_ROBUSTNESS_SPECIFICATIONS
+)
+emotions_control_robustness <- estimate_model_set(
+  'emotions', CONTROL_ROBUSTNESS_SPECIFICATIONS
+)
+
+cat('Robusteces de controles estimadas.\n\n')
+cat('Sentimiento:\n')
+print(paper_view(sentiment_control_robustness$coefficients, 'sentiment'))
+cat('\nEmociones:\n')
+print(paper_view(emotions_control_robustness$coefficients, 'emotions'))
+cat('\nWald conjunto de emociones:\n')
+print(emotions_control_robustness$wald)
+```
+
+#resumen de muestras 
+cat("\n===== ROBUSTEZ: SENTIMIENTO =====\n")
+print(as.data.frame(
+  paper_view(
+    sentiment_control_robustness$coefficients,
+    "sentiment"
+  )
+))
+
+cat("\n===== ROBUSTEZ: EMOCIONES =====\n")
+print(as.data.frame(
+  paper_view(
+    emotions_control_robustness$coefficients,
+    "emotions"
+  )
+))
+
+cat("\n===== PRUEBAS CONJUNTAS DE WALD: EMOCIONES =====\n")
+print(as.data.frame(
+  emotions_control_robustness$wald
+))
+
+cat("\n===== RESUMEN DE MUESTRAS: SENTIMIENTO =====\n")
+print(as.data.frame(
+  sentiment_control_robustness$overview[, .(
+    channel,
+    specification,
+    n_obs_input,
+    n_obs,
+    observations_removed_as_fe_singletons,
+    n_firms,
+    r_squared_total,
+    r_squared_within,
+    controls,
+    fixed_effects
+  )]
+))
+
+cat("\n===== RESUMEN DE MUESTRAS: EMOCIONES =====\n")
+print(as.data.frame(
+  emotions_control_robustness$overview[, .(
+    channel,
+    specification,
+    n_obs_input,
+    n_obs,
+    observations_removed_as_fe_singletons,
+    n_firms,
+    r_squared_total,
+    r_squared_within,
+    controls,
+    fixed_effects
+  )]
+))
+
+
+## 6. Diagnósticos de selección muestral
+
+La medida no cambia: continúa representando la comunicación completa. Solo se restringen los documentos incluidos.
+
+```{r diagnosticos-muestra}
+SAMPLE_DIAGNOSTIC_SPECIFICATIONS <- list(
+  D0_full_M2_year_industry = list(
+    sample = 'primary', controls = PRIMARY_CONTROLS,
+    fixed_effects = c('Year', 'Industry_Group'), role = 'full communication sample, M2'
+  ),
+  D1_environmental_M2_year_industry = list(
+    sample = 'environmental', controls = PRIMARY_CONTROLS,
+    fixed_effects = c('Year', 'Industry_Group'), role = 'FinBERT Environmental document restriction, M2'
+  ),
+  D2_topic_corpus_M2_year_industry = list(
+    sample = 'topic_corpus', controls = PRIMARY_CONTROLS,
+    fixed_effects = c('Year', 'Industry_Group'), role = 'same final topic corpus, M2'
+  ),
+  D3_full_M3_firm_year = list(
+    sample = 'primary', controls = PRIMARY_CONTROLS,
+    fixed_effects = c('RIC', 'Year'), role = 'full communication sample, M3'
+  ),
+  D4_environmental_M3_firm_year = list(
+    sample = 'environmental', controls = PRIMARY_CONTROLS,
+    fixed_effects = c('RIC', 'Year'), role = 'FinBERT Environmental document restriction, M3'
+  ),
+  D5_topic_corpus_M3_firm_year = list(
+    sample = 'topic_corpus', controls = PRIMARY_CONTROLS,
+    fixed_effects = c('RIC', 'Year'), role = 'same final topic corpus, M3'
+  )
+)
+
+sentiment_sample_diagnostics <- estimate_model_set(
+  'sentiment', SAMPLE_DIAGNOSTIC_SPECIFICATIONS
+)
+emotions_sample_diagnostics <- estimate_model_set(
+  'emotions', SAMPLE_DIAGNOSTIC_SPECIFICATIONS
+)
+
+cat('Diagnósticos de selección muestral estimados.\n\n')
+cat('Tamaños de muestra de sentimiento:\n')
+print(sentiment_sample_diagnostics$overview[, .(
+  channel, specification, n_obs_input, n_obs, n_firms, fixed_effects
+)])
+cat('\nSentimiento, efectos crudos y por una desviación estándar:\n')
+print(paper_view(sentiment_sample_diagnostics$coefficients, 'sentiment'))
+cat('\nTamaños de muestra de emociones:\n')
+print(emotions_sample_diagnostics$overview[, .(
+  channel, specification, n_obs_input, n_obs, n_firms, fixed_effects
+)])
+cat('\nWald conjunto de emociones:\n')
+print(emotions_sample_diagnostics$wald)
+cat('\nEmociones, efectos crudos y por una desviación estándar:\n')
+print(paper_view(emotions_sample_diagnostics$coefficients, 'emotions'))
+```
+
+#resumen de parte 6 
+cat("\n===== MUESTRAS: SENTIMIENTO =====\n")
+print(
+  as.data.frame(
+    sentiment_sample_diagnostics$overview[, .(
+      channel,
+      specification,
+      n_obs_input,
+      n_obs,
+      observations_removed_as_fe_singletons,
+      n_firms,
+      r_squared_total,
+      r_squared_within
+    )]
+  ),
+  row.names = FALSE
+)
+
+cat("\n===== COEFICIENTES: SENTIMIENTO =====\n")
+print(
+  as.data.frame(
+    sentiment_sample_diagnostics$coefficients[
+      term_role == "sentiment",
+      .(
+        channel,
+        specification,
+        term,
+        coefficient_raw,
+        effect_per_primary_sd,
+        std_error_clustered_firm_raw,
+        p_value,
+        significance,
+        ci_95_lower_raw,
+        ci_95_upper_raw
+      )
+    ]
+  ),
+  row.names = FALSE
+)
+
+cat("\n===== MUESTRAS: EMOCIONES =====\n")
+print(
+  as.data.frame(
+    emotions_sample_diagnostics$overview[, .(
+      channel,
+      specification,
+      n_obs_input,
+      n_obs,
+      observations_removed_as_fe_singletons,
+      n_firms,
+      r_squared_total,
+      r_squared_within
+    )]
+  ),
+  row.names = FALSE
+)
+
+cat("\n===== PRUEBAS CONJUNTAS DE WALD: EMOCIONES =====\n")
+print(
+  as.data.frame(
+    emotions_sample_diagnostics$wald[, .(
+      channel,
+      specification,
+      wald_statistic,
+      wald_p_value,
+      wald_stars,
+      wald_df_num,
+      wald_df_denom
+    )]
+  ),
+  row.names = FALSE
+)
+
+cat("\n===== COEFICIENTES: EMOCIONES =====\n")
+print(
+  as.data.frame(
+    emotions_sample_diagnostics$coefficients[
+      term_role == "emotions",
+      .(
+        channel,
+        specification,
+        term,
+        coefficient_raw,
+        effect_per_primary_sd,
+        std_error_clustered_firm_raw,
+        p_value,
+        significance,
+        ci_95_lower_raw,
+        ci_95_upper_raw
+      )
+    ]
+  ),
+  row.names = FALSE
+)
+
+
+
+## PAUSA 4
+
+Comparte las robusteces y los diagnósticos de muestra. Evaluaremos estabilidad de signos, magnitudes y significancia sin seleccionar resultados favorables.
+
+## 7. Guardar resultados, modelos, configuración y manifiesto
+
+```{r guardar-resultados}
+output_config <- list(
+  stage = 'sentiment and emotion regressions in R fixest',
+  dependent_variable = DEPENDENT_VARIABLE,
+  measurement_scope_main = 'full communication in each channel',
+  environmental_restriction_role = 'sample diagnostic only; scores unchanged',
+  scores_recalculated = FALSE,
+  method_documentation_status = 'not inferred',
+  primary_controls = PRIMARY_CONTROLS,
+  winsorization = list(
+    variables = c('roa', 'leverage'), bounds_file = LIMITS_PATH,
+    common_across_channels = TRUE, raw_variables_preserved = TRUE
+  ),
+  emotion_reference = 'fear',
+  emotion_predictors = c('joy', 'anger', 'surprise'),
+  standardized_effect = 'raw coefficient multiplied by predictor SD frozen in exact primary channel-family sample',
+  clustered_standard_errors = 'RIC',
+  small_sample_correction = list(
+    K.adj = TRUE, K.fixef = 'nonnested', G.adj = TRUE, G.df = 'min', t.df = 'min'
+  ),
+  main_specifications = MAIN_SPECIFICATIONS,
+  control_robustness_specifications = CONTROL_ROBUSTNESS_SPECIFICATIONS,
+  sample_diagnostic_specifications = SAMPLE_DIAGNOSTIC_SPECIFICATIONS,
+  cross_channel_claim = 'comparative evidence only; no formal equality test in this notebook',
+  input_config_sha256 = EXPECTED_CONFIG_SHA256,
+  input_manifest_sha256 = EXPECTED_MANIFEST_SHA256,
+  limits_sha256 = EXPECTED_LIMITS_SHA256,
+  versions = versions
+)
+
+all_main_coefficients <- rbindlist(list(
+  sentiment_main$coefficients, emotions_main$coefficients
+), fill = TRUE)
+all_main_overview <- rbindlist(list(
+  sentiment_main$overview, emotions_main$overview
+), fill = TRUE)
+all_main_wald <- rbindlist(list(
+  sentiment_main$wald, emotions_main$wald
+), fill = TRUE)
+all_control_coefficients <- rbindlist(list(
+  sentiment_control_robustness$coefficients,
+  emotions_control_robustness$coefficients
+), fill = TRUE)
+all_control_overview <- rbindlist(list(
+  sentiment_control_robustness$overview,
+  emotions_control_robustness$overview
+), fill = TRUE)
+all_control_wald <- rbindlist(list(
+  sentiment_control_robustness$wald,
+  emotions_control_robustness$wald
+), fill = TRUE)
+all_sample_coefficients <- rbindlist(list(
+  sentiment_sample_diagnostics$coefficients,
+  emotions_sample_diagnostics$coefficients
+), fill = TRUE)
+all_sample_overview <- rbindlist(list(
+  sentiment_sample_diagnostics$overview,
+  emotions_sample_diagnostics$overview
+), fill = TRUE)
+all_sample_wald <- rbindlist(list(
+  sentiment_sample_diagnostics$wald,
+  emotions_sample_diagnostics$wald
+), fill = TRUE)
+
+if (!SAVE_OUTPUTS) {
+  cat('Ejecución de prueba completada: no se guardaron archivos.\n')
+} else {
+  if (dir.exists(OUTPUT_DIR)) stop('La salida ya existe y no se sobrescribirá: ', OUTPUT_DIR)
+  temporary_output_dir <- paste0(OUTPUT_DIR, '_INCOMPLETE')
+  if (dir.exists(temporary_output_dir)) stop('Existe una salida incompleta previa: ', temporary_output_dir)
+  dir.create(temporary_output_dir, recursive = TRUE, showWarnings = FALSE)
+  if (!dir.exists(temporary_output_dir)) stop('No se pudo crear la carpeta temporal.')
+
+  fwrite(sample_summary, file.path(temporary_output_dir, 'resumen_muestras_principales.csv'))
+  fwrite(winsor_audit, file.path(temporary_output_dir, 'auditoria_winsorizacion.csv'))
+  fwrite(all_main_coefficients, file.path(temporary_output_dir, 'coeficientes_modelos_principales.csv'))
+  fwrite(all_main_overview, file.path(temporary_output_dir, 'resumen_modelos_principales.csv'))
+  fwrite(all_main_wald, file.path(temporary_output_dir, 'pruebas_wald_modelos_principales.csv'))
+  fwrite(all_control_coefficients, file.path(temporary_output_dir, 'coeficientes_robusteces_controles.csv'))
+  fwrite(all_control_overview, file.path(temporary_output_dir, 'resumen_robusteces_controles.csv'))
+  fwrite(all_control_wald, file.path(temporary_output_dir, 'pruebas_wald_robusteces_controles.csv'))
+  fwrite(all_sample_coefficients, file.path(temporary_output_dir, 'coeficientes_diagnosticos_muestra.csv'))
+  fwrite(all_sample_overview, file.path(temporary_output_dir, 'resumen_diagnosticos_muestra.csv'))
+  fwrite(all_sample_wald, file.path(temporary_output_dir, 'pruebas_wald_diagnosticos_muestra.csv'))
+
+  for (family in names(primary_samples)) {
+    for (channel in names(primary_samples[[family]])) {
+      filename <- paste0(tolower(channel), '_', family, '_muestra_principal_winsorizada.csv')
+      fwrite(primary_samples[[family]][[channel]], file.path(temporary_output_dir, filename))
+    }
+  }
+
+  saveRDS(
+    list(sentiment = sentiment_main$models, emotions = emotions_main$models),
+    file.path(temporary_output_dir, 'modelos_principales_fixest.rds')
+  )
+  saveRDS(
+    list(
+      sentiment = sentiment_control_robustness$models,
+      emotions = emotions_control_robustness$models
+    ),
+    file.path(temporary_output_dir, 'modelos_robusteces_controles_fixest.rds')
+  )
+  saveRDS(
+    list(
+      sentiment = sentiment_sample_diagnostics$models,
+      emotions = emotions_sample_diagnostics$models
+    ),
+    file.path(temporary_output_dir, 'modelos_diagnosticos_muestra_fixest.rds')
+  )
+  jsonlite::write_json(
+    output_config,
+    file.path(temporary_output_dir, 'regresiones_sentimientos_emociones_R_config.json'),
+    pretty = TRUE, auto_unbox = TRUE, null = 'null'
+  )
+
+  output_files <- list.files(temporary_output_dir, full.names = TRUE)
+  output_manifest <- setNames(lapply(output_files, file_sha256), basename(output_files))
+  jsonlite::write_json(
+    output_manifest,
+    file.path(temporary_output_dir, 'regresiones_sentimientos_emociones_R_manifest.json'),
+    pretty = TRUE, auto_unbox = TRUE
+  )
+
+  if (!file.rename(temporary_output_dir, OUTPUT_DIR)) stop('No se pudo formalizar la carpeta final.')
+  cat('Regresiones de sentimiento y emociones guardadas en:', OUTPUT_DIR, '\n')
+  cat('Alcance principal: comunicación completa de cada canal.\n')
+  cat('Miedo es la referencia en los modelos emocionales.\n')
+  cat('Coeficientes crudos y efectos por una desviación estándar: guardados.\n')
+  cat('Modelos principales, robusteces y diagnósticos de muestra: guardados.\n')
+  cat('Manifiesto:', file.path(OUTPUT_DIR, 'regresiones_sentimientos_emociones_R_manifest.json'), '\n')
+}
+```
+
+## PAUSA FINAL OBLIGATORIA
+
+Comparte el mensaje final de guardado. Después construiremos las tablas publicables con estrellas y evaluaremos H2 y H3 modelo por modelo.
