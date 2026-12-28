@@ -26,6 +26,7 @@ modificacion de topicos outliers/codigo/
 17_Validacion_Claude_vs_GPT_R_RStudio.R        sentiment regressions with the validation score
 18_Figura_Tendencias_ESG.py           figure of mean LSEG pillar scores (Supplementary Material)
 19_Tamano_en_USD_R_RStudio.R          re-estimation of all models with firm size and market capitalization in US dollars
+20_Indice_Economia_Circular_R_RStudio.R  circular economy index: tests of H2 and H4 and sensitivity of the index definition
 identifiers/firms.csv                 the 278 firms (RIC, name, GICS industry, industry group, continent)
 results/                              derived measures and the tables reported in the paper
 ```
@@ -44,13 +45,15 @@ Run the steps in this order:
 4. Sentiment scores: `12_Sentimiento_GPT_bloques_y_ambiental.ipynb` (GPT-4o mini, `gpt-4o-mini-2024-07-18`) and `15_Validacion_Sentimiento_Claude.ipynb` (Claude Haiku 5.5). Both need an API key in an environment variable (`OPENAI_API_KEY` or `ANTHROPIC_API_KEY`). Results can differ slightly from ours because the models are served by their providers. Our scores are in `results/firm_year_measures`.
 5. Regressions and tables (local-currency controls, kept as the reference run): `05_integracion/codigo` 03 and 05, then `modificacion de topicos outliers/codigo` 05, 06, 07, 09, 10 and 11, then `09_Variacion_within_between_EPS.R`, `16_Sentimiento_Principal_Bloques_R_RStudio.R` and `17_Validacion_Claude_vs_GPT_R_RStudio.R`.
 6. Controls in US dollars: download total assets and market capitalization in US dollars with `00_Descarga_LSEG_controles_USD.py`, place the file in `01_inputs_congelados/finanzas/`, and run `19_Tamano_en_USD_R_RStudio.R`. The script re-estimates every model of the paper and the Supplementary Material with log total assets and log market capitalization in US dollars, and first reproduces the local-currency estimates as a check. **The coefficients reported in the paper are those of this step.** Return on assets and leverage are ratios and do not depend on the currency.
-7. Figure of pillar score trends: `18_Figura_Tendencias_ESG.py`.
+7. Circular economy index: run `20_Indice_Economia_Circular_R_RStudio.R` after step 6. It uses the same samples and US-dollar controls as step 6, estimates the index for each channel (H2), compares the channels in a stacked model with channel-specific coefficients and fixed effects (H4), repeats this comparison among firms present in both channels, and reports four definitions of the index.
+8. Figure of pillar score trends: `18_Figura_Tendencias_ESG.py`.
 
 ## Where each result comes from
 
 | Result in the paper | Script | Output in `results/` |
 |---|---|---|
 | All reported models with controls (topics, aggregate specific content, sentiment, robustness, region fixed effects, environmental-text sentiment, financial heterogeneity), with firm size in US dollars | `19_Tamano_en_USD_R_RStudio.R` | `tables/tamano_en_usd_v1/` (columns `_usd`) |
+| Circular economy index by channel (H2), differences between channels (H4), firms present in both channels, and alternative definitions of the index (Table 3 and Supplementary Section S11) | `20_Indice_Economia_Circular_R_RStudio.R` | `indice_economia_circular_v2/` (`H2_indice_por_canal.csv`, `H4_diferencia_entre_canales.csv`, `H4_empresas_comunes.csv`) |
 | Environmental topics of each channel | channel notebooks and core-only notebooks 01-03 | `topic_models/`, `firm_year_measures/*_topic_proportions_firm_year.csv` |
 | Descriptive statistics and mean topic proportions | `10_Descriptivos_Tabla2_R_RStudio.R`, `16_...R` | `tables/descriptivos_tabla2_v1/`, `tables/sentimiento_principal_bloques_v1/descriptivos_sentimiento_tabla2.csv` |
 | Topic regressions (M0 to M3) and robustness | `05_Regresiones_Topicos_Core_Only_R_RStudio.R`, `07_Construir_Tablas_Paper_Core_Only.R` | `tables/regresiones_topicos_core_only_v1/`, `tables/tablas_paper_core_only_v1/` |
