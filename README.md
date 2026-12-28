@@ -62,6 +62,8 @@ Run the steps in this order:
 | Figure of mean pillar scores | `18_Figura_Tendencias_ESG.py` | `fig_tendencia_esg_panel.pdf` |
 | Validation of the sentiment score with a second model | `15_...ipynb`, `17_Validacion_Claude_vs_GPT_R_RStudio.R` | `tables/validacion_claude_vs_gpt_v1/`, `run_logs/` |
 
+**Local-currency reference tables.** The following folders were produced with firm size and market capitalization in each firm's reporting currency and are kept only as the reference run: `tables/regresiones_topicos_core_only_v1/`, `tables/tablas_paper_core_only_v1/`, `tables/h1_agregada_y_sensibilidad_ruido_v1/`, `tables/heterogeneidad_financiera_topicos_core_only_v1/`, `tables/sentimiento_principal_bloques_v1/`, the regression files in `tables/validacion_claude_vs_gpt_v1/`, and the firm size row in `tables/descriptivos_tabla2_v1/`. For every model with financial controls, the coefficients reported in the paper are the `_usd` columns in `tables/tamano_en_usd_v1/`. Models without controls (M0), the topic models, the firm-year measures, the sample attrition table, the between- and within-firm variance and the correlations between sentiment scores do not depend on the currency.
+
 In the data files, the group named food and hospitality in the paper appears with the label `Food Services` in the column `Industry_Group`.
 
 ## Derived measures included
