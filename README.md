@@ -2,13 +2,14 @@
 
 Code and derived measures for the paper *"Beyond Green Talk: A Natural Language Processing Analysis of Corporate Narratives and Environmental Performance Across Communication Channels"*.
 
-The paper studies CEO letters and firm-generated Facebook and Instagram posts of 278 retail and food-service firms from 2011 to 2023. It relates the environmental topics and the sentiment of each channel to the LSEG (Refinitiv) Environmental Pillar Score using panel regressions with standard errors clustered by firm.
+The paper studies CEO letters and firm-generated Facebook and Instagram posts of 278 retail firms and food and hospitality firms from 2011 to 2023. It relates the environmental topics and the sentiment of each channel to the LSEG (Refinitiv) Environmental Pillar Score using panel regressions with standard errors clustered by firm.
 
 ## Repository structure
 
 The folders keep the layout of the original project, so the relative paths inside the scripts still work.
 
 ```
+00_Descarga_LSEG_controles_USD.py    download of total assets and market capitalization in US dollars (LSEG CodeBook)
 01_inputs_congelados/                 empty: place the input data here (see "What is not included")
 02_ceo/codigo/                        CEO letters: FinBERT-ESG corpus, dictionary filter, BERTopic (notebooks 01-07)
 03_facebook/codigo/                   Facebook posts: same pipeline (notebooks 01-06)
@@ -23,6 +24,8 @@ modificacion de topicos outliers/codigo/
 09_Variacion_within_between_EPS.R     between- and within-firm variance of the variables
 16_Sentimiento_Principal_Bloques_R_RStudio.R   sentiment regressions (main models and robustness)
 17_Validacion_Claude_vs_GPT_R_RStudio.R        sentiment regressions with the validation score
+18_Figura_Tendencias_ESG.py           figure of mean LSEG pillar scores (Supplementary Material)
+19_Tamano_en_USD_R_RStudio.R          re-estimation of all models with firm size and market capitalization in US dollars
 identifiers/firms.csv                 the 278 firms (RIC, name, GICS industry, industry group, continent)
 results/                              derived measures and the tables reported in the paper
 ```
@@ -39,12 +42,15 @@ Run the steps in this order:
 2. Merge and samples: `05_integracion/codigo` 01, 02 and 04.
 3. Final topic solution: `modificacion de topicos outliers/codigo/00_generar_cuadernos_core_only.py`, then notebooks 01 to 04.
 4. Sentiment scores: `12_Sentimiento_GPT_bloques_y_ambiental.ipynb` (GPT-4o mini, `gpt-4o-mini-2024-07-18`) and `15_Validacion_Sentimiento_Claude.ipynb` (Claude Haiku 5.5). Both need an API key in an environment variable (`OPENAI_API_KEY` or `ANTHROPIC_API_KEY`). Results can differ slightly from ours because the models are served by their providers. Our scores are in `results/firm_year_measures`.
-5. Regressions and tables: `05_integracion/codigo` 03 and 05, then `modificacion de topicos outliers/codigo` 05, 06, 07, 09, 10 and 11, then `09_Variacion_within_between_EPS.R`, `16_Sentimiento_Principal_Bloques_R_RStudio.R` and `17_Validacion_Claude_vs_GPT_R_RStudio.R`.
+5. Regressions and tables (local-currency controls, kept as the reference run): `05_integracion/codigo` 03 and 05, then `modificacion de topicos outliers/codigo` 05, 06, 07, 09, 10 and 11, then `09_Variacion_within_between_EPS.R`, `16_Sentimiento_Principal_Bloques_R_RStudio.R` and `17_Validacion_Claude_vs_GPT_R_RStudio.R`.
+6. Controls in US dollars: download total assets and market capitalization in US dollars with `00_Descarga_LSEG_controles_USD.py`, place the file in `01_inputs_congelados/finanzas/`, and run `19_Tamano_en_USD_R_RStudio.R`. The script re-estimates every model of the paper and the Supplementary Material with log total assets and log market capitalization in US dollars, and first reproduces the local-currency estimates as a check. **The coefficients reported in the paper are those of this step.** Return on assets and leverage are ratios and do not depend on the currency.
+7. Figure of pillar score trends: `18_Figura_Tendencias_ESG.py`.
 
 ## Where each result comes from
 
 | Result in the paper | Script | Output in `results/` |
 |---|---|---|
+| All reported models with controls (topics, aggregate specific content, sentiment, robustness, region fixed effects, environmental-text sentiment, financial heterogeneity), with firm size in US dollars | `19_Tamano_en_USD_R_RStudio.R` | `tables/tamano_en_usd_v1/` (columns `_usd`) |
 | Environmental topics of each channel | channel notebooks and core-only notebooks 01-03 | `topic_models/`, `firm_year_measures/*_topic_proportions_firm_year.csv` |
 | Descriptive statistics and mean topic proportions | `10_Descriptivos_Tabla2_R_RStudio.R`, `16_...R` | `tables/descriptivos_tabla2_v1/`, `tables/sentimiento_principal_bloques_v1/descriptivos_sentimiento_tabla2.csv` |
 | Topic regressions (M0 to M3) and robustness | `05_Regresiones_Topicos_Core_Only_R_RStudio.R`, `07_Construir_Tablas_Paper_Core_Only.R` | `tables/regresiones_topicos_core_only_v1/`, `tables/tablas_paper_core_only_v1/` |
@@ -53,7 +59,10 @@ Run the steps in this order:
 | Financial heterogeneity (interactions and marginal effects) | `06_Guardar_Heterogeneidad_Financiera_Core_Only.R`, `07_...R` | `tables/heterogeneidad_financiera_topicos_core_only_v1/`, `tables/tablas_paper_core_only_v1/` |
 | Sample attrition by channel | `11_Atricion_Muestras_R_RStudio.R` | `tables/atricion_muestras_v1/` |
 | Between- and within-firm variance | `09_Variacion_within_between_EPS.R` | printed in the console |
+| Figure of mean pillar scores | `18_Figura_Tendencias_ESG.py` | `fig_tendencia_esg_panel.pdf` |
 | Validation of the sentiment score with a second model | `15_...ipynb`, `17_Validacion_Claude_vs_GPT_R_RStudio.R` | `tables/validacion_claude_vs_gpt_v1/`, `run_logs/` |
+
+In the data files, the group named food and hospitality in the paper appears with the label `Food Services` in the column `Industry_Group`.
 
 ## Derived measures included
 
@@ -63,6 +72,6 @@ Run the steps in this order:
 
 ## What is not included
 
-- LSEG (Refinitiv) data. The Environmental Pillar Score and the financial variables come from LSEG Workspace, which requires a licence, so we cannot share them. Users must download them with their own LSEG access for the firms in `identifiers/firms.csv` (identified by RIC) for fiscal years 2011-2023. The variables are the Environmental Pillar Score, net income, total assets, total debt and market capitalization. Place the files in `01_inputs_congelados/`. Our data were downloaded in July 2025. LSEG revises historical ESG scores when new company information becomes available or its methodology changes, so data downloaded at a later date may differ from ours and results may not match exactly. For the same reason, the regression samples and the saved model objects are not included.
+- LSEG (Refinitiv) data. The Environmental Pillar Score and the financial variables come from LSEG Workspace, which requires a licence, so we cannot share them. Users must download them with their own LSEG access for the firms in `identifiers/firms.csv` (identified by RIC) for fiscal years 2011-2023. The variables are the Environmental Pillar Score, net income, total assets, total debt and market capitalization. Total assets and market capitalization are also downloaded in US dollars (`00_Descarga_LSEG_controles_USD.py`), which is the version used for the reported results. Place the files in `01_inputs_congelados/`. Our data were downloaded in July 2025, and the US dollar values of total assets and market capitalization in December 2026. LSEG revises historical ESG scores when new company information becomes available or its methodology changes, so data downloaded at a later date may differ from ours and results may not match exactly. For the same reason, the regression samples and the saved model objects are not included.
 - The texts of the CEO letters and the Facebook and Instagram posts.
 - API keys. The notebooks read them from environment variables.
