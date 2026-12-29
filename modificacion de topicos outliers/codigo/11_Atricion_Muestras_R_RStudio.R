@@ -6,6 +6,8 @@
 #   empresa-anio (empresas) en cada etapa, desde el panel de 278 empresas
 #   hasta las muestras de estimacion de M2 de sentimiento y de topicos.
 #   Tambien verifica que cada empresa-anio de cartas tenga una sola carta.
+#   v2: agrega la etapa de documentos en ingles y con largo suficiente para
+#   ser clasificados (procesados por FinBERT).
 #
 # No modifica salidas previas. Escribe en una carpeta nueva.
 # ============================================================================
@@ -24,7 +26,7 @@ CORE_TOPICS_DIR <- file.path(PROJECT_DIR, 'modificacion de topicos outliers', 'o
 TOPIC_DIR <- file.path(PROJECT_DIR, 'modificacion de topicos outliers', 'outputs',
                        'regresiones_topicos_core_only_v1')
 OUTPUT_DIR <- file.path(PROJECT_DIR, 'modificacion de topicos outliers', 'outputs',
-                        'atricion_muestras_v1')
+                        'atricion_muestras_v2')
 if (dir.exists(OUTPUT_DIR)) stop('La salida ya existe y no se sobrescribira: ', OUTPUT_DIR)
 dir.create(OUTPUT_DIR, recursive = TRUE)
 
@@ -54,6 +56,8 @@ for (channel in names(CHANNELS)) {
   sent <- fread(file.path(SENTIMENT_DIR, paste0(channel, '_sentiment_muestra_principal_winsorizada.csv')))
   add_stage(channel, 4, 'Sentiment sample with complete controls (M2)', sent)
 
+  add_stage(channel, 4.5, 'Written in English and long enough to be classified',
+            with_text[as_flag(finbert_processed)])
   add_stage(channel, 5, 'With FinBERT-ESG environmental sentences',
             with_text[as_flag(has_finbert_environmental_content)])
   add_stage(channel, 6, 'With dictionary-matched environmental sentences',
