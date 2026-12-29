@@ -1,0 +1,11 @@
+order,stage,ceo,facebook,instagram
+1,Firm-year panel,"3,614 (278)","3,614 (278)","3,614 (278)"
+2,With communication in the channel,"2,585 (228)","1,055 (86)",  801 (93)
+3,With Environmental Pillar Score,"2,582 (228)","1,055 (86)",  801 (93)
+4,Sentiment sample with complete controls (M2),"2,480 (227)","1,012 (86)",  759 (92)
+4.5,Written in English and long enough to be classified,"2,521 (227)","1,029 (85)",  782 (90)
+5,With FinBERT-ESG environmental sentences,"1,683 (220)",  995 (85),  751 (89)
+6,With dictionary-matched environmental sentences,"1,086 (206)",  546 (79),  381 (83)
+7,With at least one non-noise segment,  901 (196),  455 (76),  352 (82)
+8,With Environmental Pillar Score and complete controls,  852 (194),  435 (76),  329 (79)
+9,Topic sample (M2),  852 (194),  435 (76),  328 (79)

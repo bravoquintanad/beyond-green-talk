@@ -34,7 +34,10 @@ GREEN, ORANGE, BLUE = "#1b6b5a", "#d98e04", "#2b5c9e"
 plt.rcParams.update({"font.size": 9, "axes.titlesize": 9, "axes.labelsize": 9,
                      "legend.fontsize": 8, "xtick.labelsize": 7, "ytick.labelsize": 7,
                      "axes.spines.top": False, "axes.spines.right": False,
-                     "legend.frameon": False, "pdf.fonttype": 42})
+                     "legend.frameon": False, "pdf.fonttype": 42,
+                     # Misma fuente que el Material Suplementario (Latin Modern)
+                     "font.family": "serif", "font.serif": ["Latin Modern Roman"],
+                     "mathtext.fontset": "cm", "axes.unicode_minus": False})
 fig, axs = plt.subplots(1, 3, figsize=(6.86, 2.6), sharey=True, layout="constrained")
 axs[0].plot(yrs, m["Environmental Pillar Score"], color=GREEN, marker="o", ms=3, lw=1.5)
 axs[0].set_title("Environmental", loc="left")

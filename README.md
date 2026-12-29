@@ -27,6 +27,8 @@ modificacion de topicos outliers/codigo/
 18_Figura_Tendencias_ESG.py           figure of mean LSEG pillar scores (Supplementary Material)
 19_Tamano_en_USD_R_RStudio.R          re-estimation of all models with firm size and market capitalization in US dollars
 20_Indice_Economia_Circular_R_RStudio.R  circular economy index: tests of H2 and H4 and sensitivity of the index definition
+21_Oraciones_Ambientales_por_Firm_Year_R_RStudio.R  number of environmental sentences per firm-year in each topic sample
+22_Entropia_Seleccion_Topicos_R_RStudio.R  normalized topic-size entropy of the candidate topic solutions
 identifiers/firms.csv                 the 278 firms (RIC, name, GICS industry, industry group, continent)
 results/                              derived measures and the tables reported in the paper
 ```
@@ -46,7 +48,8 @@ Run the steps in this order:
 5. Regressions and tables (local-currency controls, kept as the reference run): `05_integracion/codigo` 03 and 05, then `modificacion de topicos outliers/codigo` 05, 06, 07, 09, 10 and 11, then `09_Variacion_within_between_EPS.R`, `16_Sentimiento_Principal_Bloques_R_RStudio.R` and `17_Validacion_Claude_vs_GPT_R_RStudio.R`.
 6. Controls in US dollars: download total assets and market capitalization in US dollars with `00_Descarga_LSEG_controles_USD.py`, place the file in `01_inputs_congelados/finanzas/`, and run `19_Tamano_en_USD_R_RStudio.R`. The script re-estimates every model of the paper and the Supplementary Material with log total assets and log market capitalization in US dollars, and first reproduces the local-currency estimates as a check. **The coefficients reported in the paper are those of this step.** Return on assets and leverage are ratios and do not depend on the currency.
 7. Circular economy index: run `20_Indice_Economia_Circular_R_RStudio.R` after step 6. It uses the same samples and US-dollar controls as step 6, estimates the index for each channel (H2), compares the channels in a stacked model with channel-specific coefficients and fixed effects (H4), repeats this comparison among firms present in both channels, and reports four definitions of the index.
-8. Figure of pillar score trends: `18_Figura_Tendencias_ESG.py`.
+8. Figure of pillar score trends: `18_Figura_Tendencias_ESG.py`. The figure uses the Latin Modern Roman font, as the Supplementary Material does; install it, or matplotlib falls back to its default serif font.
+9. Descriptive checks of the topic measures: `21_Oraciones_Ambientales_por_Firm_Year_R_RStudio.R` (environmental sentences per firm-year in the M2 topic sample of each channel) and `22_Entropia_Seleccion_Topicos_R_RStudio.R` (normalized topic-size entropy of each candidate solution, with HDBSCAN noise excluded and with noise assigned). Both read existing outputs of steps 1 to 3 and 5 and estimate no new model.
 
 ## Where each result comes from
 
@@ -60,12 +63,14 @@ Run the steps in this order:
 | Aggregate specific-content test and sensitivity to HDBSCAN noise | `09_H1_Agregada_y_Sensibilidad_Ruido_R_RStudio.R` | `tables/h1_agregada_y_sensibilidad_ruido_v1/` |
 | Sentiment regressions, control robustness, region fixed effects, environmental-text sentiment | `16_Sentimiento_Principal_Bloques_R_RStudio.R` | `tables/sentimiento_principal_bloques_v1/` |
 | Financial heterogeneity (interactions and marginal effects) | `06_Guardar_Heterogeneidad_Financiera_Core_Only.R`, `07_...R` | `tables/heterogeneidad_financiera_topicos_core_only_v1/`, `tables/tablas_paper_core_only_v1/` |
-| Sample attrition by channel | `11_Atricion_Muestras_R_RStudio.R` | `tables/atricion_muestras_v1/` |
+| Sample attrition by channel (Supplementary Material) | `11_Atricion_Muestras_R_RStudio.R` | `tables/atricion_muestras_v2/` (v2 adds the stage of documents written in English and long enough to be classified; `atricion_muestras_v1/` is the earlier version) |
+| Environmental sentences per firm-year (seventh limitation in the paper) | `21_Oraciones_Ambientales_por_Firm_Year_R_RStudio.R` | `tables/oraciones_por_firm_year_v1/` |
+| Normalized topic-size entropy of the candidate solutions (topic selection table in the Supplementary Material) | `22_Entropia_Seleccion_Topicos_R_RStudio.R` | `tables/entropia_seleccion_topicos_v1/` |
 | Between- and within-firm variance | `09_Variacion_within_between_EPS.R` | printed in the console |
 | Figure of mean pillar scores | `18_Figura_Tendencias_ESG.py` | `fig_tendencia_esg_panel.pdf` |
 | Validation of the sentiment score with a second model | `15_...ipynb`, `17_Validacion_Claude_vs_GPT_R_RStudio.R` | `tables/validacion_claude_vs_gpt_v1/`, `run_logs/` |
 
-**Local-currency reference tables.** The following folders were produced with firm size and market capitalization in each firm's reporting currency and are kept only as the reference run: `tables/regresiones_topicos_core_only_v1/`, `tables/tablas_paper_core_only_v1/`, `tables/h1_agregada_y_sensibilidad_ruido_v1/`, `tables/heterogeneidad_financiera_topicos_core_only_v1/`, `tables/sentimiento_principal_bloques_v1/`, the regression files in `tables/validacion_claude_vs_gpt_v1/`, and the firm size row in `tables/descriptivos_tabla2_v1/`. For every model with financial controls, the coefficients reported in the paper are the `_usd` columns in `tables/tamano_en_usd_v1/`. Models without controls (M0), the topic models, the firm-year measures, the sample attrition table, the between- and within-firm variance and the correlations between sentiment scores do not depend on the currency.
+**Local-currency reference tables.** The following folders were produced with firm size and market capitalization in each firm's reporting currency and are kept only as the reference run: `tables/regresiones_topicos_core_only_v1/`, `tables/tablas_paper_core_only_v1/`, `tables/h1_agregada_y_sensibilidad_ruido_v1/`, `tables/heterogeneidad_financiera_topicos_core_only_v1/`, `tables/sentimiento_principal_bloques_v1/`, the regression files in `tables/validacion_claude_vs_gpt_v1/`, and the firm size row in `tables/descriptivos_tabla2_v1/`. For every model with financial controls, the coefficients reported in the paper are the `_usd` columns in `tables/tamano_en_usd_v1/`. Models without controls (M0), the topic models, the firm-year measures, the sample attrition table, the sentence counts, the topic-size entropy, the between- and within-firm variance and the correlations between sentiment scores do not depend on the currency.
 
 In the data files, the group named food and hospitality in the paper appears with the label `Food Services` in the column `Industry_Group`.
 
