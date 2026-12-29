@@ -63,9 +63,9 @@ Run the steps in this order:
 | Aggregate specific-content test and sensitivity to HDBSCAN noise | `09_H1_Agregada_y_Sensibilidad_Ruido_R_RStudio.R` | `tables/h1_agregada_y_sensibilidad_ruido_v1/` |
 | Sentiment regressions, control robustness, region fixed effects, environmental-text sentiment | `16_Sentimiento_Principal_Bloques_R_RStudio.R` | `tables/sentimiento_principal_bloques_v1/` |
 | Financial heterogeneity (interactions and marginal effects) | `06_Guardar_Heterogeneidad_Financiera_Core_Only.R`, `07_...R` | `tables/heterogeneidad_financiera_topicos_core_only_v1/`, `tables/tablas_paper_core_only_v1/` |
-| Sample attrition by channel (Supplementary Material) | `11_Atricion_Muestras_R_RStudio.R` | `tables/atricion_muestras_v2/` (v2 adds the stage of documents written in English and long enough to be classified; `atricion_muestras_v1/` is the earlier version) |
-| Environmental sentences per firm-year (seventh limitation in the paper) | `21_Oraciones_Ambientales_por_Firm_Year_R_RStudio.R` | `tables/oraciones_por_firm_year_v1/` |
-| Normalized topic-size entropy of the candidate solutions (topic selection table in the Supplementary Material) | `22_Entropia_Seleccion_Topicos_R_RStudio.R` | `tables/entropia_seleccion_topicos_v1/` |
+| Sample attrition by channel (Supplementary Material) | `11_Atricion_Muestras_R_RStudio.R` | `tables/atricion_muestras_tabla_S7.csv` and `tables/atricion_muestras_largo.csv` (version 2, which adds the stage of documents written in English and long enough to be classified; `tables/atricion_muestras_v1/` is the earlier version) |
+| Environmental sentences per firm-year (seventh limitation in the paper) | `21_Oraciones_Ambientales_por_Firm_Year_R_RStudio.R` | `tables/oraciones_ambientales_por_firm_year.csv` |
+| Normalized topic-size entropy of the candidate solutions (topic selection table in the Supplementary Material) | `22_Entropia_Seleccion_Topicos_R_RStudio.R` | `tables/entropia_topicos_ruido_excluido_y_asignado.csv` |
 | Between- and within-firm variance | `09_Variacion_within_between_EPS.R` | printed in the console |
 | Figure of mean pillar scores | `18_Figura_Tendencias_ESG.py` | `fig_tendencia_esg_panel.pdf` |
 | Validation of the sentiment score with a second model | `15_...ipynb`, `17_Validacion_Claude_vs_GPT_R_RStudio.R` | `tables/validacion_claude_vs_gpt_v1/`, `run_logs/` |
@@ -79,6 +79,7 @@ In the data files, the group named food and hospitality in the paper appears wit
 - `results/firm_year_measures/`: topic proportions by firm-year for each channel, and sentiment by firm-year (GPT-4o mini and Claude), for the full text and for the environmental sentences.
 - `results/topic_models/`: topic profiles (keywords and diagnostics), without text excerpts.
 - `results/run_logs/`: model version and dates of the sentiment runs.
+- `results/tables/sessionInfo.txt`: R session information of scripts 11, 21 and 22.
 
 ## What is not included
 
