@@ -1,0 +1,31 @@
+channel,order,stage,firm_years,firms,cell
+ceo,1,Firm-year panel,3614,278,"3,614 (278)"
+ceo,2,With communication in the channel,2585,228,"2,585 (228)"
+ceo,3,With Environmental Pillar Score,2582,228,"2,582 (228)"
+ceo,4,Sentiment sample with complete controls (M2),2480,227,"2,480 (227)"
+ceo,4.5,Written in English and long enough to be classified,2521,227,"2,521 (227)"
+ceo,5,With FinBERT-ESG environmental sentences,1683,220,"1,683 (220)"
+ceo,6,With dictionary-matched environmental sentences,1086,206,"1,086 (206)"
+ceo,7,With at least one non-noise segment,901,196,  901 (196)
+ceo,8,With Environmental Pillar Score and complete controls,852,194,  852 (194)
+ceo,9,Topic sample (M2),852,194,  852 (194)
+facebook,1,Firm-year panel,3614,278,"3,614 (278)"
+facebook,2,With communication in the channel,1055,86,"1,055 (86)"
+facebook,3,With Environmental Pillar Score,1055,86,"1,055 (86)"
+facebook,4,Sentiment sample with complete controls (M2),1012,86,"1,012 (86)"
+facebook,4.5,Written in English and long enough to be classified,1029,85,"1,029 (85)"
+facebook,5,With FinBERT-ESG environmental sentences,995,85,  995 (85)
+facebook,6,With dictionary-matched environmental sentences,546,79,  546 (79)
+facebook,7,With at least one non-noise segment,455,76,  455 (76)
+facebook,8,With Environmental Pillar Score and complete controls,435,76,  435 (76)
+facebook,9,Topic sample (M2),435,76,  435 (76)
+instagram,1,Firm-year panel,3614,278,"3,614 (278)"
+instagram,2,With communication in the channel,801,93,  801 (93)
+instagram,3,With Environmental Pillar Score,801,93,  801 (93)
+instagram,4,Sentiment sample with complete controls (M2),759,92,  759 (92)
+instagram,4.5,Written in English and long enough to be classified,782,90,  782 (90)
+instagram,5,With FinBERT-ESG environmental sentences,751,89,  751 (89)
+instagram,6,With dictionary-matched environmental sentences,381,83,  381 (83)
+instagram,7,With at least one non-noise segment,352,82,  352 (82)
+instagram,8,With Environmental Pillar Score and complete controls,329,79,  329 (79)
+instagram,9,Topic sample (M2),328,79,  328 (79)
